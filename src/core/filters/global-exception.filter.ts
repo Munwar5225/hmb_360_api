@@ -8,6 +8,10 @@ import {
 import { ThrottlerException } from '@nestjs/throttler';
 import type { Request, Response } from 'express';
 import { InjectPinoLogger, type PinoLogger } from 'nestjs-pino';
+import {
+  type DomainErrorDetails,
+  DomainException,
+} from '../../shared/errors/domain.exceptions';
 import { CORRELATION_ID_HEADER, resolveCorrelationId } from '../logger/correlation-id.utils';
 
 export interface ApiErrorResponse {
@@ -80,6 +84,7 @@ export class GlobalExceptionFilter implements ExceptionFilter {
           error: normalized.error,
           method: request.method,
           path: request.originalUrl || request.url,
+          ...(normalized.details ? { details: normalized.details } : {}),
         },
         normalized.message,
       );
@@ -104,7 +109,18 @@ export class GlobalExceptionFilter implements ExceptionFilter {
     error: string;
     message: string;
     internalLogMessage: string;
+    details?: DomainErrorDetails;
   } {
+    if (exception instanceof DomainException) {
+      return {
+        status: exception.statusCode,
+        error: exception.errorCode,
+        message: exception.message,
+        internalLogMessage: exception.message,
+        details: exception.details,
+      };
+    }
+
     if (exception instanceof ThrottlerException) {
       return {
         status: HttpStatus.TOO_MANY_REQUESTS,

@@ -6,6 +6,7 @@ import {
   ApiTags,
 } from '@nestjs/swagger';
 import { SkipThrottle } from '@nestjs/throttler';
+import { Public } from '../auth/decorators/public.decorator';
 import { DATABASE_HEALTH_PORT, type DatabaseHealthPort } from './ports/database-health.port';
 
 export interface LiveHealthResponse {
@@ -31,6 +32,7 @@ export interface ReadyHealthResponse {
 }
 
 @ApiTags('Health')
+@Public()
 @SkipThrottle()
 @Controller('health')
 export class HealthController {
