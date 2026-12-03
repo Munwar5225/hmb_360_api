@@ -12,7 +12,7 @@ import { SeedRunner } from '../../src/core/database/seed.runner';
 import { SqliteDatabaseService } from '../../src/core/database/sqlite-database.service';
 
 const MIGRATIONS_PATH = resolve(process.cwd(), 'migrations');
-const MOCK_ASSETS_PATH = resolve(process.cwd(), 'assets/mock');
+const MOCK_ASSETS_PATH = resolve(process.cwd(), '../hmb_360/assets/mock');
 
 const tempDirs: string[] = [];
 

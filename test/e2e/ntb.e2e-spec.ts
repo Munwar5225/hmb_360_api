@@ -10,7 +10,7 @@ import { configureApp } from '../../src/app.setup';
 import { APP_ENV_CONFIG } from '../../src/core/config/app-config.service';
 import { parseEnv } from '../../src/core/config/env.schema';
 
-const MOCK_DIR = resolve(process.cwd(), 'assets/mock');
+const MOCK_DIR = resolve(process.cwd(), '../hmb_360/assets/mock');
 
 const TEST_ENV = parseEnv({
   NODE_ENV: 'test',

@@ -17,7 +17,7 @@ const TEST_ENV = parseEnv({
   API_PREFIX: 'api/v1',
   DB_PATH: ':memory:',
   DB_AUTO_BOOTSTRAP: 'true',
-  MOCK_ASSETS_DIR: './assets/mock',
+  MOCK_ASSETS_DIR: '../hmb_360/assets/mock',
   AUTH_MODE: 'accept_any_token',
   ALLOW_DEV_ROLE_HEADERS: 'true',
   LOG_LEVEL: 'silent',
@@ -34,7 +34,7 @@ const AUTH_HEADERS = {
 };
 
 function readMockSnapshot(fileName: string): unknown {
-  const fullPath = join(process.cwd(), 'assets', 'mock', 'eop_child', fileName);
+  const fullPath = join(process.cwd(), '..', 'hmb_360', 'assets', 'mock', 'eop_child', fileName);
   return JSON.parse(readFileSync(fullPath, 'utf-8'));
 }
 

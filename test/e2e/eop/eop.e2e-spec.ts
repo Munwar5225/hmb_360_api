@@ -16,7 +16,7 @@ const TEST_ENV = parseEnv({
   API_PREFIX: 'api/v1',
   DB_PATH: ':memory:',
   DB_AUTO_BOOTSTRAP: 'true',
-  MOCK_ASSETS_DIR: './assets/mock',
+  MOCK_ASSETS_DIR: '../hmb_360/assets/mock',
   AUTH_MODE: 'accept_any_token',
   ALLOW_DEV_ROLE_HEADERS: 'true',
   LOG_LEVEL: 'silent',

@@ -41,16 +41,18 @@ export class DatabaseModule implements OnModuleInit {
   onModuleInit(): void {
     this.db.open();
 
-    if (!this.config.dbAutoBootstrap) {
-      this.logger.log('DB_AUTO_BOOTSTRAP=false — skipping startup migration and seed');
-      return;
-    }
-
     const migrationResult = this.migrationRunner.runPending();
     if (migrationResult.applied.length > 0) {
       this.logger.log(
         `Applied ${migrationResult.applied.length} pending migration(s): ${migrationResult.applied.join(', ')}`,
       );
+    }
+
+    if (!this.config.dbAutoBootstrap) {
+      this.logger.log(
+        'DB_AUTO_BOOTSTRAP=false — serving strictly from SQLite database (no mock seeding)',
+      );
+      return;
     }
 
     this.seedRunner.seedIfNeeded();
