@@ -1,0 +1,542 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "343",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543227",
+      "options": [
+        {
+          "id": "543225",
+          "name": "Soorat Khan"
+        },
+        {
+          "id": "543226",
+          "name": "Imran Sheikh"
+        },
+        {
+          "id": "543227",
+          "name": "Farhan Qureshi"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "",
+      "options": [
+        {
+          "id": "5432271",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432272",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432273",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "",
+      "options": []
+    }
+  ],
+  "main_card": {
+    "subtitle": "Hyderabad Area · South Region",
+    "branch_count": 12,
+    "achievement_pct": 96.47,
+    "per_branch": {
+      "branch_count": 12,
+      "current": 1982.66,
+      "base": 1843.54,
+      "base_label": "Dec-25",
+      "step": 139.12,
+      "growth_pct": 7.55
+    },
+    "values": {
+      "dec25": 22122.48,
+      "mar26": 20936.92,
+      "jun26": 22126.53,
+      "mstart": 23195.45,
+      "lwd": 23544.74,
+      "cur": 23791.96,
+      "target": 24661.6,
+      "odc": 247.22,
+      "mtd": 596.51,
+      "ytd": 1669.48,
+      "variance": -869.64,
+      "spDec": 21237.59,
+      "spAug": 21888.61,
+      "ftmSep": 23197.18,
+      "ftmOct": 23554.04,
+      "ytdSep": 21650.69,
+      "ytdOct": 22126.53,
+      "mtdAvg": 356.86,
+      "ytdAvg": 888.94,
+      "ytdAugAvg": 237.92
+    },
+    "growth_pct": {
+      "odc": 1.05,
+      "mtd": 2.57,
+      "ytd": 7.55,
+      "variance": -3.53,
+      "mtdAvg": 1.54,
+      "ytdAvg": 4.19
+    }
+  },
+  "graph": {
+    "title": "Farhan Qureshi",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "Farhan Qureshi",
+            "target": 24661.6,
+            "values": [
+              22122.48,
+              20936.92,
+              22126.53,
+              23195.45,
+              23544.74,
+              23791.96
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Farhan Qureshi",
+            "values": [
+              23197.18,
+              23554.04
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Farhan Qureshi",
+            "values": [
+              21237.59,
+              21888.61,
+              21650.69,
+              22126.53
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "Top 10 branches",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 3153.29,
+      "caption": "Biggest branch",
+      "footer": "12 branches in view",
+      "rows": [
+        {
+          "name": "IBB - Jacobabad",
+          "subtitle": "B030 · Hyderabad Area",
+          "value": 3153.29,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Mariam Noor\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Sukkur",
+          "subtitle": "B028 · Hyderabad Area",
+          "value": 2994.09,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        },
+        {
+          "name": "IBB - Johar",
+          "subtitle": "B035 · Hyderabad Area",
+          "value": 2920.89,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        },
+        {
+          "name": "IBB - Korangi",
+          "subtitle": "B036 · Hyderabad Area",
+          "value": 2886.23,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Saddar",
+          "subtitle": "B033 · Hyderabad Area",
+          "value": 2741.98,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Gulshan",
+          "subtitle": "B031 · Hyderabad Area",
+          "value": 2288.14,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Mariam Noor\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        },
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B027 · Hyderabad Area",
+          "value": 1652.37,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Nazimabad",
+          "subtitle": "B034 · Hyderabad Area",
+          "value": 1498.92,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        },
+        {
+          "name": "IBB - Karachi Main",
+          "subtitle": "B026 · Hyderabad Area",
+          "value": 1382.68,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        },
+        {
+          "name": "IBB - Larkana",
+          "subtitle": "B029 · Hyderabad Area",
+          "value": 893.36,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Mariam Noor\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "3 of 12 branches below their 31-Dec base",
+      "value": -162.11,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": [
+        {
+          "name": "IBB - Jacobabad",
+          "subtitle": "B030 · Hyderabad Area",
+          "value": -98.79,
+          "neg_tone": true,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Mariam Noor\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Sukkur",
+          "subtitle": "B028 · Hyderabad Area",
+          "value": -48.99,
+          "neg_tone": true,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        },
+        {
+          "name": "IBB - Clifton",
+          "subtitle": "B025 · Hyderabad Area",
+          "value": -14.33,
+          "neg_tone": true,
+          "tip": "Area: Hyderabad Area\nArea Head: Farhan Qureshi\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 1274,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 12 of 12 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 17,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 142,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 1274,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.8% of target",
+          "value": 1503,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -229,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · Farhan Qureshi",
+      "value": 14751.02,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 10325.71
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 4425.31
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 14751.02
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 584.32,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 1085.16,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · Farhan Qureshi",
+      "value": 9040.94,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 6328.66
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 2712.28
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 9040.94
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 367.29,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 667.79,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "cluster_id",
+    "items": [
+      {
+        "id": "5432271",
+        "name": "Zeeshan Ali",
+        "subtitle": "Hyderabad Area · South Region",
+        "has_children": true,
+        "branch_count": 4,
+        "values": {
+          "dec25": 6570.18,
+          "mar26": 5884.64,
+          "jun26": 6219.0,
+          "mstart": 6473.21,
+          "lwd": 6601.05,
+          "cur": 6687.1,
+          "target": 6837.24,
+          "odc": 86.05,
+          "mtd": 213.89,
+          "ytd": 116.92,
+          "variance": -150.14,
+          "spDec": 6307.38,
+          "spAug": 6152.13,
+          "ftmSep": 6519.93,
+          "ftmOct": 6620.23,
+          "ytdSep": 6085.26,
+          "ytdOct": 6219.0,
+          "mtdAvg": 100.3,
+          "ytdAvg": -88.38,
+          "ytdAugAvg": 66.87
+        },
+        "growth_pct": {
+          "odc": 1.3,
+          "mtd": 3.3,
+          "ytd": 1.78,
+          "variance": -2.2,
+          "mtdAvg": 1.54,
+          "ytdAvg": -1.4
+        }
+      },
+      {
+        "id": "5432272",
+        "name": "Mariam Noor",
+        "subtitle": "Hyderabad Area · South Region",
+        "has_children": true,
+        "branch_count": 4,
+        "values": {
+          "dec25": 6696.8,
+          "mar26": 6210.02,
+          "jun26": 6562.86,
+          "mstart": 6927.33,
+          "lwd": 6978.84,
+          "cur": 7056.84,
+          "target": 7349.43,
+          "odc": 78.0,
+          "mtd": 129.51,
+          "ytd": 360.04,
+          "variance": -292.59,
+          "spDec": 6428.93,
+          "spAug": 6492.29,
+          "ftmSep": 6880.42,
+          "ftmOct": 6986.27,
+          "ytdSep": 6421.73,
+          "ytdOct": 6562.86,
+          "mtdAvg": 105.85,
+          "ytdAvg": 133.93,
+          "ytdAugAvg": 70.57
+        },
+        "growth_pct": {
+          "odc": 1.12,
+          "mtd": 1.87,
+          "ytd": 5.38,
+          "variance": -3.98,
+          "mtdAvg": 1.54,
+          "ytdAvg": 2.08
+        }
+      },
+      {
+        "id": "5432273",
+        "name": "Usman Ghani",
+        "subtitle": "Hyderabad Area · South Region",
+        "has_children": true,
+        "branch_count": 4,
+        "values": {
+          "dec25": 8855.5,
+          "mar26": 8842.26,
+          "jun26": 9344.67,
+          "mstart": 9794.91,
+          "lwd": 9964.85,
+          "cur": 10048.02,
+          "target": 10474.93,
+          "odc": 83.17,
+          "mtd": 253.11,
+          "ytd": 1192.52,
+          "variance": -426.91,
+          "spDec": 8501.28,
+          "spAug": 9244.19,
+          "ftmSep": 9796.83,
+          "ftmOct": 9947.54,
+          "ytdSep": 9143.7,
+          "ytdOct": 9344.67,
+          "mtdAvg": 150.71,
+          "ytdAvg": 843.39,
+          "ytdAugAvg": 100.48
+        },
+        "growth_pct": {
+          "odc": 0.83,
+          "mtd": 2.58,
+          "ytd": 13.47,
+          "variance": -4.08,
+          "mtdAvg": 1.54,
+          "ytdAvg": 9.92
+        }
+      }
+    ]
+  }
+}

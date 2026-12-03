@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: hmb-360-api
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /health/ready
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: API_PREFIX
+        value: api/v1
+      - key: DB_PATH
+        value: ./data/hmb360.sqlite
+      - key: MOCK_ASSETS_DIR
+        value: ./assets/mock
+      - key: DB_AUTO_BOOTSTRAP
+        value: "true"
+      - key: AUTH_MODE
+        value: accept_any_token
+      - key: ALLOW_DEV_ROLE_HEADERS
+        value: "true"
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: SWAGGER_ENABLED
+        value: "true"

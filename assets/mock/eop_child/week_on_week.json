@@ -1,0 +1,80 @@
+{
+  "title": "Weekly Service Centre Performance Report",
+  "subtitle": "dated 2-Nov-2026 · Retail · Rs in Mn",
+  "unit": "Rs in Mn",
+  "column_labels": {
+    "sp": "SP",
+    "today": "Today",
+    "wtd": "WTD",
+    "commitment": "Week Commitment",
+    "comm_var": "Comm. Var"
+  },
+  "summary": {
+    "style": "book",
+    "kicker": "THE BOOK THIS WEEK",
+    "subtitle": "Rebuilt from Detail sheet · all Retail RBHs tie against workbook Summary",
+    "branch_count": 36,
+    "on_commitment": 15,
+    "off_commitment": 21,
+    "values": {
+      "sp": 68264.18,
+      "today": 71122.96,
+      "wtd": 767.93,
+      "commitment": 1024.38,
+      "comm_var": -256.51
+    }
+  },
+  "list": {
+    "heading": "BY RBH · RETAIL",
+    "count_label": "3 heads",
+    "hint": "Headline figure is Comm. Var · tap an RBH to view Area Heads",
+    "id_key": "rbh_id",
+    "items": [
+      {
+        "id": "Syed Shehryar Ali Zaidi",
+        "name": "Syed Shehryar Ali Zaidi",
+        "has_children": true,
+        "branch_count": 12,
+        "on_commitment": 3,
+        "off_commitment": 9,
+        "values": {
+          "sp": 19181.79,
+          "today": 19710.46,
+          "wtd": 29.08,
+          "commitment": 352.42,
+          "comm_var": -323.35
+        }
+      },
+      {
+        "id": "Wasif Tanwir",
+        "name": "Wasif Tanwir",
+        "has_children": true,
+        "branch_count": 12,
+        "on_commitment": 5,
+        "off_commitment": 7,
+        "values": {
+          "sp": 25164.11,
+          "today": 26070.05,
+          "wtd": 115.0,
+          "commitment": 325.9,
+          "comm_var": -210.93
+        }
+      },
+      {
+        "id": "Sahir Afif Khan",
+        "name": "Sahir Afif Khan",
+        "has_children": true,
+        "branch_count": 12,
+        "on_commitment": 7,
+        "off_commitment": 5,
+        "values": {
+          "sp": 23918.28,
+          "today": 25342.45,
+          "wtd": 623.85,
+          "commitment": 346.06,
+          "comm_var": 277.77
+        }
+      }
+    ]
+  }
+}

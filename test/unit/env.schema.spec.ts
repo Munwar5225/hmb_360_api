@@ -11,7 +11,7 @@ describe('env.schema', () => {
       PORT: 3000,
       API_PREFIX: 'api/v1',
       DB_PATH: './data/hmb360.sqlite',
-      MOCK_ASSETS_DIR: '../hmb_360/assets/mock',
+      MOCK_ASSETS_DIR: './assets/mock',
       DB_AUTO_BOOTSTRAP: true,
       AUTH_MODE: 'accept_any_token',
       ALLOW_DEV_ROLE_HEADERS: true,

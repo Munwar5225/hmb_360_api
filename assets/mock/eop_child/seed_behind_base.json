@@ -1,0 +1,892 @@
+{
+  "title": "Behind Base Analysis",
+  "as_of": "24-Jul-26",
+  "unit": "PKR Mn",
+  "columns": [
+    "01-Dec-25",
+    "26-Jul-26",
+    "YTD"
+  ],
+  "scope": {
+    "is_scoped": false,
+    "person": "Head Office",
+    "branch_count": 44
+  },
+  "segments": {
+    "retail": {
+      "book_head": "Faheem Elahi",
+      "total_label": "Total CM",
+      "volume_label": "Total - FE",
+      "summary_label": "SUMMARY – FE",
+      "heads": [
+        "Syed Shehryar Ali Zaidi",
+        "Wasif Tanwir",
+        "Sahir Afif Khan"
+      ],
+      "breakup": {
+        "manager": "6 / 12",
+        "manager_self": "7 / 12",
+        "service_center": "16 / 36"
+      },
+      "managers": [
+        {
+          "key": "B001",
+          "head": "Syed Shehryar Ali Zaidi",
+          "base": 411.39,
+          "current": 376.99,
+          "ytd": -34.4
+        },
+        {
+          "key": "B004",
+          "head": "Syed Shehryar Ali Zaidi",
+          "base": 1018.3,
+          "current": 965.56,
+          "ytd": -52.74
+        },
+        {
+          "key": "B007",
+          "head": "Syed Shehryar Ali Zaidi",
+          "base": 208.66,
+          "current": 193.19,
+          "ytd": -15.47
+        },
+        {
+          "key": "B010",
+          "head": "Syed Shehryar Ali Zaidi",
+          "base": 1360.01,
+          "current": 1523.04,
+          "ytd": 163.04
+        },
+        {
+          "key": "B013",
+          "head": "Wasif Tanwir",
+          "base": 428.44,
+          "current": 499.45,
+          "ytd": 71.01
+        },
+        {
+          "key": "B016",
+          "head": "Wasif Tanwir",
+          "base": 1036.17,
+          "current": 986.07,
+          "ytd": -50.1
+        },
+        {
+          "key": "B019",
+          "head": "Wasif Tanwir",
+          "base": 1129.22,
+          "current": 1359.53,
+          "ytd": 230.31
+        },
+        {
+          "key": "B022",
+          "head": "Wasif Tanwir",
+          "base": 311.51,
+          "current": 383.34,
+          "ytd": 71.83
+        },
+        {
+          "key": "B025",
+          "head": "Sahir Afif Khan",
+          "base": 1470.95,
+          "current": 1436.19,
+          "ytd": -34.77
+        },
+        {
+          "key": "B028",
+          "head": "Sahir Afif Khan",
+          "base": 666.67,
+          "current": 763.85,
+          "ytd": 97.18
+        },
+        {
+          "key": "B031",
+          "head": "Sahir Afif Khan",
+          "base": 1048.56,
+          "current": 993.71,
+          "ytd": -54.85
+        },
+        {
+          "key": "B034",
+          "head": "Sahir Afif Khan",
+          "base": 1312.35,
+          "current": 1412.35,
+          "ytd": 100.0
+        }
+      ],
+      "managers_self": [
+        {
+          "key": "B001",
+          "head": "Syed Shehryar Ali Zaidi",
+          "base": 847.27,
+          "current": 869.76,
+          "ytd": 22.49
+        },
+        {
+          "key": "B004",
+          "head": "Syed Shehryar Ali Zaidi",
+          "base": 968.79,
+          "current": 774.88,
+          "ytd": -193.91
+        },
+        {
+          "key": "B007",
+          "head": "Syed Shehryar Ali Zaidi",
+          "base": 1491.73,
+          "current": 1669.1,
+          "ytd": 177.37
+        },
+        {
+          "key": "B010",
+          "head": "Syed Shehryar Ali Zaidi",
+          "base": 271.04,
+          "current": 254.63,
+          "ytd": -16.41
+        },
+        {
+          "key": "B013",
+          "head": "Wasif Tanwir",
+          "base": 1152.3,
+          "current": 1387.62,
+          "ytd": 235.32
+        },
+        {
+          "key": "B016",
+          "head": "Wasif Tanwir",
+          "base": 229.94,
+          "current": 222.9,
+          "ytd": -7.04
+        },
+        {
+          "key": "B019",
+          "head": "Wasif Tanwir",
+          "base": 537.4,
+          "current": 580.68,
+          "ytd": 43.28
+        },
+        {
+          "key": "B022",
+          "head": "Wasif Tanwir",
+          "base": 1577.22,
+          "current": 1458.79,
+          "ytd": -118.44
+        },
+        {
+          "key": "B025",
+          "head": "Sahir Afif Khan",
+          "base": 1215.53,
+          "current": 1262.24,
+          "ytd": 46.71
+        },
+        {
+          "key": "B028",
+          "head": "Sahir Afif Khan",
+          "base": 333.98,
+          "current": 291.43,
+          "ytd": -42.55
+        },
+        {
+          "key": "B031",
+          "head": "Sahir Afif Khan",
+          "base": 1412.93,
+          "current": 1204.44,
+          "ytd": -208.5
+        },
+        {
+          "key": "B034",
+          "head": "Sahir Afif Khan",
+          "base": 1420.82,
+          "current": 1239.14,
+          "ytd": -181.68
+        }
+      ],
+      "service_centers": [
+        {
+          "key": "B001",
+          "name": "IBB - Clifton",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Karachi Area 1",
+          "area_head": "Soorat Khan",
+          "cluster_key": "B001",
+          "cluster_branch": "IBB - Clifton",
+          "cluster_manager": "Zeeshan Ali",
+          "stream": "Conventional Banking",
+          "base": 260.83,
+          "current": 272.68,
+          "ytd": 11.85
+        },
+        {
+          "key": "B002",
+          "name": "IBB - Clifton Main",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Karachi Area 1",
+          "area_head": "Soorat Khan",
+          "cluster_key": "B001",
+          "cluster_branch": "IBB - Clifton",
+          "cluster_manager": "Zeeshan Ali",
+          "stream": "Conventional Banking",
+          "base": 620.66,
+          "current": 651.35,
+          "ytd": 30.69
+        },
+        {
+          "key": "B003",
+          "name": "IBB - Clifton Market",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Karachi Area 1",
+          "area_head": "Soorat Khan",
+          "cluster_key": "B001",
+          "cluster_branch": "IBB - Clifton",
+          "cluster_manager": "Zeeshan Ali",
+          "stream": "Conventional Banking",
+          "base": 1487.79,
+          "current": 1650.24,
+          "ytd": 162.44
+        },
+        {
+          "key": "B004",
+          "name": "IBB - Saddar",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Karachi Area 1",
+          "area_head": "Soorat Khan",
+          "cluster_key": "B004",
+          "cluster_branch": "IBB - Saddar",
+          "cluster_manager": "Hina Raza",
+          "stream": "Islamic Banking",
+          "base": 1114.3,
+          "current": 965.33,
+          "ytd": -148.97
+        },
+        {
+          "key": "B005",
+          "name": "IBB - Saddar Main",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Karachi Area 1",
+          "area_head": "Soorat Khan",
+          "cluster_key": "B004",
+          "cluster_branch": "IBB - Saddar",
+          "cluster_manager": "Hina Raza",
+          "stream": "Conventional Banking",
+          "base": 713.17,
+          "current": 734.44,
+          "ytd": 21.27
+        },
+        {
+          "key": "B006",
+          "name": "IBB - Saddar Market",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Karachi Area 1",
+          "area_head": "Soorat Khan",
+          "cluster_key": "B004",
+          "cluster_branch": "IBB - Saddar",
+          "cluster_manager": "Hina Raza",
+          "stream": "Conventional Banking",
+          "base": 1174.03,
+          "current": 1128.88,
+          "ytd": -45.16
+        },
+        {
+          "key": "B007",
+          "name": "IBB - Hyderabad",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Hyderabad Area",
+          "area_head": "Kamran Javed",
+          "cluster_key": "B007",
+          "cluster_branch": "IBB - Hyderabad",
+          "cluster_manager": "Asif Memon",
+          "stream": "Conventional Banking",
+          "base": 924.98,
+          "current": 956.46,
+          "ytd": 31.48
+        },
+        {
+          "key": "B008",
+          "name": "IBB - Hyderabad Main",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Hyderabad Area",
+          "area_head": "Kamran Javed",
+          "cluster_key": "B007",
+          "cluster_branch": "IBB - Hyderabad",
+          "cluster_manager": "Asif Memon",
+          "stream": "Islamic Banking",
+          "base": 547.38,
+          "current": 519.4,
+          "ytd": -27.98
+        },
+        {
+          "key": "B009",
+          "name": "IBB - Hyderabad Market",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Hyderabad Area",
+          "area_head": "Kamran Javed",
+          "cluster_key": "B007",
+          "cluster_branch": "IBB - Hyderabad",
+          "cluster_manager": "Asif Memon",
+          "stream": "Conventional Banking",
+          "base": 1082.87,
+          "current": 941.09,
+          "ytd": -141.79
+        },
+        {
+          "key": "B010",
+          "name": "IBB - Sukkur",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Hyderabad Area",
+          "area_head": "Kamran Javed",
+          "cluster_key": "B010",
+          "cluster_branch": "IBB - Sukkur",
+          "cluster_manager": "Rabia Soomro",
+          "stream": "Conventional Banking",
+          "base": 196.09,
+          "current": 167.89,
+          "ytd": -28.2
+        },
+        {
+          "key": "B011",
+          "name": "IBB - Sukkur Main",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Hyderabad Area",
+          "area_head": "Kamran Javed",
+          "cluster_key": "B010",
+          "cluster_branch": "IBB - Sukkur",
+          "cluster_manager": "Rabia Soomro",
+          "stream": "Conventional Banking",
+          "base": 1112.3,
+          "current": 956.84,
+          "ytd": -155.46
+        },
+        {
+          "key": "B012",
+          "name": "IBB - Sukkur Market",
+          "head": "Syed Shehryar Ali Zaidi",
+          "area": "Hyderabad Area",
+          "area_head": "Kamran Javed",
+          "cluster_key": "B010",
+          "cluster_branch": "IBB - Sukkur",
+          "cluster_manager": "Rabia Soomro",
+          "stream": "Islamic Banking",
+          "base": 685.75,
+          "current": 626.99,
+          "ytd": -58.75
+        },
+        {
+          "key": "B013",
+          "name": "IBB - Gulberg",
+          "head": "Wasif Tanwir",
+          "area": "Lahore Area 1",
+          "area_head": "Adnan Tariq",
+          "cluster_key": "B013",
+          "cluster_branch": "IBB - Gulberg",
+          "cluster_manager": "Muhammad Aamir Meraj",
+          "stream": "Conventional Banking",
+          "base": 207.05,
+          "current": 177.78,
+          "ytd": -29.27
+        },
+        {
+          "key": "B014",
+          "name": "IBB - Gulberg Main",
+          "head": "Wasif Tanwir",
+          "area": "Lahore Area 1",
+          "area_head": "Adnan Tariq",
+          "cluster_key": "B013",
+          "cluster_branch": "IBB - Gulberg",
+          "cluster_manager": "Muhammad Aamir Meraj",
+          "stream": "Conventional Banking",
+          "base": 619.26,
+          "current": 751.67,
+          "ytd": 132.41
+        },
+        {
+          "key": "B015",
+          "name": "IBB - Gulberg Market",
+          "head": "Wasif Tanwir",
+          "area": "Lahore Area 1",
+          "area_head": "Adnan Tariq",
+          "cluster_key": "B013",
+          "cluster_branch": "IBB - Gulberg",
+          "cluster_manager": "Muhammad Aamir Meraj",
+          "stream": "Conventional Banking",
+          "base": 599.37,
+          "current": 713.9,
+          "ytd": 114.52
+        },
+        {
+          "key": "B016",
+          "name": "IBB - Model Town",
+          "head": "Wasif Tanwir",
+          "area": "Lahore Area 1",
+          "area_head": "Adnan Tariq",
+          "cluster_key": "B016",
+          "cluster_branch": "IBB - Model Town",
+          "cluster_manager": "Sana Iqbal",
+          "stream": "Islamic Banking",
+          "base": 1362.31,
+          "current": 1434.68,
+          "ytd": 72.37
+        },
+        {
+          "key": "B017",
+          "name": "IBB - Model Town Main",
+          "head": "Wasif Tanwir",
+          "area": "Lahore Area 1",
+          "area_head": "Adnan Tariq",
+          "cluster_key": "B016",
+          "cluster_branch": "IBB - Model Town",
+          "cluster_manager": "Sana Iqbal",
+          "stream": "Conventional Banking",
+          "base": 331.09,
+          "current": 342.25,
+          "ytd": 11.16
+        },
+        {
+          "key": "B018",
+          "name": "IBB - Model Town Market",
+          "head": "Wasif Tanwir",
+          "area": "Lahore Area 1",
+          "area_head": "Adnan Tariq",
+          "cluster_key": "B016",
+          "cluster_branch": "IBB - Model Town",
+          "cluster_manager": "Sana Iqbal",
+          "stream": "Conventional Banking",
+          "base": 830.96,
+          "current": 946.46,
+          "ytd": 115.51
+        },
+        {
+          "key": "B019",
+          "name": "IBB - Blue Area",
+          "head": "Wasif Tanwir",
+          "area": "Islamabad Area",
+          "area_head": "Haroon Jamil",
+          "cluster_key": "B019",
+          "cluster_branch": "IBB - Blue Area",
+          "cluster_manager": "Bilal Ahmed",
+          "stream": "Conventional Banking",
+          "base": 435.14,
+          "current": 492.54,
+          "ytd": 57.4
+        },
+        {
+          "key": "B020",
+          "name": "IBB - Blue Area Main",
+          "head": "Wasif Tanwir",
+          "area": "Islamabad Area",
+          "area_head": "Haroon Jamil",
+          "cluster_key": "B019",
+          "cluster_branch": "IBB - Blue Area",
+          "cluster_manager": "Bilal Ahmed",
+          "stream": "Islamic Banking",
+          "base": 1065.29,
+          "current": 916.66,
+          "ytd": -148.63
+        },
+        {
+          "key": "B021",
+          "name": "IBB - Blue Area Market",
+          "head": "Wasif Tanwir",
+          "area": "Islamabad Area",
+          "area_head": "Haroon Jamil",
+          "cluster_key": "B019",
+          "cluster_branch": "IBB - Blue Area",
+          "cluster_manager": "Bilal Ahmed",
+          "stream": "Conventional Banking",
+          "base": 811.71,
+          "current": 680.82,
+          "ytd": -130.89
+        },
+        {
+          "key": "B022",
+          "name": "IBB - F-10",
+          "head": "Wasif Tanwir",
+          "area": "Islamabad Area",
+          "area_head": "Haroon Jamil",
+          "cluster_key": "B022",
+          "cluster_branch": "IBB - F-10",
+          "cluster_manager": "Nadia Khan",
+          "stream": "Conventional Banking",
+          "base": 1532.25,
+          "current": 1758.43,
+          "ytd": 226.18
+        },
+        {
+          "key": "B023",
+          "name": "IBB - F-10 Main",
+          "head": "Wasif Tanwir",
+          "area": "Islamabad Area",
+          "area_head": "Haroon Jamil",
+          "cluster_key": "B022",
+          "cluster_branch": "IBB - F-10",
+          "cluster_manager": "Nadia Khan",
+          "stream": "Conventional Banking",
+          "base": 729.44,
+          "current": 795.48,
+          "ytd": 66.04
+        },
+        {
+          "key": "B024",
+          "name": "IBB - F-10 Market",
+          "head": "Wasif Tanwir",
+          "area": "Islamabad Area",
+          "area_head": "Haroon Jamil",
+          "cluster_key": "B022",
+          "cluster_branch": "IBB - F-10",
+          "cluster_manager": "Nadia Khan",
+          "stream": "Islamic Banking",
+          "base": 1043.73,
+          "current": 1247.8,
+          "ytd": 204.08
+        },
+        {
+          "key": "B025",
+          "name": "IBB - Multan Cantt",
+          "head": "Sahir Afif Khan",
+          "area": "Multan Area",
+          "area_head": "Liaqat Ali",
+          "cluster_key": "B025",
+          "cluster_branch": "IBB - Multan Cantt",
+          "cluster_manager": "Usman Ghani",
+          "stream": "Conventional Banking",
+          "base": 927.99,
+          "current": 1066.17,
+          "ytd": 138.18
+        },
+        {
+          "key": "B026",
+          "name": "IBB - Multan Cantt Main",
+          "head": "Sahir Afif Khan",
+          "area": "Multan Area",
+          "area_head": "Liaqat Ali",
+          "cluster_key": "B025",
+          "cluster_branch": "IBB - Multan Cantt",
+          "cluster_manager": "Usman Ghani",
+          "stream": "Conventional Banking",
+          "base": 1225.46,
+          "current": 1482.02,
+          "ytd": 256.57
+        },
+        {
+          "key": "B027",
+          "name": "IBB - Multan Cantt Market",
+          "head": "Sahir Afif Khan",
+          "area": "Multan Area",
+          "area_head": "Liaqat Ali",
+          "cluster_key": "B025",
+          "cluster_branch": "IBB - Multan Cantt",
+          "cluster_manager": "Usman Ghani",
+          "stream": "Conventional Banking",
+          "base": 1348.25,
+          "current": 1587.18,
+          "ytd": 238.93
+        },
+        {
+          "key": "B028",
+          "name": "IBB - Bahawalpur",
+          "head": "Sahir Afif Khan",
+          "area": "Multan Area",
+          "area_head": "Liaqat Ali",
+          "cluster_key": "B028",
+          "cluster_branch": "IBB - Bahawalpur",
+          "cluster_manager": "Ayesha Malik",
+          "stream": "Islamic Banking",
+          "base": 642.31,
+          "current": 548.38,
+          "ytd": -93.93
+        },
+        {
+          "key": "B029",
+          "name": "IBB - Bahawalpur Main",
+          "head": "Sahir Afif Khan",
+          "area": "Multan Area",
+          "area_head": "Liaqat Ali",
+          "cluster_key": "B028",
+          "cluster_branch": "IBB - Bahawalpur",
+          "cluster_manager": "Ayesha Malik",
+          "stream": "Conventional Banking",
+          "base": 848.25,
+          "current": 758.03,
+          "ytd": -90.21
+        },
+        {
+          "key": "B030",
+          "name": "IBB - Bahawalpur Market",
+          "head": "Sahir Afif Khan",
+          "area": "Multan Area",
+          "area_head": "Liaqat Ali",
+          "cluster_key": "B028",
+          "cluster_branch": "IBB - Bahawalpur",
+          "cluster_manager": "Ayesha Malik",
+          "stream": "Conventional Banking",
+          "base": 301.91,
+          "current": 315.78,
+          "ytd": 13.87
+        },
+        {
+          "key": "B031",
+          "name": "IBB - Quetta",
+          "head": "Sahir Afif Khan",
+          "area": "Quetta Area",
+          "area_head": "Altaf Hussain",
+          "cluster_key": "B031",
+          "cluster_branch": "IBB - Quetta",
+          "cluster_manager": "Tariq Baloch",
+          "stream": "Conventional Banking",
+          "base": 549.3,
+          "current": 528.31,
+          "ytd": -20.98
+        },
+        {
+          "key": "B032",
+          "name": "IBB - Quetta Main",
+          "head": "Sahir Afif Khan",
+          "area": "Quetta Area",
+          "area_head": "Altaf Hussain",
+          "cluster_key": "B031",
+          "cluster_branch": "IBB - Quetta",
+          "cluster_manager": "Tariq Baloch",
+          "stream": "Islamic Banking",
+          "base": 607.29,
+          "current": 591.71,
+          "ytd": -15.58
+        },
+        {
+          "key": "B033",
+          "name": "IBB - Quetta Market",
+          "head": "Sahir Afif Khan",
+          "area": "Quetta Area",
+          "area_head": "Altaf Hussain",
+          "cluster_key": "B031",
+          "cluster_branch": "IBB - Quetta",
+          "cluster_manager": "Tariq Baloch",
+          "stream": "Conventional Banking",
+          "base": 403.19,
+          "current": 464.5,
+          "ytd": 61.31
+        },
+        {
+          "key": "B034",
+          "name": "IBB - Zhob",
+          "head": "Sahir Afif Khan",
+          "area": "Quetta Area",
+          "area_head": "Altaf Hussain",
+          "cluster_key": "B034",
+          "cluster_branch": "IBB - Zhob",
+          "cluster_manager": "Farah Naz",
+          "stream": "Conventional Banking",
+          "base": 907.85,
+          "current": 758.49,
+          "ytd": -149.37
+        },
+        {
+          "key": "B035",
+          "name": "IBB - Zhob Main",
+          "head": "Sahir Afif Khan",
+          "area": "Quetta Area",
+          "area_head": "Altaf Hussain",
+          "cluster_key": "B034",
+          "cluster_branch": "IBB - Zhob",
+          "cluster_manager": "Farah Naz",
+          "stream": "Conventional Banking",
+          "base": 533.43,
+          "current": 575.9,
+          "ytd": 42.47
+        },
+        {
+          "key": "B036",
+          "name": "IBB - Zhob Market",
+          "head": "Sahir Afif Khan",
+          "area": "Quetta Area",
+          "area_head": "Altaf Hussain",
+          "cluster_key": "B034",
+          "cluster_branch": "IBB - Zhob",
+          "cluster_manager": "Farah Naz",
+          "stream": "Islamic Banking",
+          "base": 341.52,
+          "current": 290.64,
+          "ytd": -50.89
+        }
+      ]
+    },
+    "sme": {
+      "book_head": "Aamir Hameed Piracha",
+      "total_label": "Total HM",
+      "volume_label": "Total - AHP",
+      "summary_label": "SUMMARY – AHP",
+      "heads": [
+        "Nouman Mughal",
+        "Aamir Raza"
+      ],
+      "breakup": {
+        "manager": "0 / 4",
+        "manager_self": "1 / 4",
+        "service_center": "3 / 8"
+      },
+      "managers": [
+        {
+          "key": "H101",
+          "head": "Nouman Mughal",
+          "base": 364.49,
+          "current": 409.35,
+          "ytd": 44.86
+        },
+        {
+          "key": "H102",
+          "head": "Nouman Mughal",
+          "base": 945.54,
+          "current": 1026.63,
+          "ytd": 81.09
+        },
+        {
+          "key": "H201",
+          "head": "Aamir Raza",
+          "base": 1342.8,
+          "current": 1361.11,
+          "ytd": 18.32
+        },
+        {
+          "key": "H202",
+          "head": "Aamir Raza",
+          "base": 1362.09,
+          "current": 1558.56,
+          "ytd": 196.47
+        }
+      ],
+      "managers_self": [
+        {
+          "key": "H101",
+          "head": "Nouman Mughal",
+          "base": 1212.24,
+          "current": 1453.41,
+          "ytd": 241.18
+        },
+        {
+          "key": "H102",
+          "head": "Nouman Mughal",
+          "base": 1358.78,
+          "current": 1579.03,
+          "ytd": 220.25
+        },
+        {
+          "key": "H201",
+          "head": "Aamir Raza",
+          "base": 707.25,
+          "current": 684.97,
+          "ytd": -22.27
+        },
+        {
+          "key": "H202",
+          "head": "Aamir Raza",
+          "base": 865.52,
+          "current": 982.78,
+          "ytd": 117.27
+        }
+      ],
+      "service_centers": [
+        {
+          "key": "B037",
+          "name": "DHA Branch Lahore SME",
+          "head": "Nouman Mughal",
+          "area": "SME North",
+          "hub_key": "H101",
+          "hub_name": "DHA Branch Lahore",
+          "hub_manager": "Tariq Mehmood",
+          "stream": "Conventional Banking",
+          "base": 1276.5,
+          "current": 1441.61,
+          "ytd": 165.11
+        },
+        {
+          "key": "B038",
+          "name": "DHA Branch Lahore BB",
+          "head": "Nouman Mughal",
+          "area": "SME North",
+          "hub_key": "H101",
+          "hub_name": "DHA Branch Lahore",
+          "hub_manager": "Tariq Mehmood",
+          "stream": "Conventional Banking",
+          "base": 434.56,
+          "current": 369.31,
+          "ytd": -65.24
+        },
+        {
+          "key": "B039",
+          "name": "Rawalpindi Hub SME",
+          "head": "Nouman Mughal",
+          "area": "SME North",
+          "hub_key": "H102",
+          "hub_name": "Rawalpindi Hub",
+          "hub_manager": "Saima Akhtar",
+          "stream": "Conventional Banking",
+          "base": 778.74,
+          "current": 895.61,
+          "ytd": 116.87
+        },
+        {
+          "key": "B040",
+          "name": "Rawalpindi Hub BB",
+          "head": "Nouman Mughal",
+          "area": "SME North",
+          "hub_key": "H102",
+          "hub_name": "Rawalpindi Hub",
+          "hub_manager": "Saima Akhtar",
+          "stream": "Islamic Banking",
+          "base": 1047.49,
+          "current": 1072.15,
+          "ytd": 24.66
+        },
+        {
+          "key": "B041",
+          "name": "Karachi SITE Hub SME",
+          "head": "Aamir Raza",
+          "area": "SME South",
+          "hub_key": "H201",
+          "hub_name": "Karachi SITE Hub",
+          "hub_manager": "Khalid Shah",
+          "stream": "Conventional Banking",
+          "base": 1029.25,
+          "current": 913.89,
+          "ytd": -115.36
+        },
+        {
+          "key": "B042",
+          "name": "Karachi SITE Hub BB",
+          "head": "Aamir Raza",
+          "area": "SME South",
+          "hub_key": "H201",
+          "hub_name": "Karachi SITE Hub",
+          "hub_manager": "Khalid Shah",
+          "stream": "Conventional Banking",
+          "base": 1414.38,
+          "current": 1288.49,
+          "ytd": -125.89
+        },
+        {
+          "key": "B043",
+          "name": "Hyderabad Hub SME",
+          "head": "Aamir Raza",
+          "area": "SME South",
+          "hub_key": "H202",
+          "hub_name": "Hyderabad Hub",
+          "hub_manager": "Mehwish Ali",
+          "stream": "Conventional Banking",
+          "base": 1034.87,
+          "current": 1164.55,
+          "ytd": 129.68
+        },
+        {
+          "key": "B044",
+          "name": "Hyderabad Hub BB",
+          "head": "Aamir Raza",
+          "area": "SME South",
+          "hub_key": "H202",
+          "hub_name": "Hyderabad Hub",
+          "hub_manager": "Mehwish Ali",
+          "stream": "Conventional Banking",
+          "base": 1036.71,
+          "current": 1149.06,
+          "ytd": 112.36
+        }
+      ]
+    }
+  }
+}

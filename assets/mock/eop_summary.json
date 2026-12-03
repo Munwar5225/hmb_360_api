@@ -1,0 +1,378 @@
+{
+  "as_of_date": "2026-09-22",
+  "total_deposit": {
+    "eop": 415320.22,
+    "target": 458754.75,
+    "achievement_pct": 90.53,
+    "odc": 670.56,
+    "odc_pct": 0.16,
+    "mtd": 5287.76,
+    "mtd_pct": 1.29,
+    "ytd": 52594.58,
+    "ytd_pct": 14.5,
+    "variance": -43434.53,
+    "variance_pct": -9.47,
+    "per_branch": {
+      "branch_count": 108,
+      "current": 3845.56,
+      "base": 3358.57,
+      "base_label": "Dec-25",
+      "step": 486.99,
+      "growth_pct": 14.5
+    },
+    "breakdown": [
+      {
+        "id": "ca",
+        "name": "CA",
+        "share_pct": 43.74
+      },
+      {
+        "id": "sa",
+        "name": "SA",
+        "share_pct": 23.66
+      },
+      {
+        "id": "hcs",
+        "name": "HCS",
+        "share_pct": 10.16
+      },
+      {
+        "id": "td",
+        "name": "TD",
+        "share_pct": 22.45
+      }
+    ]
+  },
+  "child_reports": [
+    {
+      "id": "movement",
+      "name": "RBH YTD Movement",
+      "description": "CA Campaign Tracker · YTD avg change from 26-Aug-26"
+    },
+    {
+      "id": "flows",
+      "name": "Inflow / Outflow",
+      "description": "Top 5 Branch & Client Inflow / Outflow · ODC / MTD / YTD"
+    },
+    {
+      "id": "week_on_week",
+      "name": "Week on Week",
+      "description": "Weekly Service Centre Performance Report"
+    },
+    {
+      "id": "behind_base",
+      "name": "Behind Base",
+      "description": "Behind Base Analysis · CM / HM & Service Center"
+    }
+  ],
+  "graph": {
+    "tabs": [
+      "Total CA",
+      "Total SA",
+      "Total HCS",
+      "Total TD",
+      "Total CASA"
+    ],
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "Total Deposits",
+            "color": "#047857",
+            "target": 458754.75,
+            "values": [
+              362725.64,
+              376292.31,
+              396052.35,
+              410032.46,
+              414649.66,
+              415320.22
+            ]
+          },
+          {
+            "name": "Total CA",
+            "color": "#059669",
+            "target": 190000.0,
+            "values": [
+              150210.45,
+              158032.11,
+              171440.9,
+              178902.37,
+              181210.02,
+              181663.68
+            ]
+          },
+          {
+            "name": "Total SA",
+            "color": "#3867D6",
+            "target": 105000.0,
+            "values": [
+              90130.0,
+              92450.2,
+              95010.75,
+              97039.85,
+              98130.0,
+              98250.4
+            ]
+          },
+          {
+            "name": "Total HCS",
+            "color": "#C98A04",
+            "target": 45000.0,
+            "values": [
+              39029.55,
+              39800.0,
+              40650.3,
+              41769.95,
+              42144.95,
+              42180.15
+            ]
+          },
+          {
+            "name": "Total TD",
+            "color": "#7C4DDB",
+            "target": 118754.75,
+            "values": [
+              83355.64,
+              86010.0,
+              88950.4,
+              92320.29,
+              93164.69,
+              93225.99
+            ]
+          },
+          {
+            "name": "Total CASA",
+            "color": "#0D9488",
+            "target": 295000.0,
+            "values": [
+              240340.45,
+              250482.31,
+              266451.65,
+              275942.22,
+              279340.02,
+              279914.08
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Total Deposits",
+            "color": "#047857",
+            "values": [
+              402591.05,
+              410442.22
+            ]
+          },
+          {
+            "name": "Total CA",
+            "color": "#059669",
+            "values": [
+              176300.4,
+              179850.77
+            ]
+          },
+          {
+            "name": "Total SA",
+            "color": "#3867D6",
+            "values": [
+              95200.3,
+              96820.45
+            ]
+          },
+          {
+            "name": "Total HCS",
+            "color": "#C98A04",
+            "values": [
+              40980.1,
+              41760.2
+            ]
+          },
+          {
+            "name": "Total TD",
+            "color": "#7C4DDB",
+            "values": [
+              90110.25,
+              92010.8
+            ]
+          },
+          {
+            "name": "Total CASA",
+            "color": "#0D9488",
+            "values": [
+              271500.7,
+              276671.22
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Total Deposits",
+            "color": "#047857",
+            "values": [
+              351843.87,
+              390837.03,
+              385621.7,
+              389811.14
+            ]
+          },
+          {
+            "name": "Total CA",
+            "color": "#059669",
+            "values": [
+              145704.14,
+              169930.7,
+              168420.5,
+              170110.24
+            ]
+          },
+          {
+            "name": "Total SA",
+            "color": "#3867D6",
+            "values": [
+              87426.1,
+              93655.68,
+              92300.6,
+              93150.3
+            ]
+          },
+          {
+            "name": "Total HCS",
+            "color": "#C98A04",
+            "values": [
+              37858.66,
+              40225.35,
+              39800.4,
+              40250.1
+            ]
+          },
+          {
+            "name": "Total TD",
+            "color": "#7C4DDB",
+            "values": [
+              80854.97,
+              87025.3,
+              85100.2,
+              86300.5
+            ]
+          },
+          {
+            "name": "Total CASA",
+            "color": "#0D9488",
+            "values": [
+              233130.24,
+              263586.38,
+              260721.1,
+              263260.54
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "ca",
+      "name": "Current Account",
+      "eop": 181663.68,
+      "target": 190000.0,
+      "achievement_pct": 95.61,
+      "odc": 453.66,
+      "odc_pct": 0.25,
+      "mtd": 2761.31,
+      "mtd_pct": 1.54,
+      "ytd": 31453.23,
+      "ytd_pct": 20.94,
+      "variance": -8336.32,
+      "variance_pct": -4.39
+    },
+    {
+      "id": "sa",
+      "name": "Savings Account",
+      "eop": 98250.4,
+      "target": 105000.0,
+      "achievement_pct": 93.57,
+      "odc": 120.4,
+      "odc_pct": 0.12,
+      "mtd": 1210.55,
+      "mtd_pct": 1.25,
+      "ytd": 8120.4,
+      "ytd_pct": 9.01,
+      "variance": -6749.6,
+      "variance_pct": -6.43
+    },
+    {
+      "id": "hcs",
+      "name": "HCS",
+      "eop": 42180.15,
+      "target": 45000.0,
+      "achievement_pct": 93.73,
+      "odc": 35.2,
+      "odc_pct": 0.08,
+      "mtd": 410.2,
+      "mtd_pct": 0.98,
+      "ytd": 3150.6,
+      "ytd_pct": 8.07,
+      "variance": -2819.85,
+      "variance_pct": -6.27
+    },
+    {
+      "id": "td",
+      "name": "Term Deposit",
+      "eop": 93225.99,
+      "target": 118754.75,
+      "achievement_pct": 78.5,
+      "odc": 61.3,
+      "odc_pct": 0.07,
+      "mtd": 905.7,
+      "mtd_pct": 0.98,
+      "ytd": 9870.35,
+      "ytd_pct": 11.84,
+      "variance": -25528.76,
+      "variance_pct": -21.5
+    },
+    {
+      "id": "casa",
+      "name": "CASA",
+      "eop": 279914.08,
+      "target": 295000.0,
+      "achievement_pct": 94.89,
+      "odc": 574.06,
+      "odc_pct": 0.21,
+      "mtd": 3971.86,
+      "mtd_pct": 1.44,
+      "ytd": 39573.63,
+      "ytd_pct": 16.47,
+      "variance": -15085.92,
+      "variance_pct": -5.11
+    }
+  ]
+}

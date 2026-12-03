@@ -1,0 +1,379 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "345",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543233",
+      "options": [
+        {
+          "id": "543231",
+          "name": "Sana Mirza"
+        },
+        {
+          "id": "543232",
+          "name": "Adeel Raza"
+        },
+        {
+          "id": "543233",
+          "name": "Nadia Hussain"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432332",
+      "options": [
+        {
+          "id": "5432331",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432332",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432333",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "B104",
+      "options": [
+        {
+          "id": "B101",
+          "name": "IBB - Larkana"
+        },
+        {
+          "id": "B102",
+          "name": "IBB - Jacobabad"
+        },
+        {
+          "id": "B103",
+          "name": "IBB - Gulshan"
+        },
+        {
+          "id": "B104",
+          "name": "IBB - DHA Phase 5"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "B104 · Multan Area",
+    "branch_count": 1,
+    "achievement_pct": 93.93,
+    "per_branch": {
+      "branch_count": 1,
+      "current": 2757.33,
+      "base": 2886.68,
+      "base_label": "Dec-25",
+      "step": -129.35,
+      "growth_pct": -4.48
+    },
+    "values": {
+      "dec25": 2886.68,
+      "mar26": 2426.45,
+      "jun26": 2564.31,
+      "mstart": 2687.02,
+      "lwd": 2741.62,
+      "cur": 2757.33,
+      "target": 2935.53,
+      "odc": 15.71,
+      "mtd": 70.31,
+      "ytd": -129.35,
+      "variance": -178.2,
+      "spDec": 2771.21,
+      "spAug": 2536.74,
+      "ftmSep": 2688.39,
+      "ftmOct": 2729.75,
+      "ytdSep": 2509.17,
+      "ytdOct": 2564.31,
+      "mtdAvg": 41.36,
+      "ytdAvg": -206.9,
+      "ytdAugAvg": 27.57
+    },
+    "growth_pct": {
+      "odc": 0.57,
+      "mtd": 2.62,
+      "ytd": -4.48,
+      "variance": -6.07,
+      "mtdAvg": 1.54,
+      "ytdAvg": -7.47
+    }
+  },
+  "graph": {
+    "title": "IBB - DHA Phase 5",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "IBB - DHA Phase 5",
+            "target": 2935.53,
+            "values": [
+              2886.68,
+              2426.45,
+              2564.31,
+              2687.02,
+              2741.62,
+              2757.33
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "IBB - DHA Phase 5",
+            "values": [
+              2688.39,
+              2729.75
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "IBB - DHA Phase 5",
+            "values": [
+              2771.21,
+              2536.74,
+              2509.17,
+              2564.31
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "The one branch",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 2757.33,
+      "caption": "Biggest branch",
+      "footer": "1 branch in view",
+      "rows": [
+        {
+          "name": "IBB - DHA Phase 5",
+          "subtitle": "B104 · Multan Area",
+          "value": 2757.33,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "1 of 1 branches below their 31-Dec base",
+      "value": -129.35,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": [
+        {
+          "name": "IBB - DHA Phase 5",
+          "subtitle": "B104 · Multan Area",
+          "value": -129.35,
+          "neg_tone": true,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 106,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 1 of 1 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 1,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 12,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 106,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.8% of target",
+          "value": 125,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -19,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · IBB - DHA Phase 5",
+      "value": 1709.54,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 1196.68
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 512.86
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 1709.54
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": -45.27,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": -84.08,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · IBB - DHA Phase 5",
+      "value": 1047.79,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 733.45
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 314.34
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 1047.79
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": -28.46,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": -51.74,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "",
+    "items": []
+  }
+}

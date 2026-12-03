@@ -1,0 +1,371 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "344",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543228",
+      "options": [
+        {
+          "id": "543228",
+          "name": "Bilal Ahmed"
+        },
+        {
+          "id": "543229",
+          "name": "Hina Rehman"
+        },
+        {
+          "id": "543230",
+          "name": "Kamran Butt"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432283",
+      "options": [
+        {
+          "id": "5432281",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432282",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432283",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "B048",
+      "options": [
+        {
+          "id": "B045",
+          "name": "IBB - Saddar"
+        },
+        {
+          "id": "B046",
+          "name": "IBB - Nazimabad"
+        },
+        {
+          "id": "B047",
+          "name": "IBB - Johar"
+        },
+        {
+          "id": "B048",
+          "name": "IBB - Korangi"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "B048 · Lahore Area 1",
+    "branch_count": 1,
+    "achievement_pct": 94.95,
+    "per_branch": {
+      "branch_count": 1,
+      "current": 1899.16,
+      "base": 1589.64,
+      "base_label": "Dec-25",
+      "step": 309.52,
+      "growth_pct": 19.47
+    },
+    "values": {
+      "dec25": 1589.64,
+      "mar26": 1671.26,
+      "jun26": 1766.22,
+      "mstart": 1850.0,
+      "lwd": 1873.84,
+      "cur": 1899.16,
+      "target": 2000.11,
+      "odc": 25.32,
+      "mtd": 49.16,
+      "ytd": 309.52,
+      "variance": -100.95,
+      "spDec": 1526.05,
+      "spAug": 1747.22,
+      "ftmSep": 1851.68,
+      "ftmOct": 1880.17,
+      "ytdSep": 1728.23,
+      "ytdOct": 1766.22,
+      "mtdAvg": 28.49,
+      "ytdAvg": 240.17,
+      "ytdAugAvg": 19.0
+    },
+    "growth_pct": {
+      "odc": 1.35,
+      "mtd": 2.66,
+      "ytd": 19.47,
+      "variance": -5.05,
+      "mtdAvg": 1.54,
+      "ytdAvg": 15.74
+    }
+  },
+  "graph": {
+    "title": "IBB - Korangi",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "IBB - Korangi",
+            "target": 2000.11,
+            "values": [
+              1589.64,
+              1671.26,
+              1766.22,
+              1850.0,
+              1873.84,
+              1899.16
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "IBB - Korangi",
+            "values": [
+              1851.68,
+              1880.17
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "IBB - Korangi",
+            "values": [
+              1526.05,
+              1747.22,
+              1728.23,
+              1766.22
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "The one branch",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 1899.16,
+      "caption": "Biggest branch",
+      "footer": "1 branch in view",
+      "rows": [
+        {
+          "name": "IBB - Korangi",
+          "subtitle": "B048 · Lahore Area 1",
+          "value": 1899.16,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Usman Ghani\nRBH: Wasif Tanwir\nIslamic Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "0 of 1 branches below their 31-Dec base",
+      "value": 0.0,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": []
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 106,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 1 of 1 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 1,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 12,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 106,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.8% of target",
+          "value": 125,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -19,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · IBB - Korangi",
+      "value": 1177.48,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 824.24
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 353.24
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 1177.48
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 108.33,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 201.19,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · IBB - Korangi",
+      "value": 721.68,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 505.18
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 216.5
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 721.68
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 68.09,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 123.81,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "",
+    "items": []
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "343",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543226",
+      "options": [
+        {
+          "id": "543225",
+          "name": "Soorat Khan"
+        },
+        {
+          "id": "543226",
+          "name": "Imran Sheikh"
+        },
+        {
+          "id": "543227",
+          "name": "Farhan Qureshi"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432263",
+      "options": [
+        {
+          "id": "5432261",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432262",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432263",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "B023",
+      "options": [
+        {
+          "id": "B021",
+          "name": "IBB - Saddar"
+        },
+        {
+          "id": "B022",
+          "name": "IBB - Nazimabad"
+        },
+        {
+          "id": "B023",
+          "name": "IBB - Johar"
+        },
+        {
+          "id": "B024",
+          "name": "IBB - Korangi"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "B023 · Karachi Area 2",
+    "branch_count": 1,
+    "achievement_pct": 103.95,
+    "per_branch": {
+      "branch_count": 1,
+      "current": 1585.86,
+      "base": 1636.51,
+      "base_label": "Dec-25",
+      "step": -50.65,
+      "growth_pct": -3.1
+    },
+    "values": {
+      "dec25": 1636.51,
+      "mar26": 1395.56,
+      "jun26": 1474.85,
+      "mstart": 1592.55,
+      "lwd": 1581.32,
+      "cur": 1585.86,
+      "target": 1525.58,
+      "odc": 4.54,
+      "mtd": -6.69,
+      "ytd": -50.65,
+      "variance": 60.28,
+      "spDec": 1571.05,
+      "spAug": 1458.99,
+      "ftmSep": 1546.21,
+      "ftmOct": 1570.0,
+      "ytdSep": 1443.13,
+      "ytdOct": 1474.85,
+      "mtdAvg": 23.79,
+      "ytdAvg": -96.2,
+      "ytdAugAvg": 15.86
+    },
+    "growth_pct": {
+      "odc": 0.29,
+      "mtd": -0.42,
+      "ytd": -3.1,
+      "variance": 3.95,
+      "mtdAvg": 1.54,
+      "ytdAvg": -6.12
+    }
+  },
+  "graph": {
+    "title": "IBB - Johar",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "IBB - Johar",
+            "target": 1525.58,
+            "values": [
+              1636.51,
+              1395.56,
+              1474.85,
+              1592.55,
+              1581.32,
+              1585.86
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "IBB - Johar",
+            "values": [
+              1546.21,
+              1570.0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "IBB - Johar",
+            "values": [
+              1571.05,
+              1458.99,
+              1443.13,
+              1474.85
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "The one branch",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 1585.86,
+      "caption": "Biggest branch",
+      "footer": "1 branch in view",
+      "rows": [
+        {
+          "name": "IBB - Johar",
+          "subtitle": "B023 · Karachi Area 2",
+          "value": 1585.86,
+          "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "1 of 1 branches below their 31-Dec base",
+      "value": -50.65,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": [
+        {
+          "name": "IBB - Johar",
+          "subtitle": "B023 · Karachi Area 2",
+          "value": -50.65,
+          "neg_tone": true,
+          "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 106,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 1 of 1 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 1,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 12,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 106,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.8% of target",
+          "value": 125,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -19,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · IBB - Johar",
+      "value": 983.23,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 688.26
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 294.97
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 983.23
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": -17.73,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": -32.92,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · IBB - Johar",
+      "value": 602.63,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 421.84
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 180.79
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 602.63
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": -11.14,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": -20.26,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "",
+    "items": []
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "title": "Behind Base Analysis",
+  "subtitle": "as of 24-Jul-26 · Retail · PKR Mn",
+  "unit": "PKR Mn",
+  "columns": [
+    "01-Dec-25",
+    "26-Jul-26",
+    "YTD"
+  ],
+  "summary": {
+    "style": "overview",
+    "title": "Total CM",
+    "volume_heading": "RBH WISE SUMMARY · VOLUME",
+    "volume_label": "TOTAL - FE (RETAIL)",
+    "counts": [
+      {
+        "label": "CM (12)",
+        "short_label": "CM",
+        "total": 12,
+        "behind": 6,
+        "above": 6
+      },
+      {
+        "label": "CM SELF",
+        "short_label": "CM Self",
+        "behind": 7,
+        "above": 5
+      },
+      {
+        "label": "SC (36)",
+        "short_label": "Service Center",
+        "total": 36,
+        "behind": 16,
+        "above": 20
+      }
+    ],
+    "base": 28124.5,
+    "current": 28797.17,
+    "ytd": 672.67
+  },
+  "breakup": {
+    "heading": "CONSOLIDATED – BREAKUP",
+    "trailing": "Behind base",
+    "title": "SUMMARY – FE",
+    "badge": "Retail",
+    "rows": [
+      {
+        "label": "Cluster Mgr.",
+        "behind": 6,
+        "total": 12,
+        "behind_pct": 50.0
+      },
+      {
+        "label": "Cluster Mgr. Self",
+        "behind": 7,
+        "total": 12,
+        "behind_pct": 58.3
+      },
+      {
+        "label": "Service Center",
+        "behind": 16,
+        "total": 36,
+        "behind_pct": 44.4
+      }
+    ]
+  },
+  "list": {
+    "heading": "BY RBH · RETAIL · FAHEEM ELAHI",
+    "count_label": "3 RBHs",
+    "hint": "Behind / Above counts · tap an RBH to view Area Heads",
+    "id_key": "rbh_id",
+    "items": [
+      {
+        "id": "Syed Shehryar Ali Zaidi",
+        "name": "Syed Shehryar Ali Zaidi",
+        "has_children": true,
+        "tip": "Retail · under Faheem Elahi\nCM: 4\nService Center: 12",
+        "counts": [
+          {
+            "label": "CM (4)",
+            "behind": 3,
+            "above": 1
+          },
+          {
+            "label": "CM SELF",
+            "behind": 2,
+            "above": 2
+          },
+          {
+            "label": "SC (12)",
+            "behind": 7,
+            "above": 5
+          }
+        ]
+      },
+      {
+        "id": "Sahir Afif Khan",
+        "name": "Sahir Afif Khan",
+        "has_children": true,
+        "tip": "Retail · under Faheem Elahi\nCM: 4\nService Center: 12",
+        "counts": [
+          {
+            "label": "CM (4)",
+            "behind": 2,
+            "above": 2
+          },
+          {
+            "label": "CM SELF",
+            "behind": 3,
+            "above": 1
+          },
+          {
+            "label": "SC (12)",
+            "behind": 6,
+            "above": 6
+          }
+        ]
+      },
+      {
+        "id": "Wasif Tanwir",
+        "name": "Wasif Tanwir",
+        "has_children": true,
+        "tip": "Retail · under Faheem Elahi\nCM: 4\nService Center: 12",
+        "counts": [
+          {
+            "label": "CM (4)",
+            "behind": 1,
+            "above": 3
+          },
+          {
+            "label": "CM SELF",
+            "behind": 2,
+            "above": 2
+          },
+          {
+            "label": "SC (12)",
+            "behind": 3,
+            "above": 9
+          }
+        ]
+      }
+    ]
+  }
+}

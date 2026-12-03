@@ -1,0 +1,550 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "345",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543231",
+      "options": [
+        {
+          "id": "543231",
+          "name": "Sana Mirza"
+        },
+        {
+          "id": "543232",
+          "name": "Adeel Raza"
+        },
+        {
+          "id": "543233",
+          "name": "Nadia Hussain"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432311",
+      "options": [
+        {
+          "id": "5432311",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432312",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432313",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "",
+      "options": [
+        {
+          "id": "B073",
+          "name": "IBB - Clifton"
+        },
+        {
+          "id": "B074",
+          "name": "IBB - Karachi Main"
+        },
+        {
+          "id": "B075",
+          "name": "IBB - Hyderabad"
+        },
+        {
+          "id": "B076",
+          "name": "IBB - Sukkur"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "Islamabad Area · Central Region",
+    "branch_count": 4,
+    "achievement_pct": 99.08,
+    "per_branch": {
+      "branch_count": 4,
+      "current": 1898.22,
+      "base": 1831.29,
+      "base_label": "Dec-25",
+      "step": 66.93,
+      "growth_pct": 3.65
+    },
+    "values": {
+      "dec25": 7325.17,
+      "mar26": 6681.74,
+      "jun26": 7061.39,
+      "mstart": 7484.62,
+      "lwd": 7507.68,
+      "cur": 7592.89,
+      "target": 7663.1,
+      "odc": 85.21,
+      "mtd": 108.27,
+      "ytd": 267.72,
+      "variance": -70.21,
+      "spDec": 7032.17,
+      "spAug": 6985.45,
+      "ftmSep": 7403.07,
+      "ftmOct": 7516.96,
+      "ytdSep": 6909.52,
+      "ytdOct": 7061.39,
+      "mtdAvg": 113.89,
+      "ytdAvg": 29.22,
+      "ytdAugAvg": 75.94
+    },
+    "growth_pct": {
+      "odc": 1.13,
+      "mtd": 1.45,
+      "ytd": 3.65,
+      "variance": -0.92,
+      "mtdAvg": 1.54,
+      "ytdAvg": 0.42
+    }
+  },
+  "graph": {
+    "title": "Zeeshan Ali",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "Zeeshan Ali",
+            "target": 7663.1,
+            "values": [
+              7325.17,
+              6681.74,
+              7061.39,
+              7484.62,
+              7507.68,
+              7592.89
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Zeeshan Ali",
+            "values": [
+              7403.07,
+              7516.96
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Zeeshan Ali",
+            "values": [
+              7032.17,
+              6985.45,
+              6909.52,
+              7061.39
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "All 4 branches",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 2884.82,
+      "caption": "Biggest branch",
+      "footer": "4 branches in view",
+      "rows": [
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B075 · Islamabad Area",
+          "value": 2884.82,
+          "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Karachi Main",
+          "subtitle": "B074 · Islamabad Area",
+          "value": 2068.72,
+          "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Clifton",
+          "subtitle": "B073 · Islamabad Area",
+          "value": 1850.87,
+          "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Sukkur",
+          "subtitle": "B076 · Islamabad Area",
+          "value": 788.48,
+          "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "1 of 4 branches below their 31-Dec base",
+      "value": -100.4,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": [
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B075 · Islamabad Area",
+          "value": -100.4,
+          "neg_tone": true,
+          "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        }
+      ]
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 425,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 4 of 4 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 6,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 47,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 425,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.7% of target",
+          "value": 502,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -77,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · Zeeshan Ali",
+      "value": 4707.59,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 3295.31
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 1412.28
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 4707.59
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 93.7,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 174.02,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · Zeeshan Ali",
+      "value": 2885.3,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 2019.71
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 865.59
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 2885.3
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 58.9,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 107.09,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "branch_id",
+    "items": [
+      {
+        "id": "B073",
+        "name": "IBB - Clifton",
+        "subtitle": "B073 · Islamabad Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nConventional Banking",
+        "values": {
+          "dec25": 1800.62,
+          "mar26": 1628.77,
+          "jun26": 1721.31,
+          "mstart": 1791.03,
+          "lwd": 1830.08,
+          "cur": 1850.87,
+          "target": 1925.78,
+          "odc": 20.79,
+          "mtd": 59.84,
+          "ytd": 50.25,
+          "variance": -74.91,
+          "spDec": 1728.6,
+          "spAug": 1702.8,
+          "ftmSep": 1804.6,
+          "ftmOct": 1832.36,
+          "ytdSep": 1684.29,
+          "ytdOct": 1721.31,
+          "mtdAvg": 27.76,
+          "ytdAvg": -7.29,
+          "ytdAugAvg": 18.51
+        },
+        "growth_pct": {
+          "odc": 1.14,
+          "mtd": 3.34,
+          "ytd": 2.79,
+          "variance": -3.89,
+          "mtdAvg": 1.54,
+          "ytdAvg": -0.42
+        }
+      },
+      {
+        "id": "B074",
+        "name": "IBB - Karachi Main",
+        "subtitle": "B074 · Islamabad Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nConventional Banking",
+        "values": {
+          "dec25": 1844.73,
+          "mar26": 1820.47,
+          "jun26": 1923.91,
+          "mstart": 2069.77,
+          "lwd": 2038.34,
+          "cur": 2068.72,
+          "target": 2181.81,
+          "odc": 30.38,
+          "mtd": -1.05,
+          "ytd": 223.99,
+          "variance": -113.09,
+          "spDec": 1770.94,
+          "spAug": 1903.22,
+          "ftmSep": 2017.0,
+          "ftmOct": 2048.03,
+          "ytdSep": 1882.53,
+          "ytdOct": 1923.91,
+          "mtdAvg": 31.03,
+          "ytdAvg": 152.97,
+          "ytdAugAvg": 20.69
+        },
+        "growth_pct": {
+          "odc": 1.49,
+          "mtd": -0.05,
+          "ytd": 12.14,
+          "variance": -5.18,
+          "mtdAvg": 1.54,
+          "ytdAvg": 8.64
+        }
+      },
+      {
+        "id": "B075",
+        "name": "IBB - Hyderabad",
+        "subtitle": "B075 · Islamabad Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nIslamic Banking",
+        "values": {
+          "dec25": 2985.22,
+          "mar26": 2538.64,
+          "jun26": 2682.88,
+          "mstart": 2852.34,
+          "lwd": 2873.25,
+          "cur": 2884.82,
+          "target": 2787.66,
+          "odc": 11.57,
+          "mtd": 32.48,
+          "ytd": -100.4,
+          "variance": 97.16,
+          "spDec": 2865.81,
+          "spAug": 2654.03,
+          "ftmSep": 2812.7,
+          "ftmOct": 2855.97,
+          "ytdSep": 2625.18,
+          "ytdOct": 2682.88,
+          "mtdAvg": 43.27,
+          "ytdAvg": -182.93,
+          "ytdAugAvg": 28.85
+        },
+        "growth_pct": {
+          "odc": 0.4,
+          "mtd": 1.14,
+          "ytd": -3.36,
+          "variance": 3.49,
+          "mtdAvg": 1.54,
+          "ytdAvg": -6.38
+        }
+      },
+      {
+        "id": "B076",
+        "name": "IBB - Sukkur",
+        "subtitle": "B076 · Islamabad Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nConventional Banking",
+        "values": {
+          "dec25": 694.6,
+          "mar26": 693.86,
+          "jun26": 733.29,
+          "mstart": 771.48,
+          "lwd": 766.01,
+          "cur": 788.48,
+          "target": 767.85,
+          "odc": 22.47,
+          "mtd": 17.0,
+          "ytd": 93.88,
+          "variance": 20.63,
+          "spDec": 666.82,
+          "spAug": 725.4,
+          "ftmSep": 768.77,
+          "ftmOct": 780.6,
+          "ytdSep": 717.52,
+          "ytdOct": 733.29,
+          "mtdAvg": 11.83,
+          "ytdAvg": 66.47,
+          "ytdAugAvg": 7.89
+        },
+        "growth_pct": {
+          "odc": 2.93,
+          "mtd": 2.2,
+          "ytd": 13.52,
+          "variance": 2.69,
+          "mtdAvg": 1.54,
+          "ytdAvg": 9.97
+        }
+      }
+    ]
+  }
+}

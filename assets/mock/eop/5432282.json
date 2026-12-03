@@ -1,0 +1,542 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "344",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543228",
+      "options": [
+        {
+          "id": "543228",
+          "name": "Bilal Ahmed"
+        },
+        {
+          "id": "543229",
+          "name": "Hina Rehman"
+        },
+        {
+          "id": "543230",
+          "name": "Kamran Butt"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432282",
+      "options": [
+        {
+          "id": "5432281",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432282",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432283",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "",
+      "options": [
+        {
+          "id": "B041",
+          "name": "IBB - Larkana"
+        },
+        {
+          "id": "B042",
+          "name": "IBB - Jacobabad"
+        },
+        {
+          "id": "B043",
+          "name": "IBB - Gulshan"
+        },
+        {
+          "id": "B044",
+          "name": "IBB - DHA Phase 5"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "Lahore Area 1 · North Region",
+    "branch_count": 4,
+    "achievement_pct": 98.25,
+    "per_branch": {
+      "branch_count": 4,
+      "current": 1402.53,
+      "base": 1309.56,
+      "base_label": "Dec-25",
+      "step": 92.97,
+      "growth_pct": 7.1
+    },
+    "values": {
+      "dec25": 5238.25,
+      "mar26": 4936.89,
+      "jun26": 5217.4,
+      "mstart": 5527.75,
+      "lwd": 5507.2,
+      "cur": 5610.11,
+      "target": 5710.32,
+      "odc": 102.91,
+      "mtd": 82.36,
+      "ytd": 371.86,
+      "variance": -100.21,
+      "spDec": 5028.72,
+      "spAug": 5161.29,
+      "ftmSep": 5469.86,
+      "ftmOct": 5554.01,
+      "ytdSep": 5105.2,
+      "ytdOct": 5217.4,
+      "mtdAvg": 84.15,
+      "ytdAvg": 188.68,
+      "ytdAugAvg": 56.11
+    },
+    "growth_pct": {
+      "odc": 1.87,
+      "mtd": 1.49,
+      "ytd": 7.1,
+      "variance": -1.75,
+      "mtdAvg": 1.54,
+      "ytdAvg": 3.75
+    }
+  },
+  "graph": {
+    "title": "Mariam Noor",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "Mariam Noor",
+            "target": 5710.32,
+            "values": [
+              5238.25,
+              4936.89,
+              5217.4,
+              5527.75,
+              5507.2,
+              5610.11
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Mariam Noor",
+            "values": [
+              5469.86,
+              5554.01
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Mariam Noor",
+            "values": [
+              5028.72,
+              5161.29,
+              5105.2,
+              5217.4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "All 4 branches",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 2055.92,
+      "caption": "Biggest branch",
+      "footer": "4 branches in view",
+      "rows": [
+        {
+          "name": "IBB - Jacobabad",
+          "subtitle": "B042 · Lahore Area 1",
+          "value": 2055.92,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Gulshan",
+          "subtitle": "B043 · Lahore Area 1",
+          "value": 2016.25,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking"
+        },
+        {
+          "name": "IBB - Larkana",
+          "subtitle": "B041 · Lahore Area 1",
+          "value": 823.66,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking"
+        },
+        {
+          "name": "IBB - DHA Phase 5",
+          "subtitle": "B044 · Lahore Area 1",
+          "value": 714.28,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "0 of 4 branches below their 31-Dec base",
+      "value": 0.0,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": []
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 425,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 4 of 4 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 6,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 47,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 425,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.7% of target",
+          "value": 502,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -77,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · Mariam Noor",
+      "value": 3478.27,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 2434.79
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 1043.48
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 3478.27
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 130.15,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 241.71,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · Mariam Noor",
+      "value": 2131.84,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 1492.29
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 639.55
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 2131.84
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 81.81,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 148.74,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "branch_id",
+    "items": [
+      {
+        "id": "B041",
+        "name": "IBB - Larkana",
+        "subtitle": "B041 · Lahore Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking",
+        "values": {
+          "dec25": 756.4,
+          "mar26": 724.82,
+          "jun26": 766.0,
+          "mstart": 801.88,
+          "lwd": 811.34,
+          "cur": 823.66,
+          "target": 819.89,
+          "odc": 12.32,
+          "mtd": 21.78,
+          "ytd": 67.26,
+          "variance": 3.77,
+          "spDec": 726.14,
+          "spAug": 757.76,
+          "ftmSep": 803.07,
+          "ftmOct": 815.42,
+          "ytdSep": 749.53,
+          "ytdOct": 766.0,
+          "mtdAvg": 12.35,
+          "ytdAvg": 39.86,
+          "ytdAugAvg": 8.24
+        },
+        "growth_pct": {
+          "odc": 1.52,
+          "mtd": 2.72,
+          "ytd": 8.89,
+          "variance": 0.46,
+          "mtdAvg": 1.54,
+          "ytdAvg": 5.49
+        }
+      },
+      {
+        "id": "B042",
+        "name": "IBB - Jacobabad",
+        "subtitle": "B042 · Lahore Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nIslamic Banking",
+        "values": {
+          "dec25": 1962.78,
+          "mar26": 1809.21,
+          "jun26": 1912.01,
+          "mstart": 1983.91,
+          "lwd": 2021.95,
+          "cur": 2055.92,
+          "target": 2076.22,
+          "odc": 33.97,
+          "mtd": 72.01,
+          "ytd": 93.14,
+          "variance": -20.3,
+          "spDec": 1884.27,
+          "spAug": 1891.45,
+          "ftmSep": 2004.53,
+          "ftmOct": 2035.37,
+          "ytdSep": 1870.89,
+          "ytdOct": 1912.01,
+          "mtdAvg": 30.84,
+          "ytdAvg": 27.74,
+          "ytdAugAvg": 20.56
+        },
+        "growth_pct": {
+          "odc": 1.68,
+          "mtd": 3.63,
+          "ytd": 4.75,
+          "variance": -0.98,
+          "mtdAvg": 1.54,
+          "ytdAvg": 1.47
+        }
+      },
+      {
+        "id": "B043",
+        "name": "IBB - Gulshan",
+        "subtitle": "B043 · Lahore Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking",
+        "values": {
+          "dec25": 1866.22,
+          "mar26": 1774.3,
+          "jun26": 1875.11,
+          "mstart": 2024.89,
+          "lwd": 1999.22,
+          "cur": 2016.25,
+          "target": 2023.66,
+          "odc": 17.03,
+          "mtd": -8.64,
+          "ytd": 150.03,
+          "variance": -7.41,
+          "spDec": 1791.57,
+          "spAug": 1854.95,
+          "ftmSep": 1965.84,
+          "ftmOct": 1996.09,
+          "ytdSep": 1834.79,
+          "ytdOct": 1875.11,
+          "mtdAvg": 30.25,
+          "ytdAvg": 83.54,
+          "ytdAugAvg": 20.16
+        },
+        "growth_pct": {
+          "odc": 0.85,
+          "mtd": -0.43,
+          "ytd": 8.04,
+          "variance": -0.37,
+          "mtdAvg": 1.54,
+          "ytdAvg": 4.66
+        }
+      },
+      {
+        "id": "B044",
+        "name": "IBB - DHA Phase 5",
+        "subtitle": "B044 · Lahore Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking",
+        "values": {
+          "dec25": 652.85,
+          "mar26": 628.56,
+          "jun26": 664.28,
+          "mstart": 717.07,
+          "lwd": 674.69,
+          "cur": 714.28,
+          "target": 790.55,
+          "odc": 39.59,
+          "mtd": -2.79,
+          "ytd": 61.43,
+          "variance": -76.27,
+          "spDec": 626.74,
+          "spAug": 657.13,
+          "ftmSep": 696.42,
+          "ftmOct": 707.13,
+          "ytdSep": 649.99,
+          "ytdOct": 664.28,
+          "mtdAvg": 10.71,
+          "ytdAvg": 37.54,
+          "ytdAugAvg": 7.15
+        },
+        "growth_pct": {
+          "odc": 5.87,
+          "mtd": -0.39,
+          "ytd": 9.41,
+          "variance": -9.65,
+          "mtdAvg": 1.54,
+          "ytdAvg": 5.99
+        }
+      }
+    ]
+  }
+}

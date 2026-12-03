@@ -1,0 +1,542 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "345",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543233",
+      "options": [
+        {
+          "id": "543231",
+          "name": "Sana Mirza"
+        },
+        {
+          "id": "543232",
+          "name": "Adeel Raza"
+        },
+        {
+          "id": "543233",
+          "name": "Nadia Hussain"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432333",
+      "options": [
+        {
+          "id": "5432331",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432332",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432333",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "",
+      "options": [
+        {
+          "id": "B105",
+          "name": "IBB - Saddar"
+        },
+        {
+          "id": "B106",
+          "name": "IBB - Nazimabad"
+        },
+        {
+          "id": "B107",
+          "name": "IBB - Johar"
+        },
+        {
+          "id": "B108",
+          "name": "IBB - Korangi"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "Multan Area · Central Region",
+    "branch_count": 4,
+    "achievement_pct": 97.05,
+    "per_branch": {
+      "branch_count": 4,
+      "current": 1927.88,
+      "base": 1741.97,
+      "base_label": "Dec-25",
+      "step": 185.91,
+      "growth_pct": 10.67
+    },
+    "values": {
+      "dec25": 6967.88,
+      "mar26": 6786.15,
+      "jun26": 7171.71,
+      "mstart": 7554.61,
+      "lwd": 7638.86,
+      "cur": 7711.52,
+      "target": 7946.16,
+      "odc": 72.66,
+      "mtd": 156.91,
+      "ytd": 743.64,
+      "variance": -234.64,
+      "spDec": 6689.17,
+      "spAug": 7094.6,
+      "ftmSep": 7518.74,
+      "ftmOct": 7634.41,
+      "ytdSep": 7017.49,
+      "ytdOct": 7171.71,
+      "mtdAvg": 115.67,
+      "ytdAvg": 482.54,
+      "ytdAugAvg": 77.11
+    },
+    "growth_pct": {
+      "odc": 0.95,
+      "mtd": 2.08,
+      "ytd": 10.67,
+      "variance": -2.95,
+      "mtdAvg": 1.54,
+      "ytdAvg": 7.21
+    }
+  },
+  "graph": {
+    "title": "Usman Ghani",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "Usman Ghani",
+            "target": 7946.16,
+            "values": [
+              6967.88,
+              6786.15,
+              7171.71,
+              7554.61,
+              7638.86,
+              7711.52
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Usman Ghani",
+            "values": [
+              7518.74,
+              7634.41
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Usman Ghani",
+            "values": [
+              6689.17,
+              7094.6,
+              7017.49,
+              7171.71
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "All 4 branches",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 2606.73,
+      "caption": "Biggest branch",
+      "footer": "4 branches in view",
+      "rows": [
+        {
+          "name": "IBB - Saddar",
+          "subtitle": "B105 · Multan Area",
+          "value": 2606.73,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Usman Ghani\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Korangi",
+          "subtitle": "B108 · Multan Area",
+          "value": 2216.47,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Usman Ghani\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Nazimabad",
+          "subtitle": "B106 · Multan Area",
+          "value": 2003.4,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Usman Ghani\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Johar",
+          "subtitle": "B107 · Multan Area",
+          "value": 884.92,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Usman Ghani\nRBH: Ayesha Siddiqui\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "0 of 4 branches below their 31-Dec base",
+      "value": 0.0,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": []
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 425,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 4 of 4 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 6,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 47,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 425,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.7% of target",
+          "value": 502,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -77,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · Usman Ghani",
+      "value": 4781.14,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 3346.8
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 1434.34
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 4781.14
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 260.27,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 483.37,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · Usman Ghani",
+      "value": 2930.38,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 2051.27
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 879.11
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 2930.38
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 163.6,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 297.46,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "branch_id",
+    "items": [
+      {
+        "id": "B105",
+        "name": "IBB - Saddar",
+        "subtitle": "B105 · Multan Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Usman Ghani\nRBH: Ayesha Siddiqui\nIslamic Banking",
+        "values": {
+          "dec25": 2186.72,
+          "mar26": 2293.93,
+          "jun26": 2424.26,
+          "mstart": 2515.29,
+          "lwd": 2577.68,
+          "cur": 2606.73,
+          "target": 2859.51,
+          "odc": 29.05,
+          "mtd": 91.44,
+          "ytd": 420.01,
+          "variance": -252.78,
+          "spDec": 2099.25,
+          "spAug": 2398.2,
+          "ftmSep": 2541.57,
+          "ftmOct": 2580.67,
+          "ytdSep": 2372.13,
+          "ytdOct": 2424.26,
+          "mtdAvg": 39.1,
+          "ytdAvg": 325.01,
+          "ytdAugAvg": 26.06
+        },
+        "growth_pct": {
+          "odc": 1.13,
+          "mtd": 3.64,
+          "ytd": 19.21,
+          "variance": -8.84,
+          "mtdAvg": 1.54,
+          "ytdAvg": 15.48
+        }
+      },
+      {
+        "id": "B106",
+        "name": "IBB - Nazimabad",
+        "subtitle": "B106 · Multan Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Usman Ghani\nRBH: Ayesha Siddiqui\nConventional Banking",
+        "values": {
+          "dec25": 1934.59,
+          "mar26": 1762.99,
+          "jun26": 1863.16,
+          "mstart": 1956.65,
+          "lwd": 1987.1,
+          "cur": 2003.4,
+          "target": 2018.85,
+          "odc": 16.3,
+          "mtd": 46.75,
+          "ytd": 68.81,
+          "variance": -15.45,
+          "spDec": 1857.21,
+          "spAug": 1843.12,
+          "ftmSep": 1953.31,
+          "ftmOct": 1983.36,
+          "ytdSep": 1823.09,
+          "ytdOct": 1863.16,
+          "mtdAvg": 30.05,
+          "ytdAvg": 5.95,
+          "ytdAugAvg": 20.04
+        },
+        "growth_pct": {
+          "odc": 0.82,
+          "mtd": 2.39,
+          "ytd": 3.56,
+          "variance": -0.77,
+          "mtdAvg": 1.54,
+          "ytdAvg": 0.32
+        }
+      },
+      {
+        "id": "B107",
+        "name": "IBB - Johar",
+        "subtitle": "B107 · Multan Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Usman Ghani\nRBH: Ayesha Siddiqui\nConventional Banking",
+        "values": {
+          "dec25": 868.59,
+          "mar26": 778.73,
+          "jun26": 822.97,
+          "mstart": 865.44,
+          "lwd": 865.6,
+          "cur": 884.92,
+          "target": 893.37,
+          "odc": 19.32,
+          "mtd": 19.48,
+          "ytd": 16.33,
+          "variance": -8.45,
+          "spDec": 833.85,
+          "spAug": 814.12,
+          "ftmSep": 862.8,
+          "ftmOct": 876.07,
+          "ytdSep": 805.28,
+          "ytdOct": 822.97,
+          "mtdAvg": 13.27,
+          "ytdAvg": -10.88,
+          "ytdAugAvg": 8.85
+        },
+        "growth_pct": {
+          "odc": 2.23,
+          "mtd": 2.25,
+          "ytd": 1.88,
+          "variance": -0.95,
+          "mtdAvg": 1.54,
+          "ytdAvg": -1.3
+        }
+      },
+      {
+        "id": "B108",
+        "name": "IBB - Korangi",
+        "subtitle": "B108 · Multan Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Usman Ghani\nRBH: Ayesha Siddiqui\nIslamic Banking",
+        "values": {
+          "dec25": 1977.98,
+          "mar26": 1950.5,
+          "jun26": 2061.32,
+          "mstart": 2217.23,
+          "lwd": 2208.48,
+          "cur": 2216.47,
+          "target": 2174.43,
+          "odc": 7.99,
+          "mtd": -0.76,
+          "ytd": 238.49,
+          "variance": 42.04,
+          "spDec": 1898.86,
+          "spAug": 2039.16,
+          "ftmSep": 2161.06,
+          "ftmOct": 2194.31,
+          "ytdSep": 2016.99,
+          "ytdOct": 2061.32,
+          "mtdAvg": 33.25,
+          "ytdAvg": 162.46,
+          "ytdAugAvg": 22.16
+        },
+        "growth_pct": {
+          "odc": 0.36,
+          "mtd": -0.03,
+          "ytd": 12.06,
+          "variance": 1.93,
+          "mtdAvg": 1.54,
+          "ytdAvg": 8.56
+        }
+      }
+    ]
+  }
+}

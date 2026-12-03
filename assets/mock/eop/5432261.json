@@ -1,0 +1,557 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "343",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543226",
+      "options": [
+        {
+          "id": "543225",
+          "name": "Soorat Khan"
+        },
+        {
+          "id": "543226",
+          "name": "Imran Sheikh"
+        },
+        {
+          "id": "543227",
+          "name": "Farhan Qureshi"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432261",
+      "options": [
+        {
+          "id": "5432261",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432262",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432263",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "",
+      "options": [
+        {
+          "id": "B013",
+          "name": "IBB - Clifton"
+        },
+        {
+          "id": "B014",
+          "name": "IBB - Karachi Main"
+        },
+        {
+          "id": "B015",
+          "name": "IBB - Hyderabad"
+        },
+        {
+          "id": "B016",
+          "name": "IBB - Sukkur"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "Karachi Area 2 · South Region",
+    "branch_count": 4,
+    "achievement_pct": 100.08,
+    "per_branch": {
+      "branch_count": 4,
+      "current": 1250.83,
+      "base": 1205.69,
+      "base_label": "Dec-25",
+      "step": 45.14,
+      "growth_pct": 3.74
+    },
+    "values": {
+      "dec25": 4822.75,
+      "mar26": 4402.93,
+      "jun26": 4653.11,
+      "mstart": 5005.74,
+      "lwd": 4918.01,
+      "cur": 5003.33,
+      "target": 4999.51,
+      "odc": 85.32,
+      "mtd": -2.41,
+      "ytd": 180.58,
+      "variance": 3.82,
+      "spDec": 4629.85,
+      "spAug": 4603.08,
+      "ftmSep": 4878.26,
+      "ftmOct": 4953.3,
+      "ytdSep": 4553.04,
+      "ytdOct": 4653.11,
+      "mtdAvg": 75.04,
+      "ytdAvg": 23.26,
+      "ytdAugAvg": 50.03
+    },
+    "growth_pct": {
+      "odc": 1.73,
+      "mtd": -0.05,
+      "ytd": 3.74,
+      "variance": 0.08,
+      "mtdAvg": 1.54,
+      "ytdAvg": 0.5
+    }
+  },
+  "graph": {
+    "title": "Zeeshan Ali",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "Zeeshan Ali",
+            "target": 4999.51,
+            "values": [
+              4822.75,
+              4402.93,
+              4653.11,
+              5005.74,
+              4918.01,
+              5003.33
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Zeeshan Ali",
+            "values": [
+              4878.26,
+              4953.3
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Zeeshan Ali",
+            "values": [
+              4629.85,
+              4603.08,
+              4553.04,
+              4653.11
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "All 4 branches",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 2150.81,
+      "caption": "Biggest branch",
+      "footer": "4 branches in view",
+      "rows": [
+        {
+          "name": "IBB - Sukkur",
+          "subtitle": "B016 · Karachi Area 2",
+          "value": 2150.81,
+          "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        },
+        {
+          "name": "IBB - Karachi Main",
+          "subtitle": "B014 · Karachi Area 2",
+          "value": 1408.11,
+          "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        },
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B015 · Karachi Area 2",
+          "value": 804.09,
+          "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Clifton",
+          "subtitle": "B013 · Karachi Area 2",
+          "value": 640.32,
+          "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "2 of 4 branches below their 31-Dec base",
+      "value": -31.49,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": [
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B015 · Karachi Area 2",
+          "value": -18.28,
+          "neg_tone": true,
+          "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Sukkur",
+          "subtitle": "B016 · Karachi Area 2",
+          "value": -13.21,
+          "neg_tone": true,
+          "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 425,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 4 of 4 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 6,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 47,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 425,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.7% of target",
+          "value": 502,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -77,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · Zeeshan Ali",
+      "value": 3102.06,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 2171.44
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 930.62
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 3102.06
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 63.2,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 117.38,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · Zeeshan Ali",
+      "value": 1901.27,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 1330.89
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 570.38
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 1901.27
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 39.73,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 72.23,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "branch_id",
+    "items": [
+      {
+        "id": "B013",
+        "name": "IBB - Clifton",
+        "subtitle": "B013 · Karachi Area 2",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking",
+        "values": {
+          "dec25": 572.74,
+          "mar26": 563.48,
+          "jun26": 595.5,
+          "mstart": 627.92,
+          "lwd": 634.36,
+          "cur": 640.32,
+          "target": 652.48,
+          "odc": 5.96,
+          "mtd": 12.4,
+          "ytd": 67.58,
+          "variance": -12.16,
+          "spDec": 549.83,
+          "spAug": 589.1,
+          "ftmSep": 624.32,
+          "ftmOct": 633.92,
+          "ytdSep": 582.69,
+          "ytdOct": 595.5,
+          "mtdAvg": 9.6,
+          "ytdAvg": 45.67,
+          "ytdAugAvg": 6.4
+        },
+        "growth_pct": {
+          "odc": 0.94,
+          "mtd": 1.97,
+          "ytd": 11.8,
+          "variance": -1.86,
+          "mtdAvg": 1.54,
+          "ytdAvg": 8.31
+        }
+      },
+      {
+        "id": "B014",
+        "name": "IBB - Karachi Main",
+        "subtitle": "B014 · Karachi Area 2",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking",
+        "values": {
+          "dec25": 1263.62,
+          "mar26": 1239.14,
+          "jun26": 1309.54,
+          "mstart": 1411.03,
+          "lwd": 1378.82,
+          "cur": 1408.11,
+          "target": 1403.24,
+          "odc": 29.29,
+          "mtd": -2.92,
+          "ytd": 144.49,
+          "variance": 4.87,
+          "spDec": 1213.08,
+          "spAug": 1295.46,
+          "ftmSep": 1372.91,
+          "ftmOct": 1394.03,
+          "ytdSep": 1281.38,
+          "ytdOct": 1309.54,
+          "mtdAvg": 21.12,
+          "ytdAvg": 96.46,
+          "ytdAugAvg": 14.08
+        },
+        "growth_pct": {
+          "odc": 2.12,
+          "mtd": -0.21,
+          "ytd": 11.43,
+          "variance": 0.35,
+          "mtdAvg": 1.54,
+          "ytdAvg": 7.95
+        }
+      },
+      {
+        "id": "B015",
+        "name": "IBB - Hyderabad",
+        "subtitle": "B015 · Karachi Area 2",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking",
+        "values": {
+          "dec25": 822.37,
+          "mar26": 707.6,
+          "jun26": 747.81,
+          "mstart": 801.87,
+          "lwd": 783.11,
+          "cur": 804.09,
+          "target": 778.03,
+          "odc": 20.98,
+          "mtd": 2.22,
+          "ytd": -18.28,
+          "variance": 26.06,
+          "spDec": 789.48,
+          "spAug": 739.77,
+          "ftmSep": 783.99,
+          "ftmOct": 796.05,
+          "ytdSep": 731.73,
+          "ytdOct": 747.81,
+          "mtdAvg": 12.06,
+          "ytdAvg": -41.67,
+          "ytdAugAvg": 8.04
+        },
+        "growth_pct": {
+          "odc": 2.68,
+          "mtd": 0.28,
+          "ytd": -2.22,
+          "variance": 3.35,
+          "mtdAvg": 1.54,
+          "ytdAvg": -5.28
+        }
+      },
+      {
+        "id": "B016",
+        "name": "IBB - Sukkur",
+        "subtitle": "B016 · Karachi Area 2",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Karachi Area 2\nArea Head: Imran Sheikh\nCluster Manager: Zeeshan Ali\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking",
+        "values": {
+          "dec25": 2164.02,
+          "mar26": 1892.71,
+          "jun26": 2000.26,
+          "mstart": 2164.92,
+          "lwd": 2121.72,
+          "cur": 2150.81,
+          "target": 2165.76,
+          "odc": 29.09,
+          "mtd": -14.11,
+          "ytd": -13.21,
+          "variance": -14.95,
+          "spDec": 2077.46,
+          "spAug": 1978.75,
+          "ftmSep": 2097.04,
+          "ftmOct": 2129.3,
+          "ytdSep": 1957.24,
+          "ytdOct": 2000.26,
+          "mtdAvg": 32.26,
+          "ytdAvg": -77.2,
+          "ytdAugAvg": 21.51
+        },
+        "growth_pct": {
+          "odc": 1.37,
+          "mtd": -0.65,
+          "ytd": -0.61,
+          "variance": -0.69,
+          "mtdAvg": 1.54,
+          "ytdAvg": -3.72
+        }
+      }
+    ]
+  }
+}

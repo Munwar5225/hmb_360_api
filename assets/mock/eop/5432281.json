@@ -1,0 +1,564 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "344",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543228",
+      "options": [
+        {
+          "id": "543228",
+          "name": "Bilal Ahmed"
+        },
+        {
+          "id": "543229",
+          "name": "Hina Rehman"
+        },
+        {
+          "id": "543230",
+          "name": "Kamran Butt"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432281",
+      "options": [
+        {
+          "id": "5432281",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432282",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432283",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "",
+      "options": [
+        {
+          "id": "B037",
+          "name": "IBB - Clifton"
+        },
+        {
+          "id": "B038",
+          "name": "IBB - Karachi Main"
+        },
+        {
+          "id": "B039",
+          "name": "IBB - Hyderabad"
+        },
+        {
+          "id": "B040",
+          "name": "IBB - Sukkur"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "Lahore Area 1 · North Region",
+    "branch_count": 4,
+    "achievement_pct": 96.93,
+    "per_branch": {
+      "branch_count": 4,
+      "current": 2736.37,
+      "base": 2687.56,
+      "base_label": "Dec-25",
+      "step": 48.81,
+      "growth_pct": 1.82
+    },
+    "values": {
+      "dec25": 10750.25,
+      "mar26": 9632.0,
+      "jun26": 10179.28,
+      "mstart": 10822.27,
+      "lwd": 10879.71,
+      "cur": 10945.47,
+      "target": 11292.12,
+      "odc": 65.76,
+      "mtd": 123.2,
+      "ytd": 195.22,
+      "variance": -346.65,
+      "spDec": 10320.25,
+      "spAug": 10069.83,
+      "ftmSep": 10671.82,
+      "ftmOct": 10836.0,
+      "ytdSep": 9960.37,
+      "ytdOct": 10179.28,
+      "mtdAvg": 164.18,
+      "ytdAvg": -140.97,
+      "ytdAugAvg": 109.45
+    },
+    "growth_pct": {
+      "odc": 0.6,
+      "mtd": 1.14,
+      "ytd": 1.82,
+      "variance": -3.07,
+      "mtdAvg": 1.54,
+      "ytdAvg": -1.37
+    }
+  },
+  "graph": {
+    "title": "Zeeshan Ali",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "Zeeshan Ali",
+            "target": 11292.12,
+            "values": [
+              10750.25,
+              9632.0,
+              10179.28,
+              10822.27,
+              10879.71,
+              10945.47
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Zeeshan Ali",
+            "values": [
+              10671.82,
+              10836.0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Zeeshan Ali",
+            "values": [
+              10320.25,
+              10069.83,
+              9960.37,
+              10179.28
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "All 4 branches",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 3023.9,
+      "caption": "Biggest branch",
+      "footer": "4 branches in view",
+      "rows": [
+        {
+          "name": "IBB - Karachi Main",
+          "subtitle": "B038 · Lahore Area 1",
+          "value": 3023.9,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nConventional Banking"
+        },
+        {
+          "name": "IBB - Clifton",
+          "subtitle": "B037 · Lahore Area 1",
+          "value": 2675.6,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nConventional Banking"
+        },
+        {
+          "name": "IBB - Sukkur",
+          "subtitle": "B040 · Lahore Area 1",
+          "value": 2648.56,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nConventional Banking"
+        },
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B039 · Lahore Area 1",
+          "value": 2597.41,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nIslamic Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "3 of 4 branches below their 31-Dec base",
+      "value": -196.58,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": [
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B039 · Lahore Area 1",
+          "value": -111.42,
+          "neg_tone": true,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Clifton",
+          "subtitle": "B037 · Lahore Area 1",
+          "value": -51.18,
+          "neg_tone": true,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nConventional Banking"
+        },
+        {
+          "name": "IBB - Sukkur",
+          "subtitle": "B040 · Lahore Area 1",
+          "value": -33.98,
+          "neg_tone": true,
+          "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 425,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 4 of 4 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 6,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 47,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 425,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.7% of target",
+          "value": 502,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -77,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · Zeeshan Ali",
+      "value": 6786.19,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 4750.33
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 2035.86
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 6786.19
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 68.33,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 126.89,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · Zeeshan Ali",
+      "value": 4159.28,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 2911.5
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 1247.78
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 4159.28
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 42.95,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 78.09,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "branch_id",
+    "items": [
+      {
+        "id": "B037",
+        "name": "IBB - Clifton",
+        "subtitle": "B037 · Lahore Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nConventional Banking",
+        "values": {
+          "dec25": 2726.78,
+          "mar26": 2354.52,
+          "jun26": 2488.3,
+          "mstart": 2650.15,
+          "lwd": 2665.15,
+          "cur": 2675.6,
+          "target": 2964.23,
+          "odc": 10.45,
+          "mtd": 25.45,
+          "ytd": -51.18,
+          "variance": -288.63,
+          "spDec": 2617.71,
+          "spAug": 2461.55,
+          "ftmSep": 2608.71,
+          "ftmOct": 2648.84,
+          "ytdSep": 2434.79,
+          "ytdOct": 2488.3,
+          "mtdAvg": 40.13,
+          "ytdAvg": -129.41,
+          "ytdAugAvg": 26.75
+        },
+        "growth_pct": {
+          "odc": 0.39,
+          "mtd": 0.96,
+          "ytd": -1.88,
+          "variance": -9.74,
+          "mtdAvg": 1.54,
+          "ytdAvg": -4.94
+        }
+      },
+      {
+        "id": "B038",
+        "name": "IBB - Karachi Main",
+        "subtitle": "B038 · Lahore Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nConventional Banking",
+        "values": {
+          "dec25": 2632.1,
+          "mar26": 2661.03,
+          "jun26": 2812.23,
+          "mstart": 2977.83,
+          "lwd": 3022.29,
+          "cur": 3023.9,
+          "target": 3029.65,
+          "odc": 1.61,
+          "mtd": 46.07,
+          "ytd": 391.8,
+          "variance": -5.75,
+          "spDec": 2526.82,
+          "spAug": 2781.99,
+          "ftmSep": 2948.3,
+          "ftmOct": 2993.66,
+          "ytdSep": 2751.75,
+          "ytdOct": 2812.23,
+          "mtdAvg": 45.36,
+          "ytdAvg": 285.41,
+          "ytdAugAvg": 30.24
+        },
+        "growth_pct": {
+          "odc": 0.05,
+          "mtd": 1.55,
+          "ytd": 14.89,
+          "variance": -0.19,
+          "mtdAvg": 1.54,
+          "ytdAvg": 11.3
+        }
+      },
+      {
+        "id": "B039",
+        "name": "IBB - Hyderabad",
+        "subtitle": "B039 · Lahore Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nIslamic Banking",
+        "values": {
+          "dec25": 2708.83,
+          "mar26": 2285.72,
+          "jun26": 2415.59,
+          "mstart": 2615.06,
+          "lwd": 2564.85,
+          "cur": 2597.41,
+          "target": 2696.09,
+          "odc": 32.56,
+          "mtd": -17.65,
+          "ytd": -111.42,
+          "variance": -98.68,
+          "spDec": 2600.48,
+          "spAug": 2389.61,
+          "ftmSep": 2532.47,
+          "ftmOct": 2571.43,
+          "ytdSep": 2363.64,
+          "ytdOct": 2415.59,
+          "mtdAvg": 38.96,
+          "ytdAvg": -184.89,
+          "ytdAugAvg": 25.98
+        },
+        "growth_pct": {
+          "odc": 1.27,
+          "mtd": -0.67,
+          "ytd": -4.11,
+          "variance": -3.66,
+          "mtdAvg": 1.54,
+          "ytdAvg": -7.11
+        }
+      },
+      {
+        "id": "B040",
+        "name": "IBB - Sukkur",
+        "subtitle": "B040 · Lahore Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Lahore Area 1\nArea Head: Bilal Ahmed\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nConventional Banking",
+        "values": {
+          "dec25": 2682.54,
+          "mar26": 2330.73,
+          "jun26": 2463.16,
+          "mstart": 2579.23,
+          "lwd": 2627.42,
+          "cur": 2648.56,
+          "target": 2602.15,
+          "odc": 21.14,
+          "mtd": 69.33,
+          "ytd": -33.98,
+          "variance": 46.41,
+          "spDec": 2575.24,
+          "spAug": 2436.68,
+          "ftmSep": 2582.34,
+          "ftmOct": 2622.07,
+          "ytdSep": 2410.19,
+          "ytdOct": 2463.16,
+          "mtdAvg": 39.73,
+          "ytdAvg": -112.08,
+          "ytdAugAvg": 26.48
+        },
+        "growth_pct": {
+          "odc": 0.8,
+          "mtd": 2.69,
+          "ytd": -1.27,
+          "variance": 1.78,
+          "mtdAvg": 1.54,
+          "ytdAvg": -4.35
+        }
+      }
+    ]
+  }
+}

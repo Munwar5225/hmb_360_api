@@ -1,0 +1,550 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "344",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543230",
+      "options": [
+        {
+          "id": "543228",
+          "name": "Bilal Ahmed"
+        },
+        {
+          "id": "543229",
+          "name": "Hina Rehman"
+        },
+        {
+          "id": "543230",
+          "name": "Kamran Butt"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432302",
+      "options": [
+        {
+          "id": "5432301",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432302",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432303",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "",
+      "options": [
+        {
+          "id": "B065",
+          "name": "IBB - Larkana"
+        },
+        {
+          "id": "B066",
+          "name": "IBB - Jacobabad"
+        },
+        {
+          "id": "B067",
+          "name": "IBB - Gulshan"
+        },
+        {
+          "id": "B068",
+          "name": "IBB - DHA Phase 5"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "Faisalabad Area · North Region",
+    "branch_count": 4,
+    "achievement_pct": 96.62,
+    "per_branch": {
+      "branch_count": 4,
+      "current": 1333.94,
+      "base": 1213.92,
+      "base_label": "Dec-25",
+      "step": 120.02,
+      "growth_pct": 9.89
+    },
+    "values": {
+      "dec25": 4855.7,
+      "mar26": 4695.45,
+      "jun26": 4962.25,
+      "mstart": 5266.38,
+      "lwd": 5240.9,
+      "cur": 5335.75,
+      "target": 5522.5,
+      "odc": 94.85,
+      "mtd": 69.37,
+      "ytd": 480.05,
+      "variance": -186.75,
+      "spDec": 4661.48,
+      "spAug": 4908.9,
+      "ftmSep": 5202.35,
+      "ftmOct": 5282.38,
+      "ytdSep": 4855.53,
+      "ytdOct": 4962.25,
+      "mtdAvg": 80.03,
+      "ytdAvg": 300.77,
+      "ytdAugAvg": 53.35
+    },
+    "growth_pct": {
+      "odc": 1.81,
+      "mtd": 1.32,
+      "ytd": 9.89,
+      "variance": -3.38,
+      "mtdAvg": 1.54,
+      "ytdAvg": 6.45
+    }
+  },
+  "graph": {
+    "title": "Mariam Noor",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "Mariam Noor",
+            "target": 5522.5,
+            "values": [
+              4855.7,
+              4695.45,
+              4962.25,
+              5266.38,
+              5240.9,
+              5335.75
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Mariam Noor",
+            "values": [
+              5202.35,
+              5282.38
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Mariam Noor",
+            "values": [
+              4661.48,
+              4908.9,
+              4855.53,
+              4962.25
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "All 4 branches",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 1636.28,
+      "caption": "Biggest branch",
+      "footer": "4 branches in view",
+      "rows": [
+        {
+          "name": "IBB - Gulshan",
+          "subtitle": "B067 · Faisalabad Area",
+          "value": 1636.28,
+          "tip": "Area: Faisalabad Area\nArea Head: Kamran Butt\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking"
+        },
+        {
+          "name": "IBB - Jacobabad",
+          "subtitle": "B066 · Faisalabad Area",
+          "value": 1603.35,
+          "tip": "Area: Faisalabad Area\nArea Head: Kamran Butt\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nIslamic Banking"
+        },
+        {
+          "name": "IBB - DHA Phase 5",
+          "subtitle": "B068 · Faisalabad Area",
+          "value": 1237.06,
+          "tip": "Area: Faisalabad Area\nArea Head: Kamran Butt\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking"
+        },
+        {
+          "name": "IBB - Larkana",
+          "subtitle": "B065 · Faisalabad Area",
+          "value": 859.06,
+          "tip": "Area: Faisalabad Area\nArea Head: Kamran Butt\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "1 of 4 branches below their 31-Dec base",
+      "value": -13.43,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": [
+        {
+          "name": "IBB - DHA Phase 5",
+          "subtitle": "B068 · Faisalabad Area",
+          "value": -13.43,
+          "neg_tone": true,
+          "tip": "Area: Faisalabad Area\nArea Head: Kamran Butt\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 425,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 4 of 4 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 6,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 47,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 425,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.7% of target",
+          "value": 502,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -77,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · Mariam Noor",
+      "value": 3308.16,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 2315.71
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 992.45
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 3308.16
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 168.02,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 312.03,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · Mariam Noor",
+      "value": 2027.59,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 1419.31
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 608.28
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 2027.59
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 105.61,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 192.02,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "branch_id",
+    "items": [
+      {
+        "id": "B065",
+        "name": "IBB - Larkana",
+        "subtitle": "B065 · Faisalabad Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Faisalabad Area\nArea Head: Kamran Butt\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking",
+        "values": {
+          "dec25": 763.56,
+          "mar26": 755.98,
+          "jun26": 798.93,
+          "mstart": 838.94,
+          "lwd": 836.63,
+          "cur": 859.06,
+          "target": 885.78,
+          "odc": 22.43,
+          "mtd": 20.12,
+          "ytd": 95.5,
+          "variance": -26.72,
+          "spDec": 733.02,
+          "spAug": 790.34,
+          "ftmSep": 837.59,
+          "ftmOct": 850.47,
+          "ytdSep": 781.75,
+          "ytdOct": 798.93,
+          "mtdAvg": 12.88,
+          "ytdAvg": 65.91,
+          "ytdAugAvg": 8.59
+        },
+        "growth_pct": {
+          "odc": 2.68,
+          "mtd": 2.4,
+          "ytd": 12.51,
+          "variance": -3.02,
+          "mtdAvg": 1.54,
+          "ytdAvg": 8.99
+        }
+      },
+      {
+        "id": "B066",
+        "name": "IBB - Jacobabad",
+        "subtitle": "B066 · Faisalabad Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Faisalabad Area\nArea Head: Kamran Butt\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nIslamic Banking",
+        "values": {
+          "dec25": 1340.53,
+          "mar26": 1410.94,
+          "jun26": 1491.11,
+          "mstart": 1571.56,
+          "lwd": 1581.21,
+          "cur": 1603.35,
+          "target": 1788.07,
+          "odc": 22.14,
+          "mtd": 31.79,
+          "ytd": 262.82,
+          "variance": -184.72,
+          "spDec": 1286.91,
+          "spAug": 1475.08,
+          "ftmSep": 1563.26,
+          "ftmOct": 1587.31,
+          "ytdSep": 1459.05,
+          "ytdOct": 1491.11,
+          "mtdAvg": 24.05,
+          "ytdAvg": 204.2,
+          "ytdAugAvg": 16.03
+        },
+        "growth_pct": {
+          "odc": 1.4,
+          "mtd": 2.02,
+          "ytd": 19.61,
+          "variance": -10.33,
+          "mtdAvg": 1.54,
+          "ytdAvg": 15.87
+        }
+      },
+      {
+        "id": "B067",
+        "name": "IBB - Gulshan",
+        "subtitle": "B067 · Faisalabad Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Faisalabad Area\nArea Head: Kamran Butt\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking",
+        "values": {
+          "dec25": 1501.12,
+          "mar26": 1439.92,
+          "jun26": 1521.74,
+          "mstart": 1630.57,
+          "lwd": 1616.43,
+          "cur": 1636.28,
+          "target": 1652.61,
+          "odc": 19.85,
+          "mtd": 5.71,
+          "ytd": 135.16,
+          "variance": -16.33,
+          "spDec": 1441.08,
+          "spAug": 1505.38,
+          "ftmSep": 1595.37,
+          "ftmOct": 1619.91,
+          "ytdSep": 1489.01,
+          "ytdOct": 1521.74,
+          "mtdAvg": 24.54,
+          "ytdAvg": 80.66,
+          "ytdAugAvg": 16.36
+        },
+        "growth_pct": {
+          "odc": 1.23,
+          "mtd": 0.35,
+          "ytd": 9.0,
+          "variance": -0.99,
+          "mtdAvg": 1.54,
+          "ytdAvg": 5.6
+        }
+      },
+      {
+        "id": "B068",
+        "name": "IBB - DHA Phase 5",
+        "subtitle": "B068 · Faisalabad Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Faisalabad Area\nArea Head: Kamran Butt\nCluster Manager: Mariam Noor\nRBH: Wasif Tanwir\nConventional Banking",
+        "values": {
+          "dec25": 1250.49,
+          "mar26": 1088.61,
+          "jun26": 1150.47,
+          "mstart": 1225.31,
+          "lwd": 1206.63,
+          "cur": 1237.06,
+          "target": 1196.04,
+          "odc": 30.43,
+          "mtd": 11.75,
+          "ytd": -13.43,
+          "variance": 41.02,
+          "spDec": 1200.47,
+          "spAug": 1138.1,
+          "ftmSep": 1206.13,
+          "ftmOct": 1224.69,
+          "ytdSep": 1125.72,
+          "ytdOct": 1150.47,
+          "mtdAvg": 18.56,
+          "ytdAvg": -50.0,
+          "ytdAugAvg": 12.37
+        },
+        "growth_pct": {
+          "odc": 2.52,
+          "mtd": 0.96,
+          "ytd": -1.07,
+          "variance": 3.43,
+          "mtdAvg": 1.54,
+          "ytdAvg": -4.17
+        }
+      }
+    ]
+  }
+}

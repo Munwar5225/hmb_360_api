@@ -59,7 +59,7 @@ flowchart LR
 
 ### Prerequisites
 - **Node.js `>=24.0.0`** (`node -v`)
-- Sibling Flutter repository at `../hmb_360` containing `assets/mock/` (configurable via `MOCK_ASSETS_DIR`)
+- Bundled seed fixtures in `./assets/mock/` (configurable via `MOCK_ASSETS_DIR`)
 
 ### Install, Seed & Run (Windows PowerShell)
 
@@ -108,7 +108,7 @@ Validated fail-fast at boot via `src/core/config/env.schema.ts`:
 | `PORT` | `3000` | `1..65535` | HTTP listen port |
 | `API_PREFIX` | `api/v1` | Path segment(s) | Global prefix for all 8 reporting routes (`/health/*` excluded) |
 | `DB_PATH` | `./data/hmb360.sqlite` | File path or `:memory:` | SQLite WAL file path |
-| `MOCK_ASSETS_DIR` | `../hmb_360/assets/mock` | Directory path | Source mock JSON assets used by `SeedRunner` |
+| `MOCK_ASSETS_DIR` | `./assets/mock` | Directory path | Source mock JSON assets used by `SeedRunner` |
 | `DB_AUTO_BOOTSTRAP` | `true` | `true` \| `false` | Auto-runs migrations + idempotent seed on app boot if uninitialized |
 | `AUTH_MODE` | `accept_any_token` | `accept_any_token` \| `jwt` | Local dev accepts any non-empty Bearer token; switch to `jwt` for production |
 | `ALLOW_DEV_ROLE_HEADERS` | `true` | `true` \| `false` | Enables `x-dev-role`, `x-dev-person`, `x-dev-segment` role simulation; set `false` in production |

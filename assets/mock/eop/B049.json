@@ -1,0 +1,371 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "344",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543229",
+      "options": [
+        {
+          "id": "543228",
+          "name": "Bilal Ahmed"
+        },
+        {
+          "id": "543229",
+          "name": "Hina Rehman"
+        },
+        {
+          "id": "543230",
+          "name": "Kamran Butt"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432291",
+      "options": [
+        {
+          "id": "5432291",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432292",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432293",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "B049",
+      "options": [
+        {
+          "id": "B049",
+          "name": "IBB - Clifton"
+        },
+        {
+          "id": "B050",
+          "name": "IBB - Karachi Main"
+        },
+        {
+          "id": "B051",
+          "name": "IBB - Hyderabad"
+        },
+        {
+          "id": "B052",
+          "name": "IBB - Sukkur"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "B049 · Lahore Area 2",
+    "branch_count": 1,
+    "achievement_pct": 94.47,
+    "per_branch": {
+      "branch_count": 1,
+      "current": 2745.47,
+      "base": 2513.35,
+      "base_label": "Dec-25",
+      "step": 232.12,
+      "growth_pct": 9.24
+    },
+    "values": {
+      "dec25": 2513.35,
+      "mar26": 2416.01,
+      "jun26": 2553.28,
+      "mstart": 2699.62,
+      "lwd": 2710.78,
+      "cur": 2745.47,
+      "target": 2906.15,
+      "odc": 34.69,
+      "mtd": 45.85,
+      "ytd": 232.12,
+      "variance": -160.68,
+      "spDec": 2412.82,
+      "spAug": 2525.83,
+      "ftmSep": 2676.83,
+      "ftmOct": 2718.01,
+      "ytdSep": 2498.38,
+      "ytdOct": 2553.28,
+      "mtdAvg": 41.18,
+      "ytdAvg": 140.46,
+      "ytdAugAvg": 27.45
+    },
+    "growth_pct": {
+      "odc": 1.28,
+      "mtd": 1.7,
+      "ytd": 9.24,
+      "variance": -5.53,
+      "mtdAvg": 1.54,
+      "ytdAvg": 5.82
+    }
+  },
+  "graph": {
+    "title": "IBB - Clifton",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "IBB - Clifton",
+            "target": 2906.15,
+            "values": [
+              2513.35,
+              2416.01,
+              2553.28,
+              2699.62,
+              2710.78,
+              2745.47
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "IBB - Clifton",
+            "values": [
+              2676.83,
+              2718.01
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "IBB - Clifton",
+            "values": [
+              2412.82,
+              2525.83,
+              2498.38,
+              2553.28
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "The one branch",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 2745.47,
+      "caption": "Biggest branch",
+      "footer": "1 branch in view",
+      "rows": [
+        {
+          "name": "IBB - Clifton",
+          "subtitle": "B049 · Lahore Area 2",
+          "value": 2745.47,
+          "tip": "Area: Lahore Area 2\nArea Head: Hina Rehman\nCluster Manager: Zeeshan Ali\nRBH: Wasif Tanwir\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "0 of 1 branches below their 31-Dec base",
+      "value": 0.0,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": []
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 106,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 1 of 1 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 1,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 12,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 106,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.8% of target",
+          "value": 125,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -19,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · IBB - Clifton",
+      "value": 1702.19,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 1191.53
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 510.66
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 1702.19
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 81.24,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 150.88,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · IBB - Clifton",
+      "value": 1043.28,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 730.3
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 312.98
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 1043.28
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 51.07,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 92.85,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "",
+    "items": []
+  }
+}

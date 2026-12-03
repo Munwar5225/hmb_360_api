@@ -1,0 +1,550 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "345",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543233",
+      "options": [
+        {
+          "id": "543231",
+          "name": "Sana Mirza"
+        },
+        {
+          "id": "543232",
+          "name": "Adeel Raza"
+        },
+        {
+          "id": "543233",
+          "name": "Nadia Hussain"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432332",
+      "options": [
+        {
+          "id": "5432331",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432332",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432333",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "",
+      "options": [
+        {
+          "id": "B101",
+          "name": "IBB - Larkana"
+        },
+        {
+          "id": "B102",
+          "name": "IBB - Jacobabad"
+        },
+        {
+          "id": "B103",
+          "name": "IBB - Gulshan"
+        },
+        {
+          "id": "B104",
+          "name": "IBB - DHA Phase 5"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "Multan Area · Central Region",
+    "branch_count": 4,
+    "achievement_pct": 93.47,
+    "per_branch": {
+      "branch_count": 4,
+      "current": 2092.89,
+      "base": 2015.23,
+      "base_label": "Dec-25",
+      "step": 77.66,
+      "growth_pct": 3.85
+    },
+    "values": {
+      "dec25": 8060.93,
+      "mar26": 7366.97,
+      "jun26": 7785.54,
+      "mstart": 8277.02,
+      "lwd": 8257.68,
+      "cur": 8371.56,
+      "target": 8956.75,
+      "odc": 113.88,
+      "mtd": 94.54,
+      "ytd": 310.63,
+      "variance": -585.19,
+      "spDec": 7738.49,
+      "spAug": 7701.83,
+      "ftmSep": 8162.26,
+      "ftmOct": 8287.83,
+      "ytdSep": 7618.11,
+      "ytdOct": 7785.54,
+      "mtdAvg": 125.57,
+      "ytdAvg": 47.05,
+      "ytdAugAvg": 83.71
+    },
+    "growth_pct": {
+      "odc": 1.38,
+      "mtd": 1.14,
+      "ytd": 3.85,
+      "variance": -6.53,
+      "mtdAvg": 1.54,
+      "ytdAvg": 0.61
+    }
+  },
+  "graph": {
+    "title": "Mariam Noor",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "Mariam Noor",
+            "target": 8956.75,
+            "values": [
+              8060.93,
+              7366.97,
+              7785.54,
+              8277.02,
+              8257.68,
+              8371.56
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Mariam Noor",
+            "values": [
+              8162.26,
+              8287.83
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Mariam Noor",
+            "values": [
+              7738.49,
+              7701.83,
+              7618.11,
+              7785.54
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "All 4 branches",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 2757.33,
+      "caption": "Biggest branch",
+      "footer": "4 branches in view",
+      "rows": [
+        {
+          "name": "IBB - DHA Phase 5",
+          "subtitle": "B104 · Multan Area",
+          "value": 2757.33,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Larkana",
+          "subtitle": "B101 · Multan Area",
+          "value": 2125.25,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Gulshan",
+          "subtitle": "B103 · Multan Area",
+          "value": 1814.79,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Jacobabad",
+          "subtitle": "B102 · Multan Area",
+          "value": 1674.19,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "1 of 4 branches below their 31-Dec base",
+      "value": -129.35,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": [
+        {
+          "name": "IBB - DHA Phase 5",
+          "subtitle": "B104 · Multan Area",
+          "value": -129.35,
+          "neg_tone": true,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 425,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 4 of 4 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 6,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 47,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 425,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.7% of target",
+          "value": 502,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -77,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · Mariam Noor",
+      "value": 5190.37,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 3633.26
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 1557.11
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 5190.37
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 108.72,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 201.91,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · Mariam Noor",
+      "value": 3181.19,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 2226.83
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 954.36
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 3181.19
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 68.34,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 124.25,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "branch_id",
+    "items": [
+      {
+        "id": "B101",
+        "name": "IBB - Larkana",
+        "subtitle": "B101 · Multan Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking",
+        "values": {
+          "dec25": 2070.21,
+          "mar26": 1870.22,
+          "jun26": 1976.48,
+          "mstart": 2102.19,
+          "lwd": 2093.47,
+          "cur": 2125.25,
+          "target": 2331.77,
+          "odc": 31.78,
+          "mtd": 23.06,
+          "ytd": 55.04,
+          "variance": -206.52,
+          "spDec": 1987.4,
+          "spAug": 1955.22,
+          "ftmSep": 2072.12,
+          "ftmOct": 2103.99,
+          "ytdSep": 1933.97,
+          "ytdOct": 1976.48,
+          "mtdAvg": 31.87,
+          "ytdAvg": -10.92,
+          "ytdAugAvg": 21.26
+        },
+        "growth_pct": {
+          "odc": 1.52,
+          "mtd": 1.1,
+          "ytd": 2.66,
+          "variance": -8.86,
+          "mtdAvg": 1.54,
+          "ytdAvg": -0.55
+        }
+      },
+      {
+        "id": "B102",
+        "name": "IBB - Jacobabad",
+        "subtitle": "B102 · Multan Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nIslamic Banking",
+        "values": {
+          "dec25": 1361.71,
+          "mar26": 1473.29,
+          "jun26": 1557.0,
+          "mstart": 1664.47,
+          "lwd": 1635.6,
+          "cur": 1674.19,
+          "target": 1739.6,
+          "odc": 38.59,
+          "mtd": 9.72,
+          "ytd": 312.48,
+          "variance": -65.41,
+          "spDec": 1307.24,
+          "spAug": 1540.26,
+          "ftmSep": 1632.33,
+          "ftmOct": 1657.45,
+          "ytdSep": 1523.51,
+          "ytdOct": 1557.0,
+          "mtdAvg": 25.12,
+          "ytdAvg": 249.76,
+          "ytdAugAvg": 16.74
+        },
+        "growth_pct": {
+          "odc": 2.36,
+          "mtd": 0.58,
+          "ytd": 22.95,
+          "variance": -3.76,
+          "mtdAvg": 1.54,
+          "ytdAvg": 19.11
+        }
+      },
+      {
+        "id": "B103",
+        "name": "IBB - Gulshan",
+        "subtitle": "B103 · Multan Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking",
+        "values": {
+          "dec25": 1742.33,
+          "mar26": 1597.01,
+          "jun26": 1687.75,
+          "mstart": 1823.34,
+          "lwd": 1786.99,
+          "cur": 1814.79,
+          "target": 1949.85,
+          "odc": 27.8,
+          "mtd": -8.55,
+          "ytd": 72.46,
+          "variance": -135.06,
+          "spDec": 1672.64,
+          "spAug": 1669.61,
+          "ftmSep": 1769.42,
+          "ftmOct": 1796.64,
+          "ytdSep": 1651.46,
+          "ytdOct": 1687.75,
+          "mtdAvg": 27.22,
+          "ytdAvg": 15.11,
+          "ytdAugAvg": 18.14
+        },
+        "growth_pct": {
+          "odc": 1.56,
+          "mtd": -0.47,
+          "ytd": 4.16,
+          "variance": -6.93,
+          "mtdAvg": 1.54,
+          "ytdAvg": 0.9
+        }
+      },
+      {
+        "id": "B104",
+        "name": "IBB - DHA Phase 5",
+        "subtitle": "B104 · Multan Area",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking",
+        "values": {
+          "dec25": 2886.68,
+          "mar26": 2426.45,
+          "jun26": 2564.31,
+          "mstart": 2687.02,
+          "lwd": 2741.62,
+          "cur": 2757.33,
+          "target": 2935.53,
+          "odc": 15.71,
+          "mtd": 70.31,
+          "ytd": -129.35,
+          "variance": -178.2,
+          "spDec": 2771.21,
+          "spAug": 2536.74,
+          "ftmSep": 2688.39,
+          "ftmOct": 2729.75,
+          "ytdSep": 2509.17,
+          "ytdOct": 2564.31,
+          "mtdAvg": 41.36,
+          "ytdAvg": -206.9,
+          "ytdAugAvg": 27.57
+        },
+        "growth_pct": {
+          "odc": 0.57,
+          "mtd": 2.62,
+          "ytd": -4.48,
+          "variance": -6.07,
+          "mtdAvg": 1.54,
+          "ytdAvg": -7.47
+        }
+      }
+    ]
+  }
+}

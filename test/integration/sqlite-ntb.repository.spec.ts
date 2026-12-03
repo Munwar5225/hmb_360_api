@@ -6,7 +6,7 @@ import { SqliteDatabaseService } from '../../src/core/database/sqlite-database.s
 import { SqliteNtbRepository } from '../../src/modules/ntb/infrastructure/persistence/sqlite-ntb.repository';
 
 const MIGRATIONS_DIR = resolve(process.cwd(), 'migrations');
-const MOCK_ASSETS_DIR = resolve(process.cwd(), '../hmb_360/assets/mock');
+const MOCK_ASSETS_DIR = resolve(process.cwd(), 'assets/mock');
 
 describe('SqliteNtbRepository (Integration)', () => {
   let db: SqliteDatabaseService;

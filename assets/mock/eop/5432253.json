@@ -1,0 +1,542 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "343",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543225",
+      "options": [
+        {
+          "id": "543225",
+          "name": "Soorat Khan"
+        },
+        {
+          "id": "543226",
+          "name": "Imran Sheikh"
+        },
+        {
+          "id": "543227",
+          "name": "Farhan Qureshi"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432253",
+      "options": [
+        {
+          "id": "5432251",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432252",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432253",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "",
+      "options": [
+        {
+          "id": "B009",
+          "name": "IBB - Saddar"
+        },
+        {
+          "id": "B010",
+          "name": "IBB - Nazimabad"
+        },
+        {
+          "id": "B011",
+          "name": "IBB - Johar"
+        },
+        {
+          "id": "B012",
+          "name": "IBB - Korangi"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "Karachi Area 1 · South Region",
+    "branch_count": 4,
+    "achievement_pct": 97.71,
+    "per_branch": {
+      "branch_count": 4,
+      "current": 1855.97,
+      "base": 1668.57,
+      "base_label": "Dec-25",
+      "step": 187.4,
+      "growth_pct": 11.23
+    },
+    "values": {
+      "dec25": 6674.26,
+      "mar26": 6533.01,
+      "jun26": 6904.2,
+      "mstart": 7287.56,
+      "lwd": 7377.76,
+      "cur": 7423.87,
+      "target": 7597.68,
+      "odc": 46.11,
+      "mtd": 136.31,
+      "ytd": 749.61,
+      "variance": -173.81,
+      "spDec": 6407.29,
+      "spAug": 6829.96,
+      "ftmSep": 7238.27,
+      "ftmOct": 7349.63,
+      "ytdSep": 6755.72,
+      "ytdOct": 6904.2,
+      "mtdAvg": 111.36,
+      "ytdAvg": 496.91,
+      "ytdAugAvg": 74.24
+    },
+    "growth_pct": {
+      "odc": 0.62,
+      "mtd": 1.87,
+      "ytd": 11.23,
+      "variance": -2.29,
+      "mtdAvg": 1.54,
+      "ytdAvg": 7.76
+    }
+  },
+  "graph": {
+    "title": "Usman Ghani",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "Usman Ghani",
+            "target": 7597.68,
+            "values": [
+              6674.26,
+              6533.01,
+              6904.2,
+              7287.56,
+              7377.76,
+              7423.87
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Usman Ghani",
+            "values": [
+              7238.27,
+              7349.63
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Usman Ghani",
+            "values": [
+              6407.29,
+              6829.96,
+              6755.72,
+              6904.2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "All 4 branches",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 2688.87,
+      "caption": "Biggest branch",
+      "footer": "4 branches in view",
+      "rows": [
+        {
+          "name": "IBB - Johar",
+          "subtitle": "B011 · Karachi Area 1",
+          "value": 2688.87,
+          "tip": "Area: Karachi Area 1\nArea Head: Soorat Khan\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        },
+        {
+          "name": "IBB - Nazimabad",
+          "subtitle": "B010 · Karachi Area 1",
+          "value": 2600.76,
+          "tip": "Area: Karachi Area 1\nArea Head: Soorat Khan\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking"
+        },
+        {
+          "name": "IBB - Korangi",
+          "subtitle": "B012 · Karachi Area 1",
+          "value": 1271.52,
+          "tip": "Area: Karachi Area 1\nArea Head: Soorat Khan\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Saddar",
+          "subtitle": "B009 · Karachi Area 1",
+          "value": 862.72,
+          "tip": "Area: Karachi Area 1\nArea Head: Soorat Khan\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "0 of 4 branches below their 31-Dec base",
+      "value": 0.0,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": []
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 425,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 4 of 4 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 6,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 47,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 425,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.7% of target",
+          "value": 502,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -77,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · Usman Ghani",
+      "value": 4602.8,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 3221.96
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 1380.84
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 4602.8
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 262.36,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 487.25,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · Usman Ghani",
+      "value": 2821.07,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 1974.75
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 846.32
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 2821.07
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 164.91,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 299.84,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "branch_id",
+    "items": [
+      {
+        "id": "B009",
+        "name": "IBB - Saddar",
+        "subtitle": "B009 · Karachi Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Karachi Area 1\nArea Head: Soorat Khan\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking",
+        "values": {
+          "dec25": 733.95,
+          "mar26": 759.19,
+          "jun26": 802.33,
+          "mstart": 847.22,
+          "lwd": 854.79,
+          "cur": 862.72,
+          "target": 836.48,
+          "odc": 7.93,
+          "mtd": 15.5,
+          "ytd": 128.77,
+          "variance": 26.24,
+          "spDec": 704.59,
+          "spAug": 793.71,
+          "ftmSep": 841.15,
+          "ftmOct": 854.09,
+          "ytdSep": 785.08,
+          "ytdOct": 802.33,
+          "mtdAvg": 12.94,
+          "ytdAvg": 97.74,
+          "ytdAugAvg": 8.62
+        },
+        "growth_pct": {
+          "odc": 0.93,
+          "mtd": 1.83,
+          "ytd": 17.54,
+          "variance": 3.14,
+          "mtdAvg": 1.54,
+          "ytdAvg": 13.87
+        }
+      },
+      {
+        "id": "B010",
+        "name": "IBB - Nazimabad",
+        "subtitle": "B010 · Karachi Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Karachi Area 1\nArea Head: Soorat Khan\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking",
+        "values": {
+          "dec25": 2481.29,
+          "mar26": 2288.67,
+          "jun26": 2418.7,
+          "mstart": 2498.02,
+          "lwd": 2584.36,
+          "cur": 2600.76,
+          "target": 2671.18,
+          "odc": 16.4,
+          "mtd": 102.74,
+          "ytd": 119.47,
+          "variance": -70.42,
+          "spDec": 2382.04,
+          "spAug": 2392.69,
+          "ftmSep": 2535.74,
+          "ftmOct": 2574.75,
+          "ytdSep": 2366.69,
+          "ytdOct": 2418.7,
+          "mtdAvg": 39.01,
+          "ytdAvg": 36.66,
+          "ytdAugAvg": 26.01
+        },
+        "growth_pct": {
+          "odc": 0.63,
+          "mtd": 4.11,
+          "ytd": 4.81,
+          "variance": -2.64,
+          "mtdAvg": 1.54,
+          "ytdAvg": 1.54
+        }
+      },
+      {
+        "id": "B011",
+        "name": "IBB - Johar",
+        "subtitle": "B011 · Karachi Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Karachi Area 1\nArea Head: Soorat Khan\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nConventional Banking",
+        "values": {
+          "dec25": 2228.49,
+          "mar26": 2366.21,
+          "jun26": 2500.65,
+          "mstart": 2662.75,
+          "lwd": 2679.65,
+          "cur": 2688.87,
+          "target": 2712.16,
+          "odc": 9.22,
+          "mtd": 26.12,
+          "ytd": 460.38,
+          "variance": -23.29,
+          "spDec": 2139.35,
+          "spAug": 2473.76,
+          "ftmSep": 2621.65,
+          "ftmOct": 2661.98,
+          "ytdSep": 2446.87,
+          "ytdOct": 2500.65,
+          "mtdAvg": 40.33,
+          "ytdAvg": 361.3,
+          "ytdAugAvg": 26.89
+        },
+        "growth_pct": {
+          "odc": 0.34,
+          "mtd": 0.98,
+          "ytd": 20.66,
+          "variance": -0.86,
+          "mtdAvg": 1.54,
+          "ytdAvg": 16.89
+        }
+      },
+      {
+        "id": "B012",
+        "name": "IBB - Korangi",
+        "subtitle": "B012 · Karachi Area 1",
+        "has_children": false,
+        "branch_count": 1,
+        "tip": "Area: Karachi Area 1\nArea Head: Soorat Khan\nCluster Manager: Usman Ghani\nRBH: Syed Shehryar Ali Zaidi\nIslamic Banking",
+        "values": {
+          "dec25": 1230.53,
+          "mar26": 1118.94,
+          "jun26": 1182.52,
+          "mstart": 1279.57,
+          "lwd": 1258.96,
+          "cur": 1271.52,
+          "target": 1377.86,
+          "odc": 12.56,
+          "mtd": -8.05,
+          "ytd": 40.99,
+          "variance": -106.34,
+          "spDec": 1181.31,
+          "spAug": 1169.8,
+          "ftmSep": 1239.73,
+          "ftmOct": 1258.81,
+          "ytdSep": 1157.08,
+          "ytdOct": 1182.52,
+          "mtdAvg": 19.08,
+          "ytdAvg": 1.21,
+          "ytdAugAvg": 12.72
+        },
+        "growth_pct": {
+          "odc": 1.0,
+          "mtd": -0.63,
+          "ytd": 3.33,
+          "variance": -7.72,
+          "mtdAvg": 1.54,
+          "ytdAvg": 0.1
+        }
+      }
+    ]
+  }
+}

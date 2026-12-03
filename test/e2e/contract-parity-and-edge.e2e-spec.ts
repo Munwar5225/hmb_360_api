@@ -11,7 +11,7 @@ import { parseEnv } from '../../src/core/config/env.schema';
 import { CORRELATION_ID_HEADER } from '../../src/core/logger/correlation-id.utils';
 import { EOP_COLUMN_PLAN } from '../../src/shared/domain/hierarchy-policy';
 
-const MOCK_DIR = resolve(process.cwd(), '../hmb_360/assets/mock');
+const MOCK_DIR = resolve(process.cwd(), 'assets/mock');
 
 const BASE_TEST_ENV = {
   NODE_ENV: 'test',

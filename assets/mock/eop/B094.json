@@ -1,0 +1,371 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "345",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "543232",
+      "options": [
+        {
+          "id": "543231",
+          "name": "Sana Mirza"
+        },
+        {
+          "id": "543232",
+          "name": "Adeel Raza"
+        },
+        {
+          "id": "543233",
+          "name": "Nadia Hussain"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "5432323",
+      "options": [
+        {
+          "id": "5432321",
+          "name": "Zeeshan Ali"
+        },
+        {
+          "id": "5432322",
+          "name": "Mariam Noor"
+        },
+        {
+          "id": "5432323",
+          "name": "Usman Ghani"
+        }
+      ]
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "B094",
+      "options": [
+        {
+          "id": "B093",
+          "name": "IBB - Saddar"
+        },
+        {
+          "id": "B094",
+          "name": "IBB - Nazimabad"
+        },
+        {
+          "id": "B095",
+          "name": "IBB - Johar"
+        },
+        {
+          "id": "B096",
+          "name": "IBB - Korangi"
+        }
+      ]
+    }
+  ],
+  "main_card": {
+    "subtitle": "B094 · Peshawar Area",
+    "branch_count": 1,
+    "achievement_pct": 96.57,
+    "per_branch": {
+      "branch_count": 1,
+      "current": 2160.07,
+      "base": 1993.42,
+      "base_label": "Dec-25",
+      "step": 166.65,
+      "growth_pct": 8.36
+    },
+    "values": {
+      "dec25": 1993.42,
+      "mar26": 1900.86,
+      "jun26": 2008.86,
+      "mstart": 2085.06,
+      "lwd": 2141.83,
+      "cur": 2160.07,
+      "target": 2236.76,
+      "odc": 18.24,
+      "mtd": 75.01,
+      "ytd": 166.65,
+      "variance": -76.69,
+      "spDec": 1913.68,
+      "spAug": 1987.26,
+      "ftmSep": 2106.07,
+      "ftmOct": 2138.47,
+      "ytdSep": 1965.66,
+      "ytdOct": 2008.86,
+      "mtdAvg": 32.4,
+      "ytdAvg": 95.18,
+      "ytdAugAvg": 21.6
+    },
+    "growth_pct": {
+      "odc": 0.85,
+      "mtd": 3.6,
+      "ytd": 8.36,
+      "variance": -3.43,
+      "mtdAvg": 1.54,
+      "ytdAvg": 4.97
+    }
+  },
+  "graph": {
+    "title": "IBB - Nazimabad",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "IBB - Nazimabad",
+            "target": 2236.76,
+            "values": [
+              1993.42,
+              1900.86,
+              2008.86,
+              2085.06,
+              2141.83,
+              2160.07
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "IBB - Nazimabad",
+            "values": [
+              2106.07,
+              2138.47
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "IBB - Nazimabad",
+            "values": [
+              1913.68,
+              1987.26,
+              1965.66,
+              2008.86
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "The one branch",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 2160.07,
+      "caption": "Biggest branch",
+      "footer": "1 branch in view",
+      "rows": [
+        {
+          "name": "IBB - Nazimabad",
+          "subtitle": "B094 · Peshawar Area",
+          "value": 2160.07,
+          "tip": "Area: Peshawar Area\nArea Head: Adeel Raza\nCluster Manager: Usman Ghani\nRBH: Ayesha Siddiqui\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "0 of 1 branches below their 31-Dec base",
+      "value": 0.0,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": []
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 106,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 1 of 1 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 1,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 12,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 106,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.8% of target",
+          "value": 125,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -19,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · IBB - Nazimabad",
+      "value": 1339.24,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 937.47
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 401.77
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 1339.24
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 58.33,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 108.32,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · IBB - Nazimabad",
+      "value": 820.83,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 574.58
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 246.25
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 820.83
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 36.66,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 66.66,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "",
+    "items": []
+  }
+}

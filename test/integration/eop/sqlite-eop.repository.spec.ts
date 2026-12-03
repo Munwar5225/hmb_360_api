@@ -16,7 +16,7 @@ describe('SqliteEopRepository (:memory: SQLite integration)', () => {
     db = new SqliteDatabaseService(':memory:');
     db.open();
     const migrationsDir = join(process.cwd(), 'migrations');
-    const mockAssetsDir = join(process.cwd(), '..', 'hmb_360', 'assets', 'mock');
+    const mockAssetsDir = join(process.cwd(), 'assets', 'mock');
     new MigrationRunner(db, migrationsDir).runPending();
     new SeedRunner(db, mockAssetsDir).seed({ force: true });
     repo = new SqliteEopRepository(db);

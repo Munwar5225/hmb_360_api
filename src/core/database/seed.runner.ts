@@ -31,7 +31,7 @@ export class SeedRunner {
     private readonly db: SqliteDatabaseService,
     @Optional() @Inject(MOCK_ASSETS_DIR) mockAssetsDir?: string,
   ) {
-    this.mockAssetsDir = resolve(mockAssetsDir ?? '../hmb_360/assets/mock');
+    this.mockAssetsDir = resolve(mockAssetsDir ?? './assets/mock');
   }
 
   seedIfNeeded(): SeedRunSummary {

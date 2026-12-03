@@ -1,0 +1,550 @@
+{
+  "as_of_date": "2026-09-22",
+  "column_labels": {
+    "dec25": "Dec-25",
+    "mar26": "Mar-26",
+    "jun26": "Jun-26",
+    "mstart": "Aug-26",
+    "lwd": "21-Sep-26",
+    "cur": "22-Sep-26",
+    "target": "Target",
+    "odc": "ODC",
+    "mtd": "MTD",
+    "ytd": "YTD",
+    "variance": "Tgt Var",
+    "spDec": "SP Avg Dec-25",
+    "spAug": "SP Avg Jul-26",
+    "ftmSep": "FTM Avg Aug",
+    "ftmOct": "FTM Avg Sep",
+    "ytdSep": "YTD Avg Aug",
+    "ytdOct": "YTD Avg Sep",
+    "mtdAvg": "MTD Avg",
+    "ytdAvg": "YTD Avg",
+    "ytdAugAvg": "YTD-Jul Avg"
+  },
+  "filters": [
+    {
+      "level": "RBH",
+      "label": "RBH",
+      "all_label": "All RBHs",
+      "selected_id": "345",
+      "options": [
+        {
+          "id": "343",
+          "name": "Syed Shehryar Ali Zaidi"
+        },
+        {
+          "id": "344",
+          "name": "Wasif Tanwir"
+        },
+        {
+          "id": "345",
+          "name": "Ayesha Siddiqui"
+        }
+      ]
+    },
+    {
+      "level": "AREA_HEAD",
+      "label": "Area Head",
+      "all_label": "All Area Heads",
+      "selected_id": "",
+      "options": [
+        {
+          "id": "543231",
+          "name": "Sana Mirza"
+        },
+        {
+          "id": "543232",
+          "name": "Adeel Raza"
+        },
+        {
+          "id": "543233",
+          "name": "Nadia Hussain"
+        }
+      ]
+    },
+    {
+      "level": "CLUSTER_MANAGER",
+      "label": "Cluster Manager",
+      "all_label": "All Cluster Managers",
+      "selected_id": "",
+      "options": []
+    },
+    {
+      "level": "SERVICE_CENTER",
+      "label": "Service Center",
+      "all_label": "All Service Centers",
+      "selected_id": "",
+      "options": []
+    }
+  ],
+  "main_card": {
+    "subtitle": "Retail · Central Region",
+    "branch_count": 36,
+    "achievement_pct": 96.42,
+    "per_branch": {
+      "branch_count": 36,
+      "current": 1928.5,
+      "base": 1821.2,
+      "base_label": "Dec-25",
+      "step": 107.3,
+      "growth_pct": 5.89
+    },
+    "values": {
+      "dec25": 65563.21,
+      "mar26": 61094.99,
+      "jun26": 64566.26,
+      "mstart": 68231.4,
+      "lwd": 68707.4,
+      "cur": 69426.11,
+      "target": 72006.03,
+      "odc": 718.71,
+      "mtd": 1194.71,
+      "ytd": 3862.9,
+      "variance": -2579.92,
+      "spDec": 62940.69,
+      "spAug": 63872.0,
+      "ftmSep": 67690.46,
+      "ftmOct": 68731.84,
+      "ytdSep": 63177.75,
+      "ytdOct": 64566.26,
+      "mtdAvg": 1041.38,
+      "ytdAvg": 1625.57,
+      "ytdAugAvg": 694.26
+    },
+    "growth_pct": {
+      "odc": 1.05,
+      "mtd": 1.75,
+      "ytd": 5.89,
+      "variance": -3.58,
+      "mtdAvg": 1.54,
+      "ytdAvg": 2.58
+    }
+  },
+  "graph": {
+    "title": "Ayesha Siddiqui",
+    "charts": [
+      {
+        "id": "eop",
+        "name": "EOP",
+        "labels": [
+          "Dec-25",
+          "Mar-26",
+          "Jun-26",
+          "Aug-26",
+          "21-Sep-26",
+          "22-Sep-26"
+        ],
+        "data": [
+          {
+            "name": "Ayesha Siddiqui",
+            "target": 72006.03,
+            "values": [
+              65563.21,
+              61094.99,
+              64566.26,
+              68231.4,
+              68707.4,
+              69426.11
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mtd_avg",
+        "name": "MTD Avg",
+        "labels": [
+          "FTM Avg Aug",
+          "FTM Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Ayesha Siddiqui",
+            "values": [
+              67690.46,
+              68731.84
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ytd_avg",
+        "name": "YTD Avg",
+        "labels": [
+          "SP Avg Dec-25",
+          "SP Avg Jul-26",
+          "YTD Avg Aug",
+          "YTD Avg Sep"
+        ],
+        "data": [
+          {
+            "name": "Ayesha Siddiqui",
+            "values": [
+              62940.69,
+              63872.0,
+              63177.75,
+              64566.26
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accordions": [
+    {
+      "id": "top_branches",
+      "title": "Top 10 branches",
+      "subtitle": "{GROUP} · 22-Sep-26",
+      "value": 3182.11,
+      "caption": "Biggest branch",
+      "footer": "36 branches in view",
+      "rows": [
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B099 · Multan Area",
+          "value": 3182.11,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Korangi",
+          "subtitle": "B096 · Peshawar Area",
+          "value": 3088.25,
+          "tip": "Area: Peshawar Area\nArea Head: Adeel Raza\nCluster Manager: Usman Ghani\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Gulshan",
+          "subtitle": "B091 · Peshawar Area",
+          "value": 2980.46,
+          "tip": "Area: Peshawar Area\nArea Head: Adeel Raza\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B075 · Islamabad Area",
+          "value": 2884.82,
+          "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        },
+        {
+          "name": "IBB - DHA Phase 5",
+          "subtitle": "B104 · Multan Area",
+          "value": 2757.33,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Gulshan",
+          "subtitle": "B079 · Islamabad Area",
+          "value": 2748.01,
+          "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Larkana",
+          "subtitle": "B089 · Peshawar Area",
+          "value": 2692.43,
+          "tip": "Area: Peshawar Area\nArea Head: Adeel Raza\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Saddar",
+          "subtitle": "B105 · Multan Area",
+          "value": 2606.73,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Usman Ghani\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Sukkur",
+          "subtitle": "B088 · Peshawar Area",
+          "value": 2589.92,
+          "tip": "Area: Peshawar Area\nArea Head: Adeel Raza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B087 · Peshawar Area",
+          "value": 2516.36,
+          "tip": "Area: Peshawar Area\nArea Head: Adeel Raza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        }
+      ]
+    },
+    {
+      "id": "behind_base",
+      "title": "Behind base",
+      "subtitle": "9 of 36 branches below their 31-Dec base",
+      "value": -532.99,
+      "caption": "Total shortfall",
+      "neg_tone": true,
+      "footer": "Worked out from this book",
+      "rows": [
+        {
+          "name": "IBB - DHA Phase 5",
+          "subtitle": "B104 · Multan Area",
+          "value": -129.35,
+          "neg_tone": true,
+          "tip": "Area: Multan Area\nArea Head: Nadia Hussain\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B075 · Islamabad Area",
+          "value": -100.4,
+          "neg_tone": true,
+          "tip": "Area: Islamabad Area\nArea Head: Sana Mirza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Hyderabad",
+          "subtitle": "B087 · Peshawar Area",
+          "value": -72.53,
+          "neg_tone": true,
+          "tip": "Area: Peshawar Area\nArea Head: Adeel Raza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nIslamic Banking"
+        },
+        {
+          "name": "IBB - Clifton",
+          "subtitle": "B085 · Peshawar Area",
+          "value": -58.91,
+          "neg_tone": true,
+          "tip": "Area: Peshawar Area\nArea Head: Adeel Raza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - DHA Phase 5",
+          "subtitle": "B092 · Peshawar Area",
+          "value": -47.84,
+          "neg_tone": true,
+          "tip": "Area: Peshawar Area\nArea Head: Adeel Raza\nCluster Manager: Mariam Noor\nRBH: Ayesha Siddiqui\nConventional Banking"
+        },
+        {
+          "name": "IBB - Karachi Main",
+          "subtitle": "B086 · Peshawar Area",
+          "value": -44.97,
+          "neg_tone": true,
+          "tip": "Area: Peshawar Area\nArea Head: Adeel Raza\nCluster Manager: Zeeshan Ali\nRBH: Ayesha Siddiqui\nConventional Banking"
+        }
+      ]
+    },
+    {
+      "id": "ntb",
+      "title": "NTB accounts",
+      "subtitle": "New accounts as of 21-Sep-26",
+      "value": 3823,
+      "caption": "Opened YTD",
+      "type": "count",
+      "footer": "NTB Performance › SC sheet · 36 of 36 branches in view",
+      "rows": [
+        {
+          "name": "Accounts opened today",
+          "subtitle": "",
+          "value": 52,
+          "type": "count"
+        },
+        {
+          "name": "Opened MTD",
+          "subtitle": "",
+          "value": 425,
+          "type": "count"
+        },
+        {
+          "name": "Opened YTD",
+          "subtitle": "",
+          "value": 3823,
+          "type": "count"
+        },
+        {
+          "name": "Target YTD",
+          "subtitle": "84.7% of target",
+          "value": 4511,
+          "type": "count"
+        },
+        {
+          "name": "Variance YTD",
+          "subtitle": "from the sheet",
+          "value": -688,
+          "type": "count",
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "ca_portfolio",
+      "title": "CA portfolio",
+      "subtitle": "CASA Portfolio Summary · Ayesha Siddiqui",
+      "value": 43044.19,
+      "caption": "Total CA",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 30130.93
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 12913.26
+        },
+        {
+          "name": "Total CA",
+          "subtitle": "EOP balance",
+          "value": 43044.19
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 1352.01,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 2510.89,
+          "neg_tone": true
+        }
+      ]
+    },
+    {
+      "id": "sa_portfolio",
+      "title": "SA portfolio",
+      "subtitle": "CASA Portfolio Summary · Ayesha Siddiqui",
+      "value": 26381.92,
+      "caption": "Total saving",
+      "footer": "CASA Portfolio Summary 31-Jul-2026 · PKR Mn",
+      "rows": [
+        {
+          "name": "Existing customers",
+          "subtitle": "ETB",
+          "value": 18467.34
+        },
+        {
+          "name": "Brought in this year",
+          "subtitle": "NTB · 30.0% of the book",
+          "value": 7914.58
+        },
+        {
+          "name": "Total saving",
+          "subtitle": "EOP balance",
+          "value": 26381.92
+        },
+        {
+          "name": "YTD ETB",
+          "subtitle": "",
+          "value": 849.84,
+          "neg_tone": true
+        },
+        {
+          "name": "YTD NTB",
+          "subtitle": "",
+          "value": 1545.16,
+          "neg_tone": true
+        }
+      ]
+    }
+  ],
+  "list": {
+    "id_key": "area_id",
+    "items": [
+      {
+        "id": "543231",
+        "name": "Sana Mirza",
+        "subtitle": "Islamabad Area · Central Region",
+        "has_children": true,
+        "branch_count": 12,
+        "values": {
+          "dec25": 19636.62,
+          "mar26": 18333.44,
+          "jun26": 19375.12,
+          "mstart": 20426.26,
+          "lwd": 20532.03,
+          "cur": 20833.44,
+          "target": 21491.11,
+          "odc": 301.41,
+          "mtd": 407.18,
+          "ytd": 1196.82,
+          "variance": -657.67,
+          "spDec": 18851.16,
+          "spAug": 19166.77,
+          "ftmSep": 20312.62,
+          "ftmOct": 20625.11,
+          "ytdSep": 18958.43,
+          "ytdOct": 19375.12,
+          "mtdAvg": 312.49,
+          "ytdAvg": 523.96,
+          "ytdAugAvg": 208.35
+        },
+        "growth_pct": {
+          "odc": 1.47,
+          "mtd": 1.99,
+          "ytd": 6.09,
+          "variance": -3.06,
+          "mtdAvg": 1.54,
+          "ytdAvg": 2.78
+        }
+      },
+      {
+        "id": "543232",
+        "name": "Adeel Raza",
+        "subtitle": "Peshawar Area · Central Region",
+        "has_children": true,
+        "branch_count": 12,
+        "values": {
+          "dec25": 23387.52,
+          "mar26": 21623.03,
+          "jun26": 22851.6,
+          "mstart": 24145.02,
+          "lwd": 24390.12,
+          "cur": 24571.63,
+          "target": 25389.41,
+          "odc": 181.51,
+          "mtd": 426.61,
+          "ytd": 1184.11,
+          "variance": -817.78,
+          "spDec": 22452.02,
+          "spAug": 22605.89,
+          "ftmSep": 23957.34,
+          "ftmOct": 24325.92,
+          "ytdSep": 22360.18,
+          "ytdOct": 22851.6,
+          "mtdAvg": 368.58,
+          "ytdAvg": 399.58,
+          "ytdAugAvg": 245.71
+        },
+        "growth_pct": {
+          "odc": 0.74,
+          "mtd": 1.77,
+          "ytd": 5.06,
+          "variance": -3.22,
+          "mtdAvg": 1.54,
+          "ytdAvg": 1.78
+        }
+      },
+      {
+        "id": "543233",
+        "name": "Nadia Hussain",
+        "subtitle": "Multan Area · Central Region",
+        "has_children": true,
+        "branch_count": 12,
+        "values": {
+          "dec25": 22539.07,
+          "mar26": 21138.52,
+          "jun26": 22339.54,
+          "mstart": 23660.12,
+          "lwd": 23785.25,
+          "cur": 24021.04,
+          "target": 25125.51,
+          "odc": 235.79,
+          "mtd": 360.92,
+          "ytd": 1481.97,
+          "variance": -1104.47,
+          "spDec": 21637.51,
+          "spAug": 22099.34,
+          "ftmSep": 23420.5,
+          "ftmOct": 23780.81,
+          "ytdSep": 21859.14,
+          "ytdOct": 22339.54,
+          "mtdAvg": 360.31,
+          "ytdAvg": 702.03,
+          "ytdAugAvg": 240.2
+        },
+        "growth_pct": {
+          "odc": 0.99,
+          "mtd": 1.53,
+          "ytd": 6.58,
+          "variance": -4.4,
+          "mtdAvg": 1.54,
+          "ytdAvg": 3.24
+        }
+      }
+    ]
+  }
+}
