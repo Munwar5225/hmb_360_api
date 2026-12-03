@@ -39,6 +39,14 @@ export class AppConfigService {
     return this.env.DB_PATH;
   }
 
+  get mockAssetsDir(): string {
+    return this.env.MOCK_ASSETS_DIR;
+  }
+
+  get dbAutoBootstrap(): boolean {
+    return this.env.DB_AUTO_BOOTSTRAP;
+  }
+
   get authMode(): EnvConfig['AUTH_MODE'] {
     return this.env.AUTH_MODE;
   }

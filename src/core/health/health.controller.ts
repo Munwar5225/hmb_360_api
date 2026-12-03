@@ -21,6 +21,10 @@ export interface ReadyHealthResponse {
     readonly sqlite: {
       readonly status: 'up';
       readonly latency_ms: number;
+      readonly journal_mode?: string;
+      readonly migrations_applied?: number;
+      readonly latest_ntb_date?: string | null;
+      readonly latest_eop_date?: string | null;
     };
   };
   readonly timestamp: string;
@@ -48,8 +52,8 @@ export class HealthController {
   }
 
   @Get('ready')
-  @ApiOperation({ summary: 'Readiness probe (verifies SQLite SELECT 1)' })
-  @ApiOkResponse({ description: 'Database connectivity verified via SQLite SELECT 1.' })
+  @ApiOperation({ summary: 'Readiness probe (verifies SQLite SELECT 1 & migrations)' })
+  @ApiOkResponse({ description: 'Database connectivity and schema readiness verified.' })
   @ApiServiceUnavailableResponse({ description: 'SQLite readiness probe failed.' })
   ready(): ReadyHealthResponse {
     const result = this.dbHealth.ping();
@@ -63,6 +67,16 @@ export class HealthController {
         sqlite: {
           status: 'up',
           latency_ms: result.latencyMs,
+          ...(result.journalMode !== undefined ? { journal_mode: result.journalMode } : {}),
+          ...(result.migrationsApplied !== undefined
+            ? { migrations_applied: result.migrationsApplied }
+            : {}),
+          ...(result.latestNtbDate !== undefined
+            ? { latest_ntb_date: result.latestNtbDate }
+            : {}),
+          ...(result.latestEopDate !== undefined
+            ? { latest_eop_date: result.latestEopDate }
+            : {}),
         },
       },
       timestamp: new Date().toISOString(),

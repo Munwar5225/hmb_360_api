@@ -11,6 +11,8 @@ describe('env.schema', () => {
       PORT: 3000,
       API_PREFIX: 'api/v1',
       DB_PATH: './data/hmb360.sqlite',
+      MOCK_ASSETS_DIR: '../hmb_360/assets/mock',
+      DB_AUTO_BOOTSTRAP: true,
       AUTH_MODE: 'accept_any_token',
       LOG_LEVEL: 'info',
       CORS_ORIGINS: '*',
@@ -26,11 +28,13 @@ describe('env.schema', () => {
     expect(config.API_PREFIX).toBe('api/v1');
   });
 
-  it('parses SWAGGER_ENABLED boolean strings accurately', () => {
+  it('parses SWAGGER_ENABLED and DB_AUTO_BOOTSTRAP boolean strings accurately', () => {
     expect(parseEnv({ SWAGGER_ENABLED: 'false' }).SWAGGER_ENABLED).toBe(false);
     expect(parseEnv({ SWAGGER_ENABLED: '0' }).SWAGGER_ENABLED).toBe(false);
     expect(parseEnv({ SWAGGER_ENABLED: 'true' }).SWAGGER_ENABLED).toBe(true);
     expect(parseEnv({ SWAGGER_ENABLED: '1' }).SWAGGER_ENABLED).toBe(true);
+    expect(parseEnv({ DB_AUTO_BOOTSTRAP: 'false' }).DB_AUTO_BOOTSTRAP).toBe(false);
+    expect(parseEnv({ DB_AUTO_BOOTSTRAP: '1' }).DB_AUTO_BOOTSTRAP).toBe(true);
   });
 
   it('parses wildcard and comma-separated CORS_ORIGINS', () => {

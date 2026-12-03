@@ -3,6 +3,7 @@ import { APP_FILTER, APP_GUARD, APP_INTERCEPTOR } from '@nestjs/core';
 import { ThrottlerGuard, ThrottlerModule } from '@nestjs/throttler';
 import { AppConfigService } from './core/config/app-config.service';
 import { CoreConfigModule } from './core/config/config.module';
+import { DatabaseModule } from './core/database/database.module';
 import { GlobalExceptionFilter } from './core/filters/global-exception.filter';
 import { HealthModule } from './core/health/health.module';
 import { CorrelationIdInterceptor } from './core/interceptors/correlation-id.interceptor';
@@ -12,6 +13,7 @@ import { CoreLoggerModule } from './core/logger/logger.module';
   imports: [
     CoreConfigModule,
     CoreLoggerModule,
+    DatabaseModule,
     ThrottlerModule.forRootAsync({
       inject: [AppConfigService],
       useFactory: (config: AppConfigService) => ({
