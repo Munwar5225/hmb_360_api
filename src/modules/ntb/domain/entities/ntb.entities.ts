@@ -40,13 +40,7 @@ export type NtbLevel =
   | 'RO';
 
 export type NtbWireLevel =
-  | 'RBH'
-  | 'AREA_HEAD'
-  | 'CLUSTER_MANAGER'
-  | 'HUB_MANAGER'
-  | 'SERVICE_CENTER'
-  | 'RSM'
-  | 'RO';
+  'RBH' | 'AREA_HEAD' | 'CLUSTER_MANAGER' | 'HUB_MANAGER' | 'SERVICE_CENTER' | 'RSM' | 'RO';
 
 export const NTB_ID_KEYS = [
   'rbh_id',

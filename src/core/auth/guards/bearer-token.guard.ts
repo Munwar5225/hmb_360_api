@@ -5,10 +5,7 @@ import type { ScopedRequest } from '../decorators/current-scope.decorator';
 import { IS_PUBLIC_KEY } from '../decorators/public.decorator';
 import { TOKEN_VERIFIER_PORT, type TokenVerifierPort } from '../ports/token-verifier.port';
 
-function readHeader(
-  headers: ScopedRequest['headers'],
-  name: string,
-): string | undefined {
+function readHeader(headers: ScopedRequest['headers'], name: string): string | undefined {
   const raw = headers[name];
   if (typeof raw === 'string') {
     return raw;

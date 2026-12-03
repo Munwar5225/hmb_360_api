@@ -132,9 +132,7 @@ export class MovementCalculatorDomainService {
         throw new EntityNotFoundDomainException(`RBH "${rbhId}" was not found in Movement report.`);
       }
       if (!scopedRbhs.includes(rbhId)) {
-        throw new ScopeForbiddenDomainException(
-          `RBH "${rbhId}" is outside your authorized scope.`,
-        );
+        throw new ScopeForbiddenDomainException(`RBH "${rbhId}" is outside your authorized scope.`);
       }
     } else if (scope.eopStartDepth('RETAIL') >= 1 && scopedRbhs.length === 1) {
       rbhId = scopedRbhs[0] ?? '';
@@ -357,7 +355,9 @@ export class MovementCalculatorDomainService {
           style: 'area',
           kicker: 'RETAIL · AREA HEAD',
           title: areaId,
-          ...(areaName ? { subtitle: `${areaName} · ${formatEopCount(clusterItems.length)} clusters` } : {}),
+          ...(areaName
+            ? { subtitle: `${areaName} · ${formatEopCount(clusterItems.length)} clusters` }
+            : {}),
           mtd: anyMtd ? round2(areaMtd) : null,
           delta: round2(areaDelta),
         },

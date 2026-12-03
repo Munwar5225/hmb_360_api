@@ -71,9 +71,9 @@ describe('AcceptAnyTokenStrategy', () => {
   it('rejects invalid x-dev-role, invalid x-dev-segment, and conflicting segment with 400', () => {
     const strategy = new AcceptAnyTokenStrategy(true);
 
-    expect(() =>
-      strategy.verify({ token: 'any-token', devRoleHeader: 'SUPER_ADMIN' }),
-    ).toThrow(ValidationDomainException);
+    expect(() => strategy.verify({ token: 'any-token', devRoleHeader: 'SUPER_ADMIN' })).toThrow(
+      ValidationDomainException,
+    );
 
     expect(() =>
       strategy.verify({

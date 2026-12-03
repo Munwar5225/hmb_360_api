@@ -134,7 +134,11 @@ export class EopHierarchyResolverDomainService {
       if (params.requestedPortfolio && params.requestedPortfolio !== anchor.portfolio) {
         throw new ScopeForbiddenDomainException(
           `Role ${scope.role} is restricted to the ${anchor.portfolio} portfolio and cannot access ${params.requestedPortfolio}.`,
-          { role: scope.role, locked_portfolio: anchor.portfolio, requested_portfolio: params.requestedPortfolio },
+          {
+            role: scope.role,
+            locked_portfolio: anchor.portfolio,
+            requested_portfolio: params.requestedPortfolio,
+          },
         );
       }
       effectivePortfolio = anchor.portfolio;
@@ -151,7 +155,11 @@ export class EopHierarchyResolverDomainService {
     // 1. Validate existence of every explicitly supplied ID (404).
     const rbhEntity = this.requireFound('RBH', reqRbhId, entities.rbh);
     const areaEntity = this.requireFound('Area Head', reqAreaId, entities.area);
-    const clusterEntity = this.requireFound('Cluster / Hub Manager', reqClusterId, entities.cluster);
+    const clusterEntity = this.requireFound(
+      'Cluster / Hub Manager',
+      reqClusterId,
+      entities.cluster,
+    );
     const branchEntity = this.requireFound('Service Center', reqBranchId, entities.branch);
 
     // 2. If non-GE role's anchor is absent in the DB:
@@ -352,7 +360,11 @@ export class EopHierarchyResolverDomainService {
       if (anchor.portfolio && entityPortfolio !== anchor.portfolio) {
         throw new ScopeForbiddenDomainException(
           `Access denied: ${desc} belongs to ${entityPortfolio}, outside ${scope.role} scope.`,
-          { role: scope.role, expected_portfolio: anchor.portfolio, actual_portfolio: entityPortfolio },
+          {
+            role: scope.role,
+            expected_portfolio: anchor.portfolio,
+            actual_portfolio: entityPortfolio,
+          },
         );
       }
     };
@@ -392,7 +404,11 @@ export class EopHierarchyResolverDomainService {
     if (entities.areaEntity) {
       checkPortfolio(entities.areaEntity.portfolio, `Area Head "${entities.areaEntity.id}"`);
       checkRbh(entities.areaEntity.rbhId, `Area Head "${entities.areaEntity.id}"`);
-      if (scope.role === 'AREA_HEAD' || scope.role === 'CLUSTER_MANAGER' || scope.role === 'BRANCH') {
+      if (
+        scope.role === 'AREA_HEAD' ||
+        scope.role === 'CLUSTER_MANAGER' ||
+        scope.role === 'BRANCH'
+      ) {
         checkArea(entities.areaEntity.id, `Area Head "${entities.areaEntity.id}"`);
       }
     }
@@ -400,10 +416,18 @@ export class EopHierarchyResolverDomainService {
     if (entities.clusterEntity) {
       checkPortfolio(entities.clusterEntity.portfolio, `Manager "${entities.clusterEntity.id}"`);
       checkRbh(entities.clusterEntity.rbhId, `Manager "${entities.clusterEntity.id}"`);
-      if (scope.role === 'AREA_HEAD' || scope.role === 'CLUSTER_MANAGER' || scope.role === 'BRANCH') {
+      if (
+        scope.role === 'AREA_HEAD' ||
+        scope.role === 'CLUSTER_MANAGER' ||
+        scope.role === 'BRANCH'
+      ) {
         checkArea(entities.clusterEntity.areaId, `Manager "${entities.clusterEntity.id}"`);
       }
-      if (scope.role === 'CLUSTER_MANAGER' || scope.role === 'HUB_MANAGER' || scope.role === 'BRANCH') {
+      if (
+        scope.role === 'CLUSTER_MANAGER' ||
+        scope.role === 'HUB_MANAGER' ||
+        scope.role === 'BRANCH'
+      ) {
         checkCluster(entities.clusterEntity.id, `Manager "${entities.clusterEntity.id}"`);
       }
     }
@@ -411,13 +435,25 @@ export class EopHierarchyResolverDomainService {
     if (entities.branchEntity) {
       checkPortfolio(entities.branchEntity.portfolio, `Branch "${entities.branchEntity.branchId}"`);
       checkRbh(entities.branchEntity.rbhId, `Branch "${entities.branchEntity.branchId}"`);
-      if (scope.role === 'AREA_HEAD' || scope.role === 'CLUSTER_MANAGER' || scope.role === 'BRANCH') {
+      if (
+        scope.role === 'AREA_HEAD' ||
+        scope.role === 'CLUSTER_MANAGER' ||
+        scope.role === 'BRANCH'
+      ) {
         checkArea(entities.branchEntity.areaId, `Branch "${entities.branchEntity.branchId}"`);
       }
-      if (scope.role === 'CLUSTER_MANAGER' || scope.role === 'HUB_MANAGER' || scope.role === 'BRANCH') {
+      if (
+        scope.role === 'CLUSTER_MANAGER' ||
+        scope.role === 'HUB_MANAGER' ||
+        scope.role === 'BRANCH'
+      ) {
         checkCluster(entities.branchEntity.clusterId, `Branch "${entities.branchEntity.branchId}"`);
       }
-      if (scope.role === 'BRANCH' && anchor.branchId && !sameId(entities.branchEntity.branchId, anchor.branchId)) {
+      if (
+        scope.role === 'BRANCH' &&
+        anchor.branchId &&
+        !sameId(entities.branchEntity.branchId, anchor.branchId)
+      ) {
         throw new ScopeForbiddenDomainException(
           `Access denied: Branch "${entities.branchEntity.branchId}" is outside the authorized Branch scope.`,
           { role: scope.role },
@@ -454,9 +490,12 @@ export class EopHierarchyResolverDomainService {
     };
 
     if (entities.rbhEntity) check(entities.rbhEntity.portfolio, `RBH "${entities.rbhEntity.id}"`);
-    if (entities.areaEntity) check(entities.areaEntity.portfolio, `Area Head "${entities.areaEntity.id}"`);
-    if (entities.clusterEntity) check(entities.clusterEntity.portfolio, `Manager "${entities.clusterEntity.id}"`);
-    if (entities.branchEntity) check(entities.branchEntity.portfolio, `Branch "${entities.branchEntity.branchId}"`);
+    if (entities.areaEntity)
+      check(entities.areaEntity.portfolio, `Area Head "${entities.areaEntity.id}"`);
+    if (entities.clusterEntity)
+      check(entities.clusterEntity.portfolio, `Manager "${entities.clusterEntity.id}"`);
+    if (entities.branchEntity)
+      check(entities.branchEntity.portfolio, `Branch "${entities.branchEntity.branchId}"`);
   }
 
   private resolveActiveSegment(
@@ -555,7 +594,8 @@ export class EopHierarchyResolverDomainService {
       (scope.role === 'CLUSTER_MANAGER' || scope.role === 'HUB_MANAGER' || scope.role === 'BRANCH')
         ? cleanId(anchor.clusterId)
         : undefined;
-    const anchorBranchId = !scope.isWholeBook && scope.role === 'BRANCH' ? cleanId(anchor.branchId) : undefined;
+    const anchorBranchId =
+      !scope.isWholeBook && scope.role === 'BRANCH' ? cleanId(anchor.branchId) : undefined;
 
     // Validate explicit parent-child pairs before backfilling.
     const pairs: Array<{
@@ -635,10 +675,7 @@ export class EopHierarchyResolverDomainService {
 
     // Build canonical effective IDs (backfilling ancestors so cascading filters remain consistent).
     const branchId = branchEntity?.branchId ?? anchorBranchId;
-    const clusterId =
-      clusterEntity?.id ??
-      cleanId(branchEntity?.clusterId) ??
-      anchorClusterId;
+    const clusterId = clusterEntity?.id ?? cleanId(branchEntity?.clusterId) ?? anchorClusterId;
     const areaId =
       resolvedSegment === 'SME'
         ? undefined
@@ -685,7 +722,8 @@ export class EopHierarchyResolverDomainService {
     if (deepestKey === 'branch_id') {
       const name = branchEntity?.name ?? anchor.branchName ?? scope.personName;
       const code = branchEntity?.code ?? anchor.branchCode ?? '';
-      const area = branchEntity?.areaName ?? anchor.areaName ?? branchEntity?.region ?? anchor.region ?? '';
+      const area =
+        branchEntity?.areaName ?? anchor.areaName ?? branchEntity?.region ?? anchor.region ?? '';
       const subtitle = code && area ? `${code} · ${area}` : code || area;
       return { openedNodeName: name, openedNodeSubtitle: subtitle };
     }
@@ -776,7 +814,10 @@ export class EopHierarchyResolverDomainService {
         spec.idKey === 'rbh_id'
           ? { portfolio: constraintPortfolio }
           : spec.idKey === 'area_id'
-            ? { portfolio: constraintPortfolio, ...(mergedIds.rbhId ? { rbhId: mergedIds.rbhId } : {}) }
+            ? {
+                portfolio: constraintPortfolio,
+                ...(mergedIds.rbhId ? { rbhId: mergedIds.rbhId } : {}),
+              }
             : spec.idKey === 'cluster_id'
               ? {
                   portfolio: constraintPortfolio,

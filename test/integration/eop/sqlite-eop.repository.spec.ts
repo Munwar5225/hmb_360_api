@@ -77,7 +77,12 @@ describe('SqliteEopRepository (:memory: SQLite integration)', () => {
     expect(dsRaw.branchCount).toBe(4);
 
     const allTotal = calculator.buildBalanceVector(
-      calculator.sumBaseInputs([allRaw.books.CA, allRaw.books.SA, allRaw.books.HCS, allRaw.books.TD]),
+      calculator.sumBaseInputs([
+        allRaw.books.CA,
+        allRaw.books.SA,
+        allRaw.books.HCS,
+        allRaw.books.TD,
+      ]),
     );
     expect(allTotal.cur).toBeCloseTo(415320.22, 1);
   });
@@ -105,7 +110,11 @@ describe('SqliteEopRepository (:memory: SQLite integration)', () => {
   });
 
   it('preserves tree conservation: every parent node equals sum of its direct children across Retail and SME', async () => {
-    const baseQuery = { asOfDate: '2026-09-22', portfolio: 'RETAIL' as const, stream: 'BOTH' as const };
+    const baseQuery = {
+      asOfDate: '2026-09-22',
+      portfolio: 'RETAIL' as const,
+      stream: 'BOTH' as const,
+    };
     const rootAgg = await repo.getNodeAggregate(baseQuery, 'TOTAL');
     const rbhs = await repo.getDirectChildren(baseQuery, 'TOTAL', 'RBH');
 

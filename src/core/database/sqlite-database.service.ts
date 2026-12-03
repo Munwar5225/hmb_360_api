@@ -15,9 +15,7 @@ import type { DbPingDetails, RunResult, SqlParams } from './database.types';
 export const SQLITE_DB_PATH = Symbol('SQLITE_DB_PATH');
 
 @Injectable()
-export class SqliteDatabaseService
-  implements OnModuleInit, OnModuleDestroy, OnApplicationShutdown
-{
+export class SqliteDatabaseService implements OnModuleInit, OnModuleDestroy, OnApplicationShutdown {
   private readonly logger = new Logger(SqliteDatabaseService.name);
   private readonly isMemory: boolean;
   private readonly resolvedPath: string;

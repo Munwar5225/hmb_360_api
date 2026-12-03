@@ -52,9 +52,7 @@ describe('BearerTokenGuard', () => {
     for (const headers of invalidHeaderCases) {
       const { reflector, context } = createExecutionContext(headers, false);
       const guard = new BearerTokenGuard(reflector, new AcceptAnyTokenStrategy(true));
-      await expect(guard.canActivate(context)).rejects.toBeInstanceOf(
-        UnauthorizedDomainException,
-      );
+      await expect(guard.canActivate(context)).rejects.toBeInstanceOf(UnauthorizedDomainException);
     }
   });
 

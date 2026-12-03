@@ -73,12 +73,8 @@ export class HealthController {
           ...(result.migrationsApplied !== undefined
             ? { migrations_applied: result.migrationsApplied }
             : {}),
-          ...(result.latestNtbDate !== undefined
-            ? { latest_ntb_date: result.latestNtbDate }
-            : {}),
-          ...(result.latestEopDate !== undefined
-            ? { latest_eop_date: result.latestEopDate }
-            : {}),
+          ...(result.latestNtbDate !== undefined ? { latest_ntb_date: result.latestNtbDate } : {}),
+          ...(result.latestEopDate !== undefined ? { latest_eop_date: result.latestEopDate } : {}),
         },
       },
       timestamp: new Date().toISOString(),

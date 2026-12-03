@@ -39,11 +39,6 @@ import { EopChildController } from './presentation/controllers/eop-child.control
     GetWeekOnWeekUseCase,
     GetBehindBaseUseCase,
   ],
-  exports: [
-    GetMovementUseCase,
-    GetFlowsUseCase,
-    GetWeekOnWeekUseCase,
-    GetBehindBaseUseCase,
-  ],
+  exports: [GetMovementUseCase, GetFlowsUseCase, GetWeekOnWeekUseCase, GetBehindBaseUseCase],
 })
 export class EopChildModule {}

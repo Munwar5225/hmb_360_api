@@ -124,7 +124,10 @@ export class UserRoleScope {
     token = 'dev-token',
     rawSegment?: string,
   ): UserRoleScope {
-    const normalizedKey = rawRole?.trim().toUpperCase().replace(/[\s-]+/g, '_');
+    const normalizedKey = rawRole
+      ?.trim()
+      .toUpperCase()
+      .replace(/[\s-]+/g, '_');
     const cleanSegmentRaw = rawSegment?.trim();
     const parsedSegment = cleanSegmentRaw
       ? parseChildSegment(cleanSegmentRaw, 'x-dev-segment')

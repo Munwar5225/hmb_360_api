@@ -1,11 +1,5 @@
 import { Body, Controller, HttpCode, HttpStatus, Post } from '@nestjs/common';
-import {
-  ApiBearerAuth,
-  ApiBody,
-  ApiOperation,
-  ApiResponse,
-  ApiTags,
-} from '@nestjs/swagger';
+import { ApiBearerAuth, ApiBody, ApiOperation, ApiResponse, ApiTags } from '@nestjs/swagger';
 import { CurrentScope } from '../../../../core/auth/decorators/current-scope.decorator';
 import { UserRoleScope } from '../../../../shared/domain/role-scope.vo';
 import { GetBehindBaseUseCase } from '../../application/use-cases/get-behind-base.use-case';
@@ -71,7 +65,10 @@ export class EopChildController {
   @ApiResponse({ status: 401, description: 'Missing or invalid Bearer token.' })
   @ApiResponse({ status: 403, description: 'Requested RBH lies outside caller scope.' })
   @ApiResponse({ status: 404, description: 'RBH or snapshot date not found.' })
-  @ApiResponse({ status: 422, description: 'Invalid drill keys supplied for 2-level Flows report.' })
+  @ApiResponse({
+    status: 422,
+    description: 'Invalid drill keys supplied for 2-level Flows report.',
+  })
   async getFlows(
     @CurrentScope() scope: UserRoleScope,
     @Body() body: EopChildRequestDto,
@@ -127,7 +124,10 @@ export class EopChildController {
   @ApiResponse({ status: 401, description: 'Missing or invalid Bearer token.' })
   @ApiResponse({ status: 403, description: 'Requested entity lies outside caller scope.' })
   @ApiResponse({ status: 404, description: 'Entity ID or snapshot date not found.' })
-  @ApiResponse({ status: 422, description: 'Broken or mismatched hierarchy drill chain (or area_id on SME).' })
+  @ApiResponse({
+    status: 422,
+    description: 'Broken or mismatched hierarchy drill chain (or area_id on SME).',
+  })
   async getBehindBase(
     @CurrentScope() scope: UserRoleScope,
     @Body() body: EopChildRequestDto,

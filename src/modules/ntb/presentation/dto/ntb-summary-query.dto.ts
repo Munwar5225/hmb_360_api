@@ -1,6 +1,13 @@
 import { ApiPropertyOptional } from '@nestjs/swagger';
 import { Transform } from 'class-transformer';
-import { IsIn, IsOptional, Matches, Validate, type ValidatorConstraintInterface, ValidatorConstraint } from 'class-validator';
+import {
+  IsIn,
+  IsOptional,
+  Matches,
+  Validate,
+  type ValidatorConstraintInterface,
+  ValidatorConstraint,
+} from 'class-validator';
 import {
   NTB_PORTFOLIOS,
   NTB_STREAMS,
@@ -23,9 +30,7 @@ export class IsValidIsoDateConstraint implements ValidatorConstraintInterface {
     const day = Number(dayStr);
     const dt = new Date(Date.UTC(year, month - 1, day));
     return (
-      dt.getUTCFullYear() === year &&
-      dt.getUTCMonth() === month - 1 &&
-      dt.getUTCDate() === day
+      dt.getUTCFullYear() === year && dt.getUTCMonth() === month - 1 && dt.getUTCDate() === day
     );
   }
 

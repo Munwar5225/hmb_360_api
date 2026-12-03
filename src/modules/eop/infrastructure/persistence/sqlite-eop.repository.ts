@@ -211,11 +211,7 @@ function buildScopeWhere(
     params['portfolio'] = query.portfolio;
   }
 
-  if (
-    query.stream &&
-    query.stream !== 'BOTH' &&
-    query.portfolio !== 'DIRECT_SALES'
-  ) {
+  if (query.stream && query.stream !== 'BOTH' && query.portfolio !== 'DIRECT_SALES') {
     clauses.push('b.stream = :stream');
     params['stream'] = query.stream;
   }

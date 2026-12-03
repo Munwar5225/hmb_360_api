@@ -169,9 +169,7 @@ export class WeekOnWeekCalculatorDomainService {
         );
       }
       if (!scopedRbhs.includes(rbhId)) {
-        throw new ScopeForbiddenDomainException(
-          `RBH "${rbhId}" is outside your authorized scope.`,
-        );
+        throw new ScopeForbiddenDomainException(`RBH "${rbhId}" is outside your authorized scope.`);
       }
     } else if (scope.eopStartDepth('RETAIL') >= 1 && scopedRbhs.length === 1) {
       rbhId = scopedRbhs[0] ?? '';
@@ -267,9 +265,7 @@ export class WeekOnWeekCalculatorDomainService {
         const ab = hb.filter((b) => b.areaHead === ah);
         const ar = wowRollup(ab);
         const areaName = ab.find((b) => b.area.length > 0)?.area ?? '';
-        const clusterKeys = orderedUnique(
-          ab.map((b) => `${b.clusterManager}|${b.clusterBranch}`),
-        );
+        const clusterKeys = orderedUnique(ab.map((b) => `${b.clusterManager}|${b.clusterBranch}`));
         return {
           id: ah,
           name: ah,

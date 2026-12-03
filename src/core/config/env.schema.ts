@@ -37,9 +37,7 @@ export const envSchema = z.object({
   DB_AUTO_BOOTSTRAP: booleanStringSchema.default(true),
   AUTH_MODE: z.enum(['accept_any_token', 'jwt']).default('accept_any_token'),
   ALLOW_DEV_ROLE_HEADERS: booleanStringSchema.default(true),
-  LOG_LEVEL: z
-    .enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace', 'silent'])
-    .default('info'),
+  LOG_LEVEL: z.enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace', 'silent']).default('info'),
   CORS_ORIGINS: z
     .string()
     .trim()

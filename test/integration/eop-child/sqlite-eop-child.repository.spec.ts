@@ -90,11 +90,7 @@ describe('SqliteEopChildRepository (:memory: SQLite integration)', () => {
     );
     expect(hmCatalog.scopedHeads).toEqual(['Nouman Mughal']);
 
-    const l1 = await repo.getFlowsLevel1Summaries(
-      flSnap!.asOfDate,
-      'RETAIL',
-      geRetail.scopedHeads,
-    );
+    const l1 = await repo.getFlowsLevel1Summaries(flSnap!.asOfDate, 'RETAIL', geRetail.scopedHeads);
     expect(l1).toEqual([
       { head: 'Syed Shehryar Ali Zaidi', topIn: 453.77, topOut: -447.81 },
       { head: 'Wasif Tanwir', topIn: 437.49, topOut: -164.56 },

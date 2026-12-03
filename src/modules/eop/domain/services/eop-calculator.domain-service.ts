@@ -46,13 +46,7 @@ import {
   ZERO_BALANCE_BASE,
 } from '../entities/eop.entities';
 
-const SUMMARY_GRAPH_TABS = [
-  'Total CA',
-  'Total SA',
-  'Total HCS',
-  'Total TD',
-  'Total CASA',
-] as const;
+const SUMMARY_GRAPH_TABS = ['Total CA', 'Total SA', 'Total HCS', 'Total TD', 'Total CASA'] as const;
 
 const SUMMARY_SERIES_SPECS: ReadonlyArray<{
   readonly key: EopAccountType;
@@ -497,8 +491,7 @@ export class EopCalculatorDomainService {
           description: 'Weekly Service Centre Performance Report',
         };
       case 'behind_base': {
-        const managerTag =
-          portfolio === 'SME' ? 'HM' : portfolio === 'RETAIL' ? 'CM' : 'CM / HM';
+        const managerTag = portfolio === 'SME' ? 'HM' : portfolio === 'RETAIL' ? 'CM' : 'CM / HM';
         return {
           id,
           name: 'Behind Base',
@@ -546,14 +539,7 @@ export class EopCalculatorDomainService {
         {
           id: 'eop',
           name: 'EOP',
-          labels: [
-            labels.dec25,
-            labels.mar26,
-            labels.jun26,
-            labels.mstart,
-            labels.lwd,
-            labels.cur,
-          ],
+          labels: [labels.dec25, labels.mar26, labels.jun26, labels.mstart, labels.lwd, labels.cur],
           data: eopSeries,
         },
         {
@@ -581,14 +567,7 @@ export class EopCalculatorDomainService {
       {
         id: 'eop',
         name: 'EOP',
-        labels: [
-          labels.dec25,
-          labels.mar26,
-          labels.jun26,
-          labels.mstart,
-          labels.lwd,
-          labels.cur,
-        ],
+        labels: [labels.dec25, labels.mar26, labels.jun26, labels.mstart, labels.lwd, labels.cur],
         data: [
           {
             name: seriesName,

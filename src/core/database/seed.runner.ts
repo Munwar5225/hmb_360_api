@@ -59,7 +59,9 @@ export class SeedRunner {
 
       if (existing && existing.source_hash === sourceHash && this.hasPopulatedSnapshots()) {
         const durationMs = Math.max(0, Math.round(performance.now() - startedAt));
-        this.logger.log(`Database seed already up to date (hash=${sourceHash.slice(0, 12)}) — skipping`);
+        this.logger.log(
+          `Database seed already up to date (hash=${sourceHash.slice(0, 12)}) — skipping`,
+        );
         return {
           skipped: true,
           sourceHash,

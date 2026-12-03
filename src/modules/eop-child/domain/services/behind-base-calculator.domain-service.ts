@@ -146,9 +146,7 @@ export class BehindBaseCalculatorDomainService {
           }),
     );
 
-    const allowedMgrKeys = new Set(
-      scopedSc.map((sc) => sc.managerKey).filter((k) => k.length > 0),
-    );
+    const allowedMgrKeys = new Set(scopedSc.map((sc) => sc.managerKey).filter((k) => k.length > 0));
 
     const scopedMgrs = scope.isWholeBook
       ? dataset.managers
@@ -221,9 +219,7 @@ export class BehindBaseCalculatorDomainService {
         return { item, sortBehind: hsc.behind, sortYtd: hsc.ytd };
       });
 
-      sortableHeads.sort(
-        (a, b) => b.sortBehind - a.sortBehind || a.sortYtd - b.sortYtd,
-      );
+      sortableHeads.sort((a, b) => b.sortBehind - a.sortBehind || a.sortYtd - b.sortYtd);
 
       let breakup: BehindBaseBreakup | undefined;
       if (scope.isWholeBook) {
@@ -403,12 +399,8 @@ export class BehindBaseCalculatorDomainService {
     }
 
     // ── Manager Level (Retail Level 3: CM | SME Level 2: HM) ───────────────
-    const allParentSc = isSme
-      ? allHeadSc
-      : allHeadSc.filter((s) => s.areaHead === areaId);
-    const parentSc = isSme
-      ? headSc
-      : headSc.filter((s) => s.areaHead === areaId);
+    const allParentSc = isSme ? allHeadSc : allHeadSc.filter((s) => s.areaHead === areaId);
+    const parentSc = isSme ? headSc : headSc.filter((s) => s.areaHead === areaId);
 
     const allMgrKeys = new Set(dataset.serviceCenters.map((s) => s.managerKey));
     const parentMgrKeys = new Set(allParentSc.map((s) => s.managerKey));
@@ -433,16 +425,11 @@ export class BehindBaseCalculatorDomainService {
           `${isSme ? 'Hub' : 'Cluster'} "${managerId}" is outside your authorized scope.`,
         );
       }
-    } else if (
-      scope.eopStartDepth(segment) >= (isSme ? 2 : 3) &&
-      scopedMgrKeys.length === 1
-    ) {
+    } else if (scope.eopStartDepth(segment) >= (isSme ? 2 : 3) && scopedMgrKeys.length === 1) {
       managerId = scopedMgrKeys[0] ?? '';
     }
 
-    const areaLabel = isSme
-      ? ''
-      : parentSc.find((s) => s.area.length > 0)?.area ?? '';
+    const areaLabel = isSme ? '' : (parentSc.find((s) => s.area.length > 0)?.area ?? '');
 
     if (!managerId) {
       const mgrItems: BehindBaseListItem[] = scopedMgrKeys

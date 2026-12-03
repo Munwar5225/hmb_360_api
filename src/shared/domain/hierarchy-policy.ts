@@ -3,13 +3,7 @@ import {
   ValidationDomainException,
 } from '../errors/domain.exceptions';
 
-export const EOP_PORTFOLIOS = [
-  'ALL',
-  'RETAIL',
-  'SME',
-  'DIPLOMATIC',
-  'DIRECT_SALES',
-] as const;
+export const EOP_PORTFOLIOS = ['ALL', 'RETAIL', 'SME', 'DIPLOMATIC', 'DIRECT_SALES'] as const;
 export type EopPortfolio = (typeof EOP_PORTFOLIOS)[number];
 export type SharedPortfolio = EopPortfolio;
 
@@ -48,21 +42,9 @@ export const EOP_COLUMN_PLAN = {
 } as const;
 
 export type HierarchyLevelCode =
-  | 'RBH'
-  | 'AREA_HEAD'
-  | 'CLUSTER_MANAGER'
-  | 'HUB_MANAGER'
-  | 'SERVICE_CENTER'
-  | 'RSM'
-  | 'RO';
+  'RBH' | 'AREA_HEAD' | 'CLUSTER_MANAGER' | 'HUB_MANAGER' | 'SERVICE_CENTER' | 'RSM' | 'RO';
 
-export type HierarchyIdKey =
-  | 'rbh_id'
-  | 'area_id'
-  | 'cluster_id'
-  | 'branch_id'
-  | 'rsm_id'
-  | 'ro_id';
+export type HierarchyIdKey = 'rbh_id' | 'area_id' | 'cluster_id' | 'branch_id' | 'rsm_id' | 'ro_id';
 
 export interface HierarchyLevelSpec {
   readonly level: HierarchyLevelCode;

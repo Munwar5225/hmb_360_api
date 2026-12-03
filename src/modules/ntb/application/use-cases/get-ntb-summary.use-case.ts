@@ -57,9 +57,7 @@ export class GetNtbSummaryUseCase {
           });
 
     const portfolioBook = this.calculator.portfolioToBook(access.portfolio);
-    const roleSummaries = portfolioBook
-      ? this.repo.findRoleSummaries(asOfDate, portfolioBook)
-      : [];
+    const roleSummaries = portfolioBook ? this.repo.findRoleSummaries(asOfDate, portfolioBook) : [];
 
     return this.calculator.computeSummary({
       asOfDate,

@@ -131,7 +131,11 @@ export class FilterEopReportUseCase {
     const [nodeAgg, children, scopedBranches, extras, filters] = await Promise.all([
       this.repository.getNodeAggregate(nodeQuery, command.accountsType),
       plan.childDropdownLevel
-        ? this.repository.getDirectChildren(nodeQuery, command.accountsType, plan.childDropdownLevel)
+        ? this.repository.getDirectChildren(
+            nodeQuery,
+            command.accountsType,
+            plan.childDropdownLevel,
+          )
         : Promise.resolve([]),
       this.repository.getScopedBranchPerformance(nodeQuery, command.accountsType),
       this.repository.getPortfolioExtras(nodeQuery),

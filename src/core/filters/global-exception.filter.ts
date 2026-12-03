@@ -8,10 +8,7 @@ import {
 import { ThrottlerException } from '@nestjs/throttler';
 import type { Request, Response } from 'express';
 import { InjectPinoLogger, type PinoLogger } from 'nestjs-pino';
-import {
-  type DomainErrorDetails,
-  DomainException,
-} from '../../shared/errors/domain.exceptions';
+import { type DomainErrorDetails, DomainException } from '../../shared/errors/domain.exceptions';
 import { CORRELATION_ID_HEADER, resolveCorrelationId } from '../logger/correlation-id.utils';
 
 export interface ApiErrorResponse {
@@ -208,7 +205,8 @@ export class GlobalExceptionFilter implements ExceptionFilter {
       status: HttpStatus.INTERNAL_SERVER_ERROR,
       error: 'INTERNAL_SERVER_ERROR',
       message: 'Internal server error.',
-      internalLogMessage: exception instanceof Error ? exception.message : 'Unhandled non-Error throw',
+      internalLogMessage:
+        exception instanceof Error ? exception.message : 'Unhandled non-Error throw',
     };
   }
 }

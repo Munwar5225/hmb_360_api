@@ -1,10 +1,5 @@
 import { Body, Controller, Get, HttpCode, HttpStatus, Post, Query } from '@nestjs/common';
-import {
-  ApiBearerAuth,
-  ApiOperation,
-  ApiResponse,
-  ApiTags,
-} from '@nestjs/swagger';
+import { ApiBearerAuth, ApiOperation, ApiResponse, ApiTags } from '@nestjs/swagger';
 import { CurrentScope } from '../../../../core/auth/decorators/current-scope.decorator';
 import { UserRoleScope } from '../../../../shared/domain/role-scope.vo';
 import { FilterEopReportUseCase } from '../../application/use-cases/filter-eop-report.use-case';
@@ -37,7 +32,10 @@ export class EopController {
   @ApiResponse({ status: 400, description: 'Invalid query parameter or date format.' })
   @ApiResponse({ status: 401, description: 'Missing or invalid Bearer token.' })
   @ApiResponse({ status: 403, description: 'Requested portfolio is outside caller role scope.' })
-  @ApiResponse({ status: 404, description: 'No EOP snapshot available on or before requested date.' })
+  @ApiResponse({
+    status: 404,
+    description: 'No EOP snapshot available on or before requested date.',
+  })
   async getSummary(
     @CurrentScope() scope: UserRoleScope,
     @Query() query: EopSummaryQueryDto,
@@ -61,7 +59,10 @@ export class EopController {
   @ApiResponse({ status: 200, description: 'EOP drill-down level returned successfully.' })
   @ApiResponse({ status: 400, description: 'Invalid request body, accounts_type, or date format.' })
   @ApiResponse({ status: 401, description: 'Missing or invalid Bearer token.' })
-  @ApiResponse({ status: 403, description: 'Requested portfolio or entity lies outside caller scope.' })
+  @ApiResponse({
+    status: 403,
+    description: 'Requested portfolio or entity lies outside caller scope.',
+  })
   @ApiResponse({ status: 404, description: 'Entity ID or snapshot date not found.' })
   @ApiResponse({ status: 422, description: 'Invalid hierarchy chain or Retail/SME mixing.' })
   async filter(

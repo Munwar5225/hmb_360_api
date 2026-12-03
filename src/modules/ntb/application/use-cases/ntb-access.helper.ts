@@ -19,8 +19,7 @@ export function resolveNtbAccess(params: {
   switch (scope.roleCode) {
     case 'GE_RETAIL': {
       const portfolio: NtbPortfolio = requestedPortfolio ?? 'ALL';
-      const segment =
-        portfolio === 'RETAIL' ? 'Retail' : portfolio === 'SME' ? 'SME' : undefined;
+      const segment = portfolio === 'RETAIL' ? 'Retail' : portfolio === 'SME' ? 'SME' : undefined;
       return { portfolio, segment };
     }
     case 'RBH_RETAIL':

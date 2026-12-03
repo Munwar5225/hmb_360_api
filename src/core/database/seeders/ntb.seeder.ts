@@ -67,7 +67,12 @@ export interface NtbSeedCounts {
 
 const HISTORICAL_NTB_DATE = '2026-09-30';
 
-function scaleMetricSet(m: RawNtbMetricSet, dayFactor: number, mtdFactor: number, ytdFactor: number): RawNtbMetricSet {
+function scaleMetricSet(
+  m: RawNtbMetricSet,
+  dayFactor: number,
+  mtdFactor: number,
+  ytdFactor: number,
+): RawNtbMetricSet {
   return {
     day: Math.max(0, Math.round(m.day * dayFactor)),
     mtd: Math.max(0, Math.round(m.mtd * mtdFactor)),
@@ -228,17 +233,9 @@ export class NtbSeeder {
         const rows = raw.role_summaries[portfolio] ?? [];
         rows.forEach((row, index) => {
           const prodMtd =
-            row.prod_mtd == null
-              ? null
-              : snap.scale
-                ? round2(row.prod_mtd * 0.95)
-                : row.prod_mtd;
+            row.prod_mtd == null ? null : snap.scale ? round2(row.prod_mtd * 0.95) : row.prod_mtd;
           const prodYtd =
-            row.prod_ytd == null
-              ? null
-              : snap.scale
-                ? round2(row.prod_ytd * 0.96)
-                : row.prod_ytd;
+            row.prod_ytd == null ? null : snap.scale ? round2(row.prod_ytd * 0.96) : row.prod_ytd;
           const zeroBalance =
             row.zero_balance == null
               ? null

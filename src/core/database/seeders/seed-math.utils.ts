@@ -114,10 +114,7 @@ export function readJsonFile<T>(filePath: string): T {
   return JSON.parse(raw) as T;
 }
 
-export function computeSeedSourceHash(
-  schemaVersion: string,
-  filePaths: readonly string[],
-): string {
+export function computeSeedSourceHash(schemaVersion: string, filePaths: readonly string[]): string {
   const hash = createHash('sha256');
   hash.update(`schema:${schemaVersion}\n`, 'utf8');
 

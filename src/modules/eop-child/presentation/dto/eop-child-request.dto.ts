@@ -40,7 +40,8 @@ export class EopChildRequestDto {
   readonly as_of_date?: string;
 
   @ApiPropertyOptional({
-    description: 'Segment for 2-segment reports (flows, behind-base). Ignored on Retail-only reports.',
+    description:
+      'Segment for 2-segment reports (flows, behind-base). Ignored on Retail-only reports.',
     enum: CHILD_SEGMENTS,
     example: 'RETAIL',
     nullable: true,

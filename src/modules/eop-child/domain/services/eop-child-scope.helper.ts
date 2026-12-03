@@ -13,9 +13,7 @@ export function isSmeOnlyScope(scope: UserRoleScope): boolean {
 
 export function isRetailOnlyScope(scope: UserRoleScope): boolean {
   return (
-    scope.role === 'RBH_RETAIL' ||
-    scope.role === 'AREA_HEAD' ||
-    scope.role === 'CLUSTER_MANAGER'
+    scope.role === 'RBH_RETAIL' || scope.role === 'AREA_HEAD' || scope.role === 'CLUSTER_MANAGER'
   );
 }
 

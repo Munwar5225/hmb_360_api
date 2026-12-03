@@ -18,20 +18,12 @@ export type EopSheetKey = (typeof EOP_COLUMN_PLAN.sheetKeys)[number];
 export type EopGrowthKey = 'odc' | 'mtd' | 'ytd' | 'variance' | 'mtdAvg' | 'ytdAvg';
 
 export type EopFilterDropdownLevel =
-  | 'RBH'
-  | 'AREA_HEAD'
-  | 'CLUSTER_MANAGER'
-  | 'HUB_MANAGER'
-  | 'SERVICE_CENTER';
+  'RBH' | 'AREA_HEAD' | 'CLUSTER_MANAGER' | 'HUB_MANAGER' | 'SERVICE_CENTER';
 
 export type EopListIdKey = '' | 'rbh_id' | 'area_id' | 'cluster_id' | 'branch_id';
 
 export type EopAccordionId =
-  | 'top_branches'
-  | 'behind_base'
-  | 'ntb'
-  | 'ca_portfolio'
-  | 'sa_portfolio';
+  'top_branches' | 'behind_base' | 'ntb' | 'ca_portfolio' | 'sa_portfolio';
 
 export type EopAccordionValueType = 'amount' | 'count' | 'percent';
 

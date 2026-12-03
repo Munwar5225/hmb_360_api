@@ -192,10 +192,7 @@ function extractSummaryTotals(summary: RawEopSummary): Record<EopAccountType, Eo
   return totals;
 }
 
-function parseRetailBranches(
-  mockAssetsDir: string,
-  book: RawEopBook,
-): BranchSeedRecord[] {
+function parseRetailBranches(mockAssetsDir: string, book: RawEopBook): BranchSeedRecord[] {
   const regionByRbhId = new Map<string, string>();
   for (const item of book.list.items) {
     const parts = item.subtitle.split('·').map((s) => s.trim());
@@ -221,7 +218,11 @@ function parseRetailBranches(
     const topAcc = raw.accordions.find((a) => a.id === 'top_branches');
     const tip = topAcc?.rows[0]?.tip ?? '';
     const tipLines = tip.split('\n').map((l) => l.trim());
-    const areaLine = tipLines.find((l) => l.startsWith('Area: '))?.slice(6).trim() ?? '';
+    const areaLine =
+      tipLines
+        .find((l) => l.startsWith('Area: '))
+        ?.slice(6)
+        .trim() ?? '';
     const stream: EopStream = tip.includes('Islamic Banking') ? 'ISLAMIC' : 'CONVENTIONAL';
 
     const ntbAcc = raw.accordions.find((a) => a.id === 'ntb');
@@ -362,8 +363,7 @@ function buildSmeBranches(ntbRaw: RawNtbReport, startOrder: number): BranchSeedR
     },
   ];
 
-  const rbhIdFor = (name: string): string =>
-    name === 'Nouman Mughal' ? 'SME_RBH_1' : 'SME_RBH_2';
+  const rbhIdFor = (name: string): string => (name === 'Nouman Mughal' ? 'SME_RBH_1' : 'SME_RBH_2');
 
   interface SmeTemplate {
     readonly name: string;
@@ -376,17 +376,15 @@ function buildSmeBranches(ntbRaw: RawNtbReport, startOrder: number): BranchSeedR
   }
 
   const combined: SmeTemplate[] = [
-    ...existingSme.map(
-      (sc): SmeTemplate => ({
-        name: sc.name,
-        rbhName: sc.rbh_sme || 'Nouman Mughal',
-        region: sc.sme_region || sc.region || 'SME North',
-        hubCode: sc.hub_code || 'H101',
-        hubName: sc.hub_name || 'SME Hub',
-        hubManager: sc.hub_manager || 'Tariq Mehmood',
-        stream: sc.stream === 'Islamic Banking' ? 'ISLAMIC' : 'CONVENTIONAL',
-      }),
-    ),
+    ...existingSme.map((sc): SmeTemplate => ({
+      name: sc.name,
+      rbhName: sc.rbh_sme || 'Nouman Mughal',
+      region: sc.sme_region || sc.region || 'SME North',
+      hubCode: sc.hub_code || 'H101',
+      hubName: sc.hub_name || 'SME Hub',
+      hubManager: sc.hub_manager || 'Tariq Mehmood',
+      stream: sc.stream === 'Islamic Banking' ? 'ISLAMIC' : 'CONVENTIONAL',
+    })),
     ...extraTemplates,
   ];
 

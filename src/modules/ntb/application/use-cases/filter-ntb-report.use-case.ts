@@ -120,9 +120,7 @@ export class FilterNtbReportUseCase {
           );
 
     const portfolioBook = this.calculator.portfolioToBook(portfolio);
-    const roleSummaries = portfolioBook
-      ? this.repo.findRoleSummaries(asOfDate, portfolioBook)
-      : [];
+    const roleSummaries = portfolioBook ? this.repo.findRoleSummaries(asOfDate, portfolioBook) : [];
 
     return this.calculator.computeFilter({
       asOfDate,

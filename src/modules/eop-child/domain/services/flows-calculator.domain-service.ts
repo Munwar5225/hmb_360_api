@@ -190,7 +190,9 @@ export class FlowsCalculatorDomainService {
       tipParts.push(`Share of top ${sorted.length}: ${formatEopPercent(sharePct)}`);
 
       const headText = isSme ? r.rbhSme || headName : r.rbh || headName;
-      const branchSubtitle = [periodLabel, r.area, headText].filter((s) => s.length > 0).join(' · ');
+      const branchSubtitle = [periodLabel, r.area, headText]
+        .filter((s) => s.length > 0)
+        .join(' · ');
 
       const sortedCusts = [...r.customers].sort((a, b) => a.customerRank - b.customerRank);
       let topSum = 0;
@@ -248,9 +250,7 @@ export class FlowsCalculatorDomainService {
       const absAmt = round2(Math.abs(r.amount));
       const sharePct = blockTotal > 0 ? round1((absAmt / blockTotal) * 100) : 0;
 
-      const details: FlowDetailItem[] = [
-        { label: 'Branch', value: r.branchName || 'Unassigned' },
-      ];
+      const details: FlowDetailItem[] = [{ label: 'Branch', value: r.branchName || 'Unassigned' }];
       if (r.area) details.push({ label: 'Area', value: r.area });
       if (isSme && r.hubName) details.push({ label: 'Cluster / Hub', value: r.hubName });
       if (isSme && r.hubManager) details.push({ label: 'Hub Manager', value: r.hubManager });
@@ -262,9 +262,7 @@ export class FlowsCalculatorDomainService {
       if (r.region) details.push({ label: 'Region', value: r.region });
       details.push({
         label: isSme ? 'Region Head (RBH-SME)' : 'Region Head (RBH)',
-        value: isSme
-          ? r.rbhSme || headName || 'Unassigned'
-          : r.rbh || headName || 'Unassigned',
+        value: isSme ? r.rbhSme || headName || 'Unassigned' : r.rbh || headName || 'Unassigned',
       });
 
       const summaryDetails: FlowDetailItem[] = [

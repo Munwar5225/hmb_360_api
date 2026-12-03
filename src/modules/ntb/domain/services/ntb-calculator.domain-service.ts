@@ -419,11 +419,7 @@ export class NtbCalculatorDomainService {
   /**
    * Checks whether a single unit matches all supplied hierarchy IDs.
    */
-  unitMatchesIds(
-    unit: NtbUnit,
-    portfolio: NtbPortfolio,
-    ids: NtbHierarchyIds,
-  ): boolean {
+  unitMatchesIds(unit: NtbUnit, portfolio: NtbPortfolio, ids: NtbHierarchyIds): boolean {
     if (unit.kind === 'officer') {
       if (ids.rsm_id && unit.rsm !== ids.rsm_id) return false;
       if (ids.ro_id && unit.name !== ids.ro_id) return false;
@@ -433,13 +429,7 @@ export class NtbCalculatorDomainService {
     const isSme = unit.segment === 'SME';
     if (ids.rbh_id) {
       const head =
-        portfolio === 'ALL'
-          ? isSme
-            ? unit.rbhSme
-            : unit.rbh
-          : isSme
-            ? unit.rbhSme
-            : unit.rbh;
+        portfolio === 'ALL' ? (isSme ? unit.rbhSme : unit.rbh) : isSme ? unit.rbhSme : unit.rbh;
       if (head !== ids.rbh_id) return false;
     }
     if (ids.area_id) {
@@ -510,8 +500,7 @@ export class NtbCalculatorDomainService {
     readonly stream: NtbStream;
     readonly portfolio: NtbPortfolio;
   }): boolean {
-    const streamSelected =
-      params.portfolio !== 'DIRECT_SALES' && params.stream !== 'BOTH';
+    const streamSelected = params.portfolio !== 'DIRECT_SALES' && params.stream !== 'BOTH';
     return params.scope.isWholeBookLogin && params.pathLength === 0 && !streamSelected;
   }
 
@@ -535,9 +524,7 @@ export class NtbCalculatorDomainService {
       portfolio,
     });
 
-    const totalRaw = this.sumRawMetrics(
-      units.map((u) => this.resolveUnitMetrics(u, 'Branch')),
-    );
+    const totalRaw = this.sumRawMetrics(units.map((u) => this.resolveUnitMetrics(u, 'Branch')));
     const totalMetrics = this.enrichMetrics(totalRaw);
 
     const groups = this.buildGroups(units, listLevel, 'Branch', true);
@@ -624,9 +611,7 @@ export class NtbCalculatorDomainService {
       portfolio,
     });
 
-    const totalRaw = this.sumRawMetrics(
-      scoped.map((u) => this.resolveUnitMetrics(u, roleKey)),
-    );
+    const totalRaw = this.sumRawMetrics(scoped.map((u) => this.resolveUnitMetrics(u, roleKey)));
     const totalMetrics = this.enrichMetrics(totalRaw);
 
     const headName = this.resolveHeadName(scope, portfolio);
@@ -782,9 +767,7 @@ export class NtbCalculatorDomainService {
     for (const [label, bucket] of byName.entries()) {
       const first = bucket[0];
       if (!first) continue;
-      const rawMetrics = this.sumRawMetrics(
-        bucket.map((u) => this.resolveUnitMetrics(u, roleKey)),
-      );
+      const rawMetrics = this.sumRawMetrics(bucket.map((u) => this.resolveUnitMetrics(u, roleKey)));
       result.push({
         label,
         sub: this.subFor(first, level),
@@ -889,9 +872,7 @@ export class NtbCalculatorDomainService {
   ): NtbRoleCardResult[] {
     return roleSummaries.map((row) => {
       const rk = this.sheetRoleToKey(row.role);
-      const metrics = this.sumRawMetrics(
-        scoped.map((u) => this.resolveUnitMetrics(u, rk)),
-      );
+      const metrics = this.sumRawMetrics(scoped.map((u) => this.resolveUnitMetrics(u, rk)));
       return {
         role: row.role,
         metrics,
