@@ -8,6 +8,7 @@ import { GlobalExceptionFilter } from './core/filters/global-exception.filter';
 import { HealthModule } from './core/health/health.module';
 import { CorrelationIdInterceptor } from './core/interceptors/correlation-id.interceptor';
 import { CoreLoggerModule } from './core/logger/logger.module';
+import { EopModule } from './modules/eop/eop.module';
 
 @Module({
   imports: [
@@ -26,6 +27,7 @@ import { CoreLoggerModule } from './core/logger/logger.module';
       }),
     }),
     HealthModule,
+    EopModule,
   ],
   providers: [
     {
