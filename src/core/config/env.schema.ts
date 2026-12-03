@@ -36,6 +36,7 @@ export const envSchema = z.object({
   MOCK_ASSETS_DIR: z.string().trim().min(1).default('../hmb_360/assets/mock'),
   DB_AUTO_BOOTSTRAP: booleanStringSchema.default(true),
   AUTH_MODE: z.enum(['accept_any_token', 'jwt']).default('accept_any_token'),
+  ALLOW_DEV_ROLE_HEADERS: booleanStringSchema.default(true),
   LOG_LEVEL: z
     .enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace', 'silent'])
     .default('info'),

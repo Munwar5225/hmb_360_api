@@ -11,6 +11,7 @@ export interface TokenVerificationContext {
   readonly token: string;
   readonly devRoleHeader?: string;
   readonly devPersonHeader?: string;
+  readonly devSegmentHeader?: string;
 }
 
 /**

@@ -8,16 +8,12 @@ import { AcceptAnyTokenStrategy } from './strategies/accept-any-token.strategy';
 @Global()
 @Module({
   providers: [
-    AcceptAnyTokenStrategy,
     {
       provide: TOKEN_VERIFIER_PORT,
-      inject: [AppConfigService, AcceptAnyTokenStrategy],
-      useFactory: (
-        config: AppConfigService,
-        acceptAnyToken: AcceptAnyTokenStrategy,
-      ): TokenVerifierPort => {
+      inject: [AppConfigService],
+      useFactory: (config: AppConfigService): TokenVerifierPort => {
         if (config.authMode === 'accept_any_token') {
-          return acceptAnyToken;
+          return new AcceptAnyTokenStrategy(config.allowDevRoleHeaders);
         }
         // Production swap point: return new JwtVerifyStrategy(config) when AUTH_MODE=jwt is enabled.
         throw new Error(

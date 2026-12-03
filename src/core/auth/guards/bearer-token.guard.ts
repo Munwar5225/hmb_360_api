@@ -19,14 +19,16 @@ function readHeader(
   return undefined;
 }
 
-function extractBearerToken(authorizationHeader?: string): string {
-  if (!authorizationHeader) {
+function extractBearerToken(authorizationHeader?: string | string[]): string {
+  if (typeof authorizationHeader !== 'string' || authorizationHeader.trim().length === 0) {
     throw new UnauthorizedDomainException('Missing Authorization header. Expected Bearer token.');
   }
-  const match = /^Bearer\s+(\S.*)$/i.exec(authorizationHeader.trim());
+  const match = /^Bearer[ \t]+(\S.*)$/i.exec(authorizationHeader.trim());
   const token = match?.[1]?.trim();
-  if (!token) {
-    throw new UnauthorizedDomainException('Malformed Authorization header. Expected "Bearer <token>".');
+  if (!token || /[\r\n\0]/.test(token)) {
+    throw new UnauthorizedDomainException(
+      'Malformed Authorization header. Expected "Bearer <token>".',
+    );
   }
   return token;
 }
@@ -49,15 +51,17 @@ export class BearerTokenGuard implements CanActivate {
     }
 
     const request = context.switchToHttp().getRequest<ScopedRequest>();
-    const token = extractBearerToken(readHeader(request.headers, 'authorization'));
+    const token = extractBearerToken(request.headers['authorization']);
     const devRoleHeader = readHeader(request.headers, 'x-dev-role');
     const devPersonHeader = readHeader(request.headers, 'x-dev-person');
+    const devSegmentHeader = readHeader(request.headers, 'x-dev-segment');
 
     // Note: x-csrf-token forwarded by Flutter ApiService is transparently allowed without validation.
     request.userScope = await this.tokenVerifier.verify({
       token,
       devRoleHeader,
       devPersonHeader,
+      devSegmentHeader,
     });
     return true;
   }

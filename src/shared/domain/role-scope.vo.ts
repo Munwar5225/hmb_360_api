@@ -2,7 +2,7 @@ import {
   ScopeForbiddenDomainException,
   ValidationDomainException,
 } from '../errors/domain.exceptions';
-import type { ChildSegment, EopPortfolio } from './hierarchy-policy';
+import type { BankingStream, ChildSegment, EopPortfolio } from './hierarchy-policy';
 
 export const ROLE_CODES = [
   'GE_RETAIL',
@@ -62,6 +62,17 @@ const LOCKED_PORTFOLIO_BY_ROLE: Readonly<Record<RoleCode, LockedPortfolioCode>> 
   BRANCH: null,
 };
 
+export function parseChildSegment(raw: string, fieldName = 'x-dev-segment'): ChildSegment {
+  const normalized = raw.trim().toUpperCase();
+  if (normalized === 'RETAIL' || normalized === 'SME') {
+    return normalized;
+  }
+  throw new ValidationDomainException(
+    `Invalid ${fieldName} "${raw}". Allowed values: RETAIL, SME.`,
+    { field: fieldName, received: raw },
+  );
+}
+
 export class UserRoleScope {
   readonly role: RoleCode;
   readonly roleCode: RoleCode;
@@ -107,8 +118,18 @@ export class UserRoleScope {
     });
   }
 
-  static fromRaw(rawRole?: string, rawPerson?: string, token = 'dev-token'): UserRoleScope {
-    const normalizedKey = rawRole?.trim().toUpperCase();
+  static fromRaw(
+    rawRole?: string,
+    rawPerson?: string,
+    token = 'dev-token',
+    rawSegment?: string,
+  ): UserRoleScope {
+    const normalizedKey = rawRole?.trim().toUpperCase().replace(/[\s-]+/g, '_');
+    const cleanSegmentRaw = rawSegment?.trim();
+    const parsedSegment = cleanSegmentRaw
+      ? parseChildSegment(cleanSegmentRaw, 'x-dev-segment')
+      : undefined;
+
     if (!normalizedKey) {
       return UserRoleScope.geRetail(token, rawPerson);
     }
@@ -120,15 +141,57 @@ export class UserRoleScope {
       );
     }
 
+    const fixedLocked = LOCKED_PORTFOLIO_BY_ROLE[roleCode];
+    if (parsedSegment && roleCode !== 'BRANCH' && fixedLocked && parsedSegment !== fixedLocked) {
+      throw new ValidationDomainException(
+        `x-dev-segment "${parsedSegment}" conflicts with role ${roleCode}, which is locked to ${fixedLocked}.`,
+        { field: 'x-dev-segment', role: roleCode, expected_segment: fixedLocked },
+      );
+    }
+
     const person = rawPerson?.trim() || DEFAULT_PERSON_BY_ROLE[roleCode];
+    const lockedPortfolio: LockedPortfolioCode =
+      roleCode === 'BRANCH' ? (parsedSegment ?? null) : fixedLocked;
+
     return new UserRoleScope({
       role: roleCode,
       person,
       anchorId: roleCode === 'GE_RETAIL' ? '' : person,
-      lockedPortfolio: LOCKED_PORTFOLIO_BY_ROLE[roleCode],
+      lockedPortfolio,
       isWholeBook: roleCode === 'GE_RETAIL',
       token,
     });
+  }
+
+  get isRetailOnly(): boolean {
+    return this.lockedPortfolio === 'RETAIL';
+  }
+
+  get isSmeOnly(): boolean {
+    return this.lockedPortfolio === 'SME';
+  }
+
+  get isBelowRbh(): boolean {
+    return (
+      this.role === 'AREA_HEAD' ||
+      this.role === 'CLUSTER_MANAGER' ||
+      this.role === 'HUB_MANAGER' ||
+      this.role === 'BRANCH'
+    );
+  }
+
+  get shareSuffix(): string {
+    if (this.isWholeBook || this.personName.length === 0) {
+      return '';
+    }
+    return ` · ${this.personName}\u2019s share`;
+  }
+
+  showsWholeBookNtbFigures(params: {
+    readonly pathLength: number;
+    readonly stream: BankingStream;
+  }): boolean {
+    return this.isWholeBook && params.pathLength === 0 && params.stream === 'BOTH';
   }
 
   resolveEopPortfolio(requested?: EopPortfolio | null): EopPortfolio {

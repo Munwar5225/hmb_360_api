@@ -14,6 +14,7 @@ describe('env.schema', () => {
       MOCK_ASSETS_DIR: '../hmb_360/assets/mock',
       DB_AUTO_BOOTSTRAP: true,
       AUTH_MODE: 'accept_any_token',
+      ALLOW_DEV_ROLE_HEADERS: true,
       LOG_LEVEL: 'info',
       CORS_ORIGINS: '*',
       THROTTLE_TTL_MS: 60_000,
@@ -35,6 +36,8 @@ describe('env.schema', () => {
     expect(parseEnv({ SWAGGER_ENABLED: '1' }).SWAGGER_ENABLED).toBe(true);
     expect(parseEnv({ DB_AUTO_BOOTSTRAP: 'false' }).DB_AUTO_BOOTSTRAP).toBe(false);
     expect(parseEnv({ DB_AUTO_BOOTSTRAP: '1' }).DB_AUTO_BOOTSTRAP).toBe(true);
+    expect(parseEnv({ ALLOW_DEV_ROLE_HEADERS: 'false' }).ALLOW_DEV_ROLE_HEADERS).toBe(false);
+    expect(parseEnv({ ALLOW_DEV_ROLE_HEADERS: '1' }).ALLOW_DEV_ROLE_HEADERS).toBe(true);
   });
 
   it('parses wildcard and comma-separated CORS_ORIGINS', () => {

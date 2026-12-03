@@ -27,6 +27,7 @@ export function configureApp(app: NestExpressApplication): AppConfigService {
       CORRELATION_ID_HEADER,
       'x-dev-role',
       'x-dev-person',
+      'x-dev-segment',
     ],
     exposedHeaders: [CORRELATION_ID_HEADER],
   });

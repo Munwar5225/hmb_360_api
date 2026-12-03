@@ -51,6 +51,10 @@ export class AppConfigService {
     return this.env.AUTH_MODE;
   }
 
+  get allowDevRoleHeaders(): boolean {
+    return this.env.ALLOW_DEV_ROLE_HEADERS;
+  }
+
   get logLevel(): EnvConfig['LOG_LEVEL'] {
     return this.env.LOG_LEVEL;
   }
